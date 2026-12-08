@@ -1,0 +1,38 @@
+# Petite Coconut Club
+# Everyone may crawl the whole site, including search engines and AI search tools
+# (ChatGPT search, Claude, Perplexity, Copilot), so the site can show up and be quoted in their answers.
+
+User-agent: *
+Allow: /
+
+# AI search and answer crawlers, listed so it is clear they are welcome
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Optional: to keep the site out of AI training data but stay in AI search,
+# remove the # from the lines below. This does not affect Google Search rankings.
+# User-agent: GPTBot
+# Disallow: /
+# User-agent: ClaudeBot
+# Disallow: /
+# User-agent: Google-Extended
+# Disallow: /
+# User-agent: CCBot
+# Disallow: /
+
+Sitemap: https://petitecoconutclub.com/sitemap.xml
