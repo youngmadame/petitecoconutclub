@@ -494,6 +494,10 @@ footer a.ul:hover{opacity:.6}
 /* photos you can click */
 .card .ci,.v9 .sp,.fin,.hero{cursor:pointer}
 .hero h1,.hero p{cursor:auto}
+/* package cards: prices and timings sit on one line across all cards; titles in a black box */
+.card>p{display:flex;flex-direction:column;justify-content:space-between}
+.card>p .pr{margin-top:auto;padding-top:14px}
+.card .nm{justify-self:start;align-self:start;display:inline-block;background:#0E0E0E;color:#FFFFFF;padding:.34em .6em .4em;line-height:1}
 html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
 </style>
 </head>
@@ -574,7 +578,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </div>
 <div class="px" style="padding-top:clamp(32px,3vw,44px);padding-bottom:clamp(24px,2.4vw,32px)">
 <div class="g12 ft" style="row-gap:28px">
-<div style="display:flex;flex-direction:column;gap:8px;grid-column:span 8"><p class="wm" style="font-size:30px"><span class="p">petite</span><span class="cc">Coconut Club</span></p><p class="bd" style="font-size:15px;max-width:60ch;margin-top:6px">A creative agency for wellness studios and brands. Brand identity, websites, email marketing and social media for pilates, yoga and barre studios, gyms, personal trainers, recovery studios, skin clinics, spas and wellness product brands. Based in Melbourne, working worldwide.</p></div>
+<div style="display:flex;flex-direction:column;gap:8px;grid-column:span 8"><p class="wm" style="font-size:30px"><span class="p">petite</span><span class="cc">Coconut Club</span></p><p class="bd" style="font-size:15px;max-width:60ch;margin-top:6px">A creative agency for wellness studios and brands. Brand identity, website design and development, email marketing and social media. Based in Melbourne, working worldwide.</p></div>
 <div style="grid-column:span 4;display:flex;flex-direction:column;gap:8px"><p style="font-size:15px;line-height:1.7"><a class="ul" href="https://www.instagram.com/petite.coconut.club" target="_blank" rel="noopener">@petite.coconut.club</a></p></div>
 </div>
 <div class="lab mut" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:clamp(28px,3vw,40px)"><span>© 2026 Petite Coconut Club</span><a class="ul" href="#top">Back to top ↑</a></div>
