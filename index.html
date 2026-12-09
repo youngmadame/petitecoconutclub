@@ -422,21 +422,18 @@ details[open] .pl{transform:rotate(45deg)}
 #work figure img{transition:transform 1s cubic-bezier(.2,.7,.2,1)}
 #work figure:hover img{transform:scale(1.08)}
 .fph{overflow:hidden}.fph img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}.fph:hover img{transform:scale(1.04)}
-.v9 details summary{transition:padding-left .35s cubic-bezier(.2,.7,.2,1)}
-.v9 details summary:hover{padding-left:10px}
-.v9 details summary .pl{transition:transform .35s ease}
-.v9 details summary:hover .pl{transform:rotate(90deg)}
 .fin img{transition:transform 2s cubic-bezier(.2,.7,.2,1)}.fin:hover img{transform:scale(1.03)}
 @media (prefers-reduced-motion:reduce){.nosda .rv,.nosda .shf,.nosda .hr,.nosda .cu,.nosda .cu img{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}}
 </style>
 <style>
-/* stronger hover on FAQ rows and What's included rows */
-.fq summary,.card summary{position:relative;z-index:0;transition:padding .5s cubic-bezier(.7,0,.2,1),color .35s ease}
-.fq summary::before,.card summary::before{content:"";position:absolute;top:0;bottom:0;left:-14px;right:-14px;background:var(--acc,#1F3D63);transform:scaleX(0);transform-origin:left center;transition:transform .55s cubic-bezier(.7,0,.2,1);z-index:-1;border-radius:2px}
-.fq summary:hover::before,.card summary:hover::before{transform:scaleX(1)}
-.fq summary:hover,.card summary:hover{color:#FFFFFF;padding-left:18px;padding-right:4px}
-.fq summary:hover .pl,.card summary:hover .pl{background:#FFFFFF;color:var(--acc,#1F3D63);border-color:#FFFFFF;transform:rotate(90deg)}
-.v9 details summary:hover{padding-left:18px}
+/* FAQ and What's included rows: text glides, the + fills black, the other rows soften */
+.fq summary>span:first-child,.card summary>span:first-child{display:inline-block;transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.fq summary:hover>span:first-child,.card summary:hover>span:first-child{transform:translateX(12px)}
+.v9 .fq summary .pl,.v9 .card summary .pl{transition:transform .7s cubic-bezier(.22,1,.36,1),background .45s ease,color .45s ease,border-color .45s ease}
+.v9 .fq summary:hover .pl,.v9 .card summary:hover .pl{background:#0E0E0E;color:#FFFFFF;border-color:#0E0E0E;transform:rotate(90deg)}
+.v9 .fq details[open]>summary:hover .pl,.v9 .card details[open]>summary:hover .pl{transform:rotate(135deg)}
+.fq .c8>details>summary{transition:opacity .5s ease}
+.fq .c8:hover>details:not(:hover)>summary{opacity:.38}
 html.mouse .v9 summary:focus-visible,html.mouse .v9 a:focus-visible,html.mouse .v9 button:focus-visible{outline:none}
 .v9 summary:focus:not(:focus-visible){outline:none}
 </style>
@@ -449,15 +446,15 @@ html.mouse .v9 summary:focus-visible,html.mouse .v9 a:focus-visible,html.mouse .
 .card{transform-style:preserve-3d}
 .card .ci{position:relative;transition:transform .6s cubic-bezier(.2,.7,.2,1);will-change:transform}
 .card .ci::after{content:"";position:absolute;inset:0;background:var(--acc,#1F3D63);mix-blend-mode:multiply;opacity:0;transition:opacity .5s ease;pointer-events:none}
-.card:hover .ci::after{opacity:.38}
-.card .ci .tag{position:absolute;left:12px;bottom:12px;z-index:2;font:500 11px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--acc,#1F3D63);padding:9px 12px;transform:translateY(12px);opacity:0;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s ease;pointer-events:none}
+.card:hover .ci::after{opacity:0}
+.card .ci .tag{position:absolute;left:12px;bottom:12px;z-index:2;font:500 11px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:#0E0E0E;padding:9px 12px;transform:translateY(12px);opacity:0;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s ease;pointer-events:none}
 .card:hover .ci .tag{transform:none;opacity:1}
-.card .nm{transition:color .35s ease}.card:hover .nm{color:var(--acc,#1F3D63)}
+
 /* work tiles and founder photo: colour wash on hover */
 #work figure{position:relative}
 #work figure::after{content:"";position:absolute;inset:0;background:#1F3D63;mix-blend-mode:multiply;opacity:0;transition:opacity .5s}
 #work figure:nth-child(2)::after{background:#8E3A24}#work figure:nth-child(3)::after{background:#2B5878}#work figure:nth-child(4)::after{background:#7A3A22}
-#work figure:hover::after{opacity:.3}
+#work figure:hover::after{opacity:0}
 /* magnetic buttons */
 .btn{transition:transform .4s cubic-bezier(.2,.7,.2,1),background .3s,color .3s,border-color .3s;will-change:transform}
 /* cursor label over photos, mouse and trackpad only */
@@ -465,24 +462,30 @@ html.mouse .v9 summary:focus-visible,html.mouse .v9 a:focus-visible,html.mouse .
 .clab{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;font:500 11px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:#0E0E0E;padding:10px 14px;white-space:nowrap;opacity:0;scale:.6;transition:opacity .25s ease,scale .35s cubic-bezier(.2,.7,.2,1),background .3s ease;will-change:transform}
 .clab.on{opacity:1;scale:1}
 }
-/* colour hover on the menu, buttons, links and lists, same four colours as the studio list */
-.nav>.hm{gap:4px!important;margin-right:-14px}
-.nav>.hm a.ul{position:relative;z-index:0;padding:9px 14px;border-radius:999px;background:none;transition:color .3s ease}
-.nav>.hm a.ul::before{content:"";position:absolute;inset:0;border-radius:999px;background:var(--nc,#8E3A24);transform:scaleX(0);transform-origin:left center;transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:-1}
-.nav>.hm a.ul:hover::before,.nav>.hm a.ul:focus-visible::before{transform:scaleX(1)}
-.nav>.hm a.ul:nth-child(1){--nc:#2B5878}.nav>.hm a.ul:nth-child(2){--nc:#8E3A24}.nav>.hm a.ul:nth-child(3){--nc:#1F3D63}.nav>.hm a.ul:nth-child(4){--nc:#7A3A22}
-.v9 .bw:hover{background:#8E3A24;color:#FFFFFF}
-.v9 .bo:hover{background:#2B5878;color:#FFFFFF;border-color:#2B5878}
-.v9 .bk:hover{background:#1F3D63}
-.v9 .bko:hover{background:#7A3A22;color:#FFFFFF;border-color:#7A3A22}
-footer a.ul{transition:color .3s ease,background-size .4s}
-footer a.ul:hover{color:#8E3A24}
-footer .lab a.ul:hover{color:#2B5878}
+/* menu: the link you point at stays bright and gets a line, the others fade back */
+.nav>.hm a.ul{transition:opacity .5s ease,background-size .7s cubic-bezier(.22,1,.36,1)}
+.nav>.hm:hover a.ul{opacity:.45}
+.nav>.hm:hover a.ul:hover{opacity:1}
+/* buttons: black or white fill rises smoothly from the bottom */
+.v9 .btn{position:relative;overflow:hidden;isolation:isolate;transition:transform .4s cubic-bezier(.2,.7,.2,1),color .5s ease,border-color .5s ease}
+.v9 .btn::before{content:"";position:absolute;left:-2px;right:-2px;top:-2px;bottom:-2px;border-radius:inherit;transform:translateY(102%);transition:transform .7s cubic-bezier(.22,1,.36,1);z-index:-1}
+.v9 .btn:hover::before{transform:translateY(0)}
+.v9 .bw::before{background:#0E0E0E}.v9 .bw:hover{background:#FFFFFF;color:#FFFFFF}
+.v9 .bo::before{background:#FFFFFF}.v9 .bo:hover{background:transparent;color:#0E0E0E;border-color:#FFFFFF}
+.v9 .bk::before{background:#3A3A3A}.v9 .bk:hover{background:#0E0E0E}
+.v9 .bko::before{background:#0E0E0E}.v9 .bko:hover{background:transparent;color:#FFFFFF;border-color:#0E0E0E}
+/* footer links */
+footer a.ul{transition:opacity .4s ease,background-size .7s cubic-bezier(.22,1,.36,1)}
+footer a.ul:hover{opacity:.6}
+/* What's included items */
 .v9 .card details{--acc:inherit}
-.card li{transition:color .3s ease,transform .35s cubic-bezier(.2,.7,.2,1)}
-.card li::before{transition:background .3s ease,transform .3s ease}
-.card li:hover{color:var(--acc,#1F3D63);transform:translateX(6px)}
-.card li:hover::before{background:var(--acc,#1F3D63);transform:scale(1.6)}
+.card li{transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.card li::before{transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.card li:hover{transform:translateX(6px)}
+.card li:hover::before{transform:scale(1.7)}
+/* photos you can click */
+.card .ci,.v9 .sp,.fin,.hero{cursor:pointer}
+.hero h1,.hero p{cursor:auto}
 html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
 </style>
 </head>
@@ -615,7 +618,7 @@ addEventListener('keydown',function(e){if(e.key==='Tab')H.classList.remove('mous
 (function(){
 var fine=matchMedia('(hover:hover) and (pointer:fine)').matches, calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* smooth inertia scrolling */
-if(!calm&&fine&&window.Lenis){try{var lenis=new Lenis({duration:1.15,smoothWheel:true});(function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now());
+if(!calm&&fine&&window.Lenis){try{var lenis=new Lenis({duration:1.15,smoothWheel:true});window.__lenis=lenis;(function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now());
 document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');var t=id.length>1&&document.querySelector(id);if(t){e.preventDefault();lenis.scrollTo(t,{offset:-10})}})});}catch(e){}}
 /* labels inside package photos */
 if(!fine||calm)return;
@@ -630,11 +633,20 @@ document.querySelectorAll('.btn').forEach(function(b){b.addEventListener('mousem
 var lab=document.createElement('div');lab.className='clab';document.body.appendChild(lab);
 var x=0,y=0,lx=0,ly=0;addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY});
 (function loop(){lx+=(x-lx)*.2;ly+=(y-ly)*.2;lab.style.transform='translate('+(lx+18)+'px,'+(ly+18)+'px)';requestAnimationFrame(loop)})();
-var map=[['.card .ci','View package'],['#work figure','Hana Hong work'],['.fph','Meet Hana'],['.sp,.vbox','Studios we make for'],['.fin','See you in the studio'],['.hero','Scroll']];
+var map=[['.card .ci',"See what's included",'#0E0E0E'],['.sp','Next studio','#0E0E0E'],['.fin','Book a free call','#0E0E0E'],['.hero','Scroll down','#FFFFFF']];
 document.addEventListener('mouseover',function(e){var t=e.target,hit=null;
- for(var i=0;i<map.length;i++){var el=t.closest(map[i][0]);if(el){hit=[el,map[i][1]];break}}
- if(hit&&!t.closest('a,button,summary')){lab.textContent=hit[1];var c=getComputedStyle(hit[0]).getPropertyValue('--acc')||'';var card=hit[0].closest('.card');if(card)c=getComputedStyle(card).getPropertyValue('--acc');lab.style.background=c.trim()||'#0E0E0E';lab.classList.add('on')}
+ for(var i=0;i<map.length;i++){var el=t.closest(map[i][0]);if(el){hit=map[i];break}}
+ if(hit&&!t.closest('a,button,summary,details,nav,p,h1,h2,h3')){lab.textContent=hit[1];lab.style.background=hit[2];lab.style.color=hit[2]==='#FFFFFF'?'#0E0E0E':'#FFFFFF';lab.classList.add('on')}
  else lab.classList.remove('on')});
+})();
+</script>
+<script>
+(function(){
+document.querySelectorAll('.card .ci').forEach(function(ci){ci.addEventListener('click',function(){var d=ci.closest('.card').querySelector('details');if(d)d.open=!d.open})});
+var sp=document.querySelector('.sp');if(sp){sp.addEventListener('click',function(){var b=[].slice.call(document.querySelectorAll('.sl button')),k=b.findIndex(function(x){return x.classList.contains('on')});var n=b[(k+1)%b.length];if(n)n.click()});
+ sp.addEventListener('mouseleave',function(){var b=document.querySelector('.sl button');if(b)b.dispatchEvent(new Event('mouseleave'))})}
+var fin=document.querySelector('.fin');if(fin)fin.addEventListener('click',function(e){if(e.target.closest('a'))return;window.open('https://ig.me/m/petite.coconut.club','_blank','noopener')});
+var hero=document.querySelector('.hero'),to=document.getElementById('studios');if(hero&&to)hero.addEventListener('click',function(e){if(e.target.closest('a,button,nav,p,h1'))return;if(window.__lenis)window.__lenis.scrollTo(to,{offset:-10});else to.scrollIntoView({behavior:'smooth'})});
 })();
 </script>
 </body>
