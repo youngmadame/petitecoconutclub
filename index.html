@@ -74,6 +74,14 @@
       "sameAs": [
         "https://www.instagram.com/petite.coconut.club"
       ],
+      "email": "hello@petitecoconutclub.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "email": "hello@petitecoconutclub.com",
+        "areaServed": "Worldwide",
+        "availableLanguage": ["English", "Korean"]
+      },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Packages",
@@ -566,8 +574,9 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <div style="display:flex;flex-direction:column;gap:12px">
 <h2 class="h2 hr oa8" style="font-size:clamp(36px,4.4vw,64px);max-width:none">Let's chat.</h2>
 <p class="lead" style="max-width:none">Tell us what you need. We'll send a clear plan and a fixed price.</p>
+<p style="font-size:15px">Or email <a class="ul" href="mailto:hello@petitecoconutclub.com" style="color:inherit">hello@petitecoconutclub.com</a></p>
 </div>
-<a href="https://ig.me/m/petite.coconut.club" target="_blank" rel="noopener" class="btn bw">Book a free call <span class="ar" aria-hidden="true">→</span></a>
+<a href="mailto:hello@petitecoconutclub.com?subject=Free%20call%20with%20Petite%20Coconut%20Club" class="btn bw">Book a free call <span class="ar" aria-hidden="true">→</span></a>
 </div>
 </div>
 </div>
@@ -585,7 +594,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <div class="px" style="padding-top:clamp(32px,3vw,44px);padding-bottom:clamp(24px,2.4vw,32px)">
 <div class="g12 ft" style="row-gap:28px">
 <div style="display:flex;flex-direction:column;gap:8px;grid-column:span 8"><p class="wm" style="font-size:30px"><span class="p">petite</span><span class="cc">Coconut Club</span></p><p class="bd" style="font-size:15px;max-width:60ch;margin-top:6px">A creative agency for wellness studios and brands. Brand identity, website design and development, email marketing and social media. Based in Melbourne, working worldwide.</p></div>
-<div style="grid-column:span 4;display:flex;flex-direction:column;gap:8px"><p style="font-size:15px;line-height:1.7"><a class="ul" href="https://www.instagram.com/petite.coconut.club" target="_blank" rel="noopener">@petite.coconut.club</a></p></div>
+<div style="grid-column:span 4;display:flex;flex-direction:column;gap:8px"><p style="font-size:15px;line-height:1.7"><a class="ul" href="mailto:hello@petitecoconutclub.com">hello@petitecoconutclub.com</a><br><a class="ul" href="https://www.instagram.com/petite.coconut.club" target="_blank" rel="noopener">@petite.coconut.club</a></p></div>
 </div>
 <div class="lab mut" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:clamp(28px,3vw,40px)"><span>© 2026 Petite Coconut Club</span><a class="ul" href="#top">Back to top ↑</a></div>
 </div>
@@ -663,7 +672,7 @@ document.addEventListener('mouseover',function(e){var t=e.target,hit=null;
 document.querySelectorAll('.card .ci').forEach(function(ci){ci.addEventListener('click',function(){var d=ci.closest('.card').querySelector('details');if(d)d.open=!d.open})});
 var sp=document.querySelector('.sp');if(sp){sp.addEventListener('click',function(){var b=[].slice.call(document.querySelectorAll('.sl button')),k=b.findIndex(function(x){return x.classList.contains('on')});var n=b[(k+1)%b.length];if(n)n.click()});
  sp.addEventListener('mouseleave',function(){var b=document.querySelector('.sl button');if(b)b.dispatchEvent(new Event('mouseleave'))})}
-var fin=document.querySelector('.fin');if(fin)fin.addEventListener('click',function(e){if(e.target.closest('a'))return;window.open('https://ig.me/m/petite.coconut.club','_blank','noopener')});
+var fin=document.querySelector('.fin');if(fin)fin.addEventListener('click',function(e){if(e.target.closest('a'))return;window.location.href='mailto:hello@petitecoconutclub.com?subject=Free%20call%20with%20Petite%20Coconut%20Club'});
 var hero=document.querySelector('.hero'),to=document.getElementById('studios');if(hero&&to)hero.addEventListener('click',function(e){if(e.target.closest('a,button,nav,p,h1'))return;if(window.__lenis)window.__lenis.scrollTo(to,{offset:-10});else to.scrollIntoView({behavior:'smooth'})});
 })();
 </script>
