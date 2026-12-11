@@ -611,13 +611,13 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 (function(){
 var names=['Pilates studios','Gyms','Yoga studios','Barre studios','Personal trainers','Recovery studios','Skin clinics','Massage + spa'];
 var i=0,hold=false;
-function set(k){i=k;document.querySelectorAll('[data-c]').forEach(function(el){el.classList.toggle('on',+el.dataset.c===k)});
+function set(k){i=k;document.querySelectorAll('[data-c]').forEach(function(el){if(el.tagName==='BUTTON')el.classList.remove('on');else el.classList.toggle('on',+el.dataset.c===k)});void document.body.offsetWidth;document.querySelectorAll('button[data-c]').forEach(function(el){if(+el.dataset.c===k)el.classList.add('on')});
 document.querySelectorAll('[data-e]').forEach(function(el){el.setAttribute('aria-pressed',+el.dataset.e===k?'true':'false')});
 var n=document.getElementById('capNum'),m=document.getElementById('capName');if(n)n.textContent='0'+(k+1);if(m)m.textContent=names[k];}
 document.querySelectorAll('[data-e]').forEach(function(el){var k=+el.dataset.e;
 el.addEventListener('mouseenter',function(){hold=true;set(k)});el.addEventListener('click',function(){hold=true;set(k)});});
 document.querySelectorAll('[data-leave]').forEach(function(el){el.addEventListener('mouseleave',function(){hold=false})});
-setInterval(function(){if(!hold)set((i+1)%8)},2800);
+var t=null,sec=document.getElementById('studios');function start(){if(t)return;hold=false;set(0);t=setInterval(function(){if(!hold)set((i+1)%8)},2800);}function stop(){if(t){clearInterval(t);t=null}}if(sec&&'IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)start();else{stop();set(0)}})},{threshold:0.3}).observe(sec);}else{start();}
 document.querySelectorAll('video').forEach(function(v){try{v.muted=true;v.playsInline=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}catch(e){}});
 })();
 </script>
