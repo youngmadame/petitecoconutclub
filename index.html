@@ -431,7 +431,10 @@ details[open] .pl{transform:rotate(45deg)}
 .hero{position:relative;height:max(640px,min(900px,100vh));overflow:hidden;background:#0B1824;color:#FFFFFF}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,10,18,.45) 0%,rgba(5,10,18,0) 22%,rgba(5,10,18,.05) 45%,rgba(5,10,18,.72) 100%)}
-@media (max-width:860px){.sl button .ar{display:none}.sl button{grid-template-columns:40px 1fr}.fdr{flex-direction:column-reverse}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.sgrid{grid-template-columns:1fr!important}}@media (max-width:860px){.c8{grid-column:1 / -1}}</style>
+@media (max-width:860px){.sl button .ar{display:none}.sl button{grid-template-columns:40px 1fr}.fdr{flex-direction:column-reverse}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.sgrid{grid-template-columns:1fr!important}}@media (max-width:860px){.c8{grid-column:1 / -1}}
+/* running cursor, mouse and trackpad only */
+@media (hover:hover) and (pointer:fine){html,body,.hero,.sp,.card .ci,.fin,img,video{cursor:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224.2%22%3E%3Ccircle%20cx%3D%2213%22%20cy%3D%224%22%20r%3D%221.4%22%20fill%3D%22%23FFFFFF%22%2F%3E%3Cpath%20d%3D%22M4%2017l5%201l.75%20-1.5%22%2F%3E%3Cpath%20d%3D%22M15%2021v-4l-4%20-3l1%20-6%22%2F%3E%3Cpath%20d%3D%22M7%2012v-3l5%20-1l3%203l3%201%22%2F%3E%3C%2Fg%3E%3Cg%20stroke%3D%22%230E0E0E%22%20stroke-width%3D%222%22%3E%3Ccircle%20cx%3D%2213%22%20cy%3D%224%22%20r%3D%221.4%22%20fill%3D%22%230E0E0E%22%2F%3E%3Cpath%20d%3D%22M4%2017l5%201l.75%20-1.5%22%2F%3E%3Cpath%20d%3D%22M15%2021v-4l-4%20-3l1%20-6%22%2F%3E%3Cpath%20d%3D%22M7%2012v-3l5%20-1l3%203l3%201%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E') 14 14,auto}a,button,summary,.btn,[role=button]{cursor:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224.2%22%3E%3Ccircle%20cx%3D%2213%22%20cy%3D%224%22%20r%3D%221.4%22%20fill%3D%22%23FFFFFF%22%2F%3E%3Cpath%20d%3D%22M4%2017l5%201l.75%20-1.5%22%2F%3E%3Cpath%20d%3D%22M15%2021v-4l-4%20-3l1%20-6%22%2F%3E%3Cpath%20d%3D%22M7%2012v-3l5%20-1l3%203l3%201%22%2F%3E%3C%2Fg%3E%3Cg%20stroke%3D%22%238E3A24%22%20stroke-width%3D%222%22%3E%3Ccircle%20cx%3D%2213%22%20cy%3D%224%22%20r%3D%221.4%22%20fill%3D%22%238E3A24%22%2F%3E%3Cpath%20d%3D%22M4%2017l5%201l.75%20-1.5%22%2F%3E%3Cpath%20d%3D%22M15%2021v-4l-4%20-3l1%20-6%22%2F%3E%3Cpath%20d%3D%22M7%2012v-3l5%20-1l3%203l3%201%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E') 14 14,pointer}input,textarea,select{cursor:text}.clab{display:none!important}}
+</style>
 <style>
 /* fallback for browsers without scroll-driven animations (Safari, Firefox) */
 .nosda .rv{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
@@ -663,15 +666,7 @@ document.querySelectorAll('.card').forEach(function(c){var ci=c.querySelector('.
 document.querySelectorAll('#work figure').forEach(function(f){tilt(f,f,12)});
 /* magnetic buttons */
 document.querySelectorAll('.btn').forEach(function(b){b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.28)+'px,'+((e.clientY-r.top-r.height/2)*.4)+'px)'});b.addEventListener('mouseleave',function(){b.style.transform=''})});
-/* label that follows the mouse over photos, in the accent colour */
-var lab=document.createElement('div');lab.className='clab';document.body.appendChild(lab);
-var x=0,y=0,lx=0,ly=0;addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY});
-(function loop(){lx+=(x-lx)*.2;ly+=(y-ly)*.2;lab.style.transform='translate('+(lx+18)+'px,'+(ly+18)+'px)';requestAnimationFrame(loop)})();
-var map=[['.card .ci',"See what's included",'#0E0E0E'],['.sp','Next studio','#0E0E0E'],['.fin','Book a discovery call','#0E0E0E'],['.hero','Scroll down','#FFFFFF']];
-document.addEventListener('mouseover',function(e){var t=e.target,hit=null;
- for(var i=0;i<map.length;i++){var el=t.closest(map[i][0]);if(el){hit=map[i];break}}
- if(hit&&!t.closest('a,button,summary,details,nav,p,h1,h2,h3')){lab.textContent=hit[1];lab.style.background=hit[2];lab.style.color=hit[2]==='#FFFFFF'?'#0E0E0E':'#FFFFFF';lab.classList.add('on')}
- else lab.classList.remove('on')});
+
 })();
 </script>
 <script>
