@@ -736,5 +736,19 @@ var hero=document.querySelector('.hero'),to=document.getElementById('studios');i
 })();
 </script>
 <script>(function(){var c=document.getElementById("pcards");if(!c)return;var b=document.querySelectorAll(".ptabs button");function go(p){c.setAttribute("data-path",p);b.forEach(function(x){x.setAttribute("aria-selected",x.getAttribute("data-path")===p?"true":"false")});}b.forEach(function(x,i){x.addEventListener("click",function(){go(x.getAttribute("data-path"))});x.addEventListener("keydown",function(e){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){var n=b[(i+1)%b.length];n.focus();go(n.getAttribute("data-path"));}})});go("new");})();</script>
+<!-- Calendly pop-up + Meta Lead on confirmed booking -->
+<script>(function(){
+var URL="https://calendly.com/hello-petitecoconutclub",ready=false,sent={};
+function load(){if(document.getElementById("cal-js"))return;
+var l=document.createElement("link");l.rel="stylesheet";l.href="https://assets.calendly.com/assets/external/widget.css";document.head.appendChild(l);
+var s=document.createElement("script");s.id="cal-js";s.async=true;s.src="https://assets.calendly.com/assets/external/widget.js";
+s.onload=function(){ready=!!(window.Calendly&&Calendly.initPopupWidget)};document.head.appendChild(s);}
+if(document.readyState==="complete")setTimeout(load,1500);else window.addEventListener("load",function(){setTimeout(load,1500)});
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="'+URL+'"]');
+if(!a||!ready||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();Calendly.initPopupWidget({url:URL});},true);
+window.addEventListener("message",function(e){if(e.origin!=="https://calendly.com"||!e.data||e.data.event!=="calendly.event_scheduled")return;
+var p=e.data.payload||{},k=(p.invitee&&p.invitee.uri)||(p.event&&p.event.uri)||"booking";
+if(sent[k])return;sent[k]=1;if(window.fbq)fbq("track","Lead");});
+})();</script>
 </body>
 </html>
