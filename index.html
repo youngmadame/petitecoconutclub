@@ -743,7 +743,7 @@ function load(){if(document.getElementById("cal-js"))return;
 var l=document.createElement("link");l.rel="stylesheet";l.href="https://assets.calendly.com/assets/external/widget.css";document.head.appendChild(l);
 var s=document.createElement("script");s.id="cal-js";s.async=true;s.src="https://assets.calendly.com/assets/external/widget.js";
 s.onload=function(){ready=!!(window.Calendly&&Calendly.initPopupWidget)};document.head.appendChild(s);}
-if(document.readyState==="complete")setTimeout(load,1500);else window.addEventListener("load",function(){setTimeout(load,1500)});
+load();
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="'+URL+'"]');
 if(!a||!ready||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();Calendly.initPopupWidget({url:URL});},true);
 window.addEventListener("message",function(e){if(e.origin!=="https://calendly.com"||!e.data||e.data.event!=="calendly.event_scheduled")return;
