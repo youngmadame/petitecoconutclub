@@ -838,7 +838,7 @@ if(sent[k])return;sent[k]=1;if(window.fbq)fbq("track","Lead");});
 <div class="ckf">
 <h2 id="ck-t">Free studio check</h2>
 <p class="ckl ckin">Send us your Instagram or website. Within three business days, Hana will email you with what's working, what could be better and three easy changes you can make right away. It's free, and you can book a free call too if you'd like to talk it through.</p>
-<form novalidate method="POST" action="https://formsubmit.co/hello@petitecoconutclub.com">
+<form novalidate method="POST" action="https://api.web3forms.com/submit">
 <label>Your name<input type="text" name="name" autocomplete="name" required></label>
 <label>Email<input type="email" name="email" autocomplete="email" required></label>
 <label>Studio Instagram or website<input type="text" name="studio" placeholder="@yourstudio or yourstudio.com" required></label>
@@ -848,11 +848,11 @@ if(sent[k])return;sent[k]=1;if(window.fbq)fbq("track","Lead");});
 </div></fieldset>
 <label><span class="ckq">Anything you'd like us to look at?</span> <span style="font-weight:400;color:#5A5A5A">(optional)</span><textarea name="notes" rows="2"></textarea></label>
 <input type="hidden" name="interest" value="Free studio check">
-<input type="hidden" name="_subject" value="Free studio check">
-<input type="hidden" name="_next" value="https://petitecoconutclub.com/?sent=check">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
-<input class="ckh" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="access_key" value="b2b31fe2-ffeb-4335-ad35-42fc530942d5">
+<input type="hidden" name="subject" value="Free studio check">
+<input type="hidden" name="from_name" value="Petite Coconut Club website">
+<input type="hidden" name="redirect" value="https://petitecoconutclub.com/?sent=check">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 <button type="submit" class="btn bk cks"><span class="ckbt">Request my free check</span> <span class="ar" aria-hidden="true">→</span></button>
 <p class="ckm" role="status" aria-live="polite"></p>
 </form>
@@ -881,13 +881,22 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList
 if(location.hash==="#check")open();
 form.addEventListener("input",function(){if(!btn.disabled)msg.textContent="";});
 form.addEventListener("submit",function(e){
+e.preventDefault();if(sent)return;
 var d={};new FormData(form).forEach(function(v,k){d[k]=String(v).trim();});
-if(d._honey){e.preventDefault();return;}
-if(!d.name||!d.email||!/^\S+@\S+\.\S+$/.test(d.email)||!d.studio||!d.stage){e.preventDefault();msg.textContent="Please fill in your name, email, studio and where you're at.";return;}
+if(form.querySelector("input[name=botcheck]").checked)return;
+if(!d.name||!d.email||!/^\S+@\S+\.\S+$/.test(d.email)||!d.studio||!d.stage){msg.textContent="Please fill in your name, email, studio and where you're at.";return;}
 var mode=d.interest==="Brand photo set"?"photos":"check";
-form.querySelector("input[name=_subject]").value=d.interest+": "+d.studio;
-form.querySelector("input[name=_next]").value="https://petitecoconutclub.com/?sent="+mode;
+form.querySelector("input[name=subject]").value=d.interest+": "+d.studio;
+form.querySelector("input[name=redirect]").value="https://petitecoconutclub.com/?sent="+mode;
 btn.disabled=true;msg.textContent="Sending...";
+var fd=new FormData(form);fd.delete("botcheck");fd.append("replyto",d.email);
+var done=false,timer=setTimeout(function(){if(!done){done=true;form.submit();}},12000);
+fetch(form.action,{method:"POST",headers:{"Accept":"application/json"},body:fd})
+.then(function(r){return r.json();}).then(function(j){
+if(done)return;done=true;clearTimeout(timer);
+if(j&&j.success){sent=true;if(window.fbq)fbq("track","Lead",{content_name:d.interest});m.querySelector(".ckf").hidden=true;m.querySelector(".ckok").hidden=false;m.querySelector(".ckd").focus();}
+else{form.submit();}
+}).catch(function(){if(done)return;done=true;clearTimeout(timer);form.submit();});
 });
 var sp=new URLSearchParams(location.search),done=sp.get("sent");
 if(done==="check"||done==="photos"){
