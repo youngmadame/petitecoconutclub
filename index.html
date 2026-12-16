@@ -194,7 +194,7 @@
             "itemOffered": {
               "@type": "Service",
               "name": "Email set up",
-              "description": "A welcome email series and a newsletter template, added to any package."
+              "description": "Email flows set up on Klaviyo to manage your clients: a signup form on your website, a welcome flow, a win-back flow and a newsletter template in your brand. Added to any package."
             },
             "priceSpecification": {
               "@type": "PriceSpecification",
@@ -653,11 +653,11 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 <div class="pt">
 <span class="lab mut">Add to any package</span>
 <h3 class="nm" style="margin:0">Email set up</h3>
-<p>Turn new visitors into regulars. We set up your emails so every new subscriber gets a warm welcome and you have a newsletter ready to send.</p>
+<p>We set up your email flows on Klaviyo, so new clients get a welcome, regulars keep hearing from you, and quiet clients get a nudge to come back.</p>
 </div>
 <div class="pt">
 <p class="pr" style="margin-top:0"><span>From $1,200</span><span class="lab mut">Added to any package</span></p>
-<details><summary><span class="lab">What's included</span><span class="pl" aria-hidden="true">+</span></summary><ul><li>Your email tool set up, such as Mailchimp, Klaviyo or Flodesk</li><li>A signup form on your website</li><li>A welcome series for new subscribers</li><li>A newsletter template in your brand</li><li>One round of changes</li></ul></details>
+<details><summary><span class="lab">What's included</span><span class="pl" aria-hidden="true">+</span></summary><ul><li>Klaviyo set up and connected to your website</li><li>A signup form on your website</li><li>A welcome flow for new clients</li><li>A win-back flow for clients who haven't been in for a while</li><li>A newsletter template in your brand</li><li>One round of changes</li></ul></details>
 <a href="#check" data-check="email" class="btn bk">Ask about email set up <span class="ar" aria-hidden="true">→</span></a>
 </div>
 </div>
@@ -883,7 +883,7 @@ var m=document.getElementById("check");if(!m)return;
 var form=m.querySelector("form"),msg=m.querySelector(".ckm"),btn=m.querySelector("button[type=submit]"),last=null,sent=false;
 var MODES={check:{t:"Free studio check",i:"Send us your Instagram or website. Within three business days, Hana will email you with what's working, what could be better and three easy changes you can make right away. It's free, and you can book a free call too if you'd like to talk it through.",b:"Request my free check",q:"Anything you'd like us to look at?",v:"Free studio check",ot:"Thanks, we've got it.",oc:"Hana will email you from hello@petitecoconutclub.com within three business days. Keep an eye on your inbox, and your junk folder just in case."},
 photos:{t:"Brand photo set",i:"Tell us about your studio. Within two business days, we'll reply with a fixed price and the next steps for 12 photos made only for you.",b:"Ask about a photo set",q:"What will you use the photos for?",v:"Brand photo set",ot:"Thanks, we'll be in touch.",oc:"You'll hear from hello@petitecoconutclub.com within two business days. Keep an eye on your inbox, and your junk folder just in case."},
-email:{t:"Email set up",i:"Tell us about your studio. Within two business days, we'll reply with a fixed price and the next steps for your email set up.",b:"Ask about email set up",q:"Which email tool do you use, if any?",v:"Email set up",ot:"Thanks, we'll be in touch.",oc:"You'll hear from hello@petitecoconutclub.com within two business days. Keep an eye on your inbox, and your junk folder just in case."}};
+email:{t:"Email set up",i:"Tell us about your studio. Within two business days, we'll reply with a fixed price and the next steps for your email set up.",b:"Ask about email set up",q:"Do you already use Klaviyo or another email tool?",v:"Email set up",ot:"Thanks, we'll be in touch.",oc:"You'll hear from hello@petitecoconutclub.com within two business days. Keep an eye on your inbox, and your junk folder just in case."}};
 function setMode(k){var c=MODES[k]||MODES.check;if(sent)return;m.querySelector("#ck-t").textContent=c.t;m.querySelector(".ckin").textContent=c.i;m.querySelector(".ckbt").textContent=c.b;m.querySelector(".ckq").textContent=c.q;form.querySelector("input[name=interest]").value=c.v;m.querySelector(".ckot").textContent=c.ot;m.querySelector(".ckoc").textContent=c.oc;}
 function open(k){setMode(typeof k==="string"?k:"check");last=document.activeElement;m.classList.add("on");m.setAttribute("aria-hidden","false");document.documentElement.style.overflow="hidden";setTimeout(function(){var i=m.querySelector(sent?".ckd":"input[name=name]");if(i)i.focus();},30);}
 function close(){m.classList.remove("on");m.setAttribute("aria-hidden","true");document.documentElement.style.overflow="";if(location.hash==="#check")history.replaceState(null,"",location.pathname+location.search);if(last&&last.focus)last.focus();}
