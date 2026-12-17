@@ -510,8 +510,8 @@ details[open] .pl{transform:rotate(45deg)}
 .nosda .rd .w{opacity:.16;transition:opacity .5s ease}
 .nosda .rd.in .w{opacity:1}
 /* more hover life, all browsers */
-#work figure img{transition:transform 1s cubic-bezier(.2,.7,.2,1)}
-#work figure:hover img{transform:scale(1.08)}
+#campaigns figure img{transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+#campaigns figure:hover img{transform:scale(1.08)}
 .fph{overflow:hidden}.fph img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}.fph:hover img{transform:scale(1.04)}
 .fin img{transition:transform 2s cubic-bezier(.2,.7,.2,1)}.fin:hover img{transform:scale(1.03)}
 @media (prefers-reduced-motion:reduce){.nosda .rv,.nosda .shf,.nosda .hr,.nosda .cu,.nosda .cu img{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}}
@@ -542,10 +542,10 @@ html.mouse .v9 summary:focus-visible,html.mouse .v9 a:focus-visible,html.mouse .
 .card:hover .ci .tag{transform:none;opacity:1}
 
 /* work tiles and founder photo: colour wash on hover */
-#work figure{position:relative}
-#work figure::after{content:"";position:absolute;inset:0;background:#1F3D63;mix-blend-mode:multiply;opacity:0;transition:opacity .5s}
-#work figure:nth-child(2)::after{background:#8E3A24}#work figure:nth-child(3)::after{background:#2B5878}#work figure:nth-child(4)::after{background:#7A3A22}
-#work figure:hover::after{opacity:0}
+#campaigns figure{position:relative}
+#campaigns figure::after{content:"";position:absolute;inset:0;background:#1F3D63;mix-blend-mode:multiply;opacity:0;transition:opacity .5s}
+#campaigns figure:nth-child(2)::after{background:#8E3A24}#campaigns figure:nth-child(3)::after{background:#2B5878}#campaigns figure:nth-child(4)::after{background:#7A3A22}
+#campaigns figure:hover::after{opacity:0}
 /* magnetic buttons */
 .btn{transition:transform .4s cubic-bezier(.2,.7,.2,1),background .3s,color .3s,border-color .3s;will-change:transform}
 /* cursor label over photos, mouse and trackpad only */
@@ -575,8 +575,7 @@ footer a.ul:hover{opacity:.6}
 .card li:hover{transform:translateX(6px)}
 .card li:hover::before{transform:scale(1.7)}
 /* photos you can click */
-.card .ci,.v9 .sp,.fin,.hero{cursor:pointer}
-.hero h1,.hero p{cursor:auto}
+.card .ci,.v9 .sp,.fin{cursor:pointer}
 /* package cards: prices and timings sit on one line across all cards; titles in a black box */
 .card>p{display:flex;flex-direction:column;justify-content:space-between}
 .card>p .pr{margin-top:auto;padding-top:14px}
@@ -605,6 +604,42 @@ fbq('track', 'PageView');
     })(window, document, "clarity", "script", "ztsifd921c");
 </script>
 <!-- End Microsoft Clarity -->
+<style>
+/* founder credit under the hero */
+.cred{display:flex;align-items:center;gap:16px;padding-top:18px;padding-bottom:18px;border-bottom:1.5px solid #0E0E0E}
+.cred img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:none;background:#EEECE8}
+.cred p{font-size:clamp(15px,1.15vw,18px);line-height:1.4;letter-spacing:-.015em;margin:0;flex:1}
+.isf{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:1.14em;letter-spacing:-.005em}
+.cred .lab{white-space:nowrap}
+@media (max-width:760px){.cred{align-items:flex-start;gap:12px}.cred img{width:40px;height:40px}.cred .lab{display:none}}
+/* featured studio work */
+.fw .tg{display:inline-block;background:#0E0E0E;color:#FFFFFF;padding:5px 9px}
+.fw .bf{position:relative;background:#E6E3DD;padding:28px 0 0;overflow:hidden}
+.fw .bf::before{content:"";position:absolute;top:11px;left:14px;width:7px;height:7px;border-radius:50%;background:#B9B5AE;box-shadow:13px 0 0 #B9B5AE,26px 0 0 #B9B5AE}
+.fw .bf img{display:block;width:100%;height:auto;aspect-ratio:16/10}
+.fw .bf .tagw{position:absolute;top:3px;right:8px;z-index:2;padding:3px 8px;font-size:11px;line-height:16px}
+.fw .phs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,32px);margin-top:clamp(20px,2.4vw,36px)}
+.fw figure{margin:0;display:flex;flex-direction:column;gap:12px}
+.fw .ph{border-radius:clamp(22px,2.4vw,36px);overflow:hidden;border:clamp(5px,.55vw,8px) solid #0E0E0E;background:#0E0E0E}
+.fw .ph img{display:block;width:100%;height:auto;aspect-ratio:390/844}
+.fw figcaption{display:flex;flex-direction:column;gap:4px}
+.fw figcaption b{font-size:16px;font-weight:500;letter-spacing:-.02em}
+.fw figcaption span{font-size:14px;line-height:1.45;color:#5A5A5A}
+.fw .lw{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,4vw,72px);margin-top:clamp(40px,5vw,80px);align-items:start}
+.fw .ig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+.fw .ig img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.fw .why{display:flex;flex-direction:column;gap:16px;border-top:1.5px solid #0E0E0E;padding-top:16px}
+.fw .why h3{font-size:clamp(26px,2.4vw,38px);font-weight:500;letter-spacing:-.045em;line-height:1.02;margin:0;max-width:16ch}
+.fw .why p{margin:0}
+.fw .why .btn{align-self:flex-start;margin-top:6px}
+@media (max-width:860px){
+.fw .phs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:clamp(20px,3.4vw,48px);margin-left:calc(-1 * clamp(20px,3.4vw,48px));margin-right:calc(-1 * clamp(20px,3.4vw,48px));padding:0 clamp(20px,3.4vw,48px) 6px;scrollbar-width:none}
+.fw .phs::-webkit-scrollbar{display:none}
+.fw .phs figure{flex:0 0 62%;scroll-snap-align:start}
+.fw .lw{grid-template-columns:1fr}
+.fw .bf{padding-top:26px}.fw .bf::before{top:8px;left:10px;width:6px;height:6px;box-shadow:11px 0 0 #B9B5AE,22px 0 0 #B9B5AE}.fw .bf .tagw{top:2px;right:6px;padding:1px 6px;font-size:10px;line-height:16px}
+}
+</style>
 </head>
 <body>
 <!-- Meta Pixel Code (no JavaScript) -->
@@ -619,18 +654,39 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 <div class="shade" aria-hidden="true"></div><div class="gr" aria-hidden="true"></div>
 <nav aria-label="Main" class="px nav" style="position:absolute;top:0;left:0;right:0;grid-template-columns:1fr auto">
 <a href="#top" style="display:flex;flex-direction:column;gap:5px"><span class="wm" style="font-size:22px"><span class="p">petite</span><span class="cc">Coconut Club</span></span><span class="hm" style="font-size:13px;line-height:1.3;opacity:.8">Based in Melbourne, working worldwide</span></a>
-<div class="hm" style="display:flex;justify-content:flex-end;gap:34px;font-size:14px;font-weight:500"><a class="ul" href="#studios">Who we help</a><a class="ul" href="#services">Services</a><a class="ul" href="#founder">About</a><a class="ul" href="#work">Work</a></div>
+<div class="hm" style="display:flex;justify-content:flex-end;gap:34px;font-size:14px;font-weight:500"><a class="ul" href="#studios">Who we help</a><a class="ul" href="#work">Work</a><a class="ul" href="#services">Services</a><a class="ul" href="#founder">About</a></div>
 </nav>
 <div class="px hct" style="position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:clamp(32px,3.4vw,48px);display:flex;flex-direction:column;gap:26px">
 <h1 class="h1" style="font-size:clamp(44px,6.2vw,96px)"><span class="ln oa6"><span class="d1">A creative house for</span></span> <span class="ln oa6"><span class="d2">wellness studios.</span></span></h1>
-<div class="stack" style="display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap"><p class="lead fi d3" style="max-width:44ch">Brand, website, photos, email and socials, all from one team and ready in one to five weeks.</p><div class="fi d4" style="display:flex;gap:10px;flex-wrap:wrap"><a href="#check" data-check class="btn bw">Get a free studio check <span class="ar" aria-hidden="true">→</span></a><a href="#services" class="btn bo">See services</a></div></div>
+<div class="stack" style="display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap"><p class="lead fi d3" style="max-width:46ch">Big-brand creative direction, from your first website to a full rebrand. We design the whole path, from finding your studio online to booking a first class.</p><div class="fi d4" style="display:flex;gap:10px;flex-wrap:wrap"><a href="#check" data-check class="btn bw">Get my free studio check <span class="ar" aria-hidden="true">→</span></a><a href="#work" class="btn bo">View studio work</a></div></div>
 </div>
 </header>
+<div class="px cred"><img src="hana-avatar.webp" alt="" width="48" height="48" decoding="async"><p>Led by Hana Hong, a Melbourne creative director with 14 years of brand experience, including campaigns for <span class="isf">Sephora</span> and <span class="isf">PAIRE</span>.</p><a class="ul lab" href="#founder">About Hana ↓</a></div>
 <section id="studios" class="px sec">
 <div class="sh"><h2 class="h2 hr oa8">Every wellness brand is beige and green. Yours doesn't have to be.</h2><p class="lead shf" style="max-width:none">We start by learning what you do and who it's for, so your brand stands out for the right reasons.</p></div>
 <div class="g12 split" style="row-gap:28px;align-items:stretch">
 <ul class="c5 sl"><li><button type="button" style="--hc:#2B5878" aria-pressed="true" data-e="0" class="on" data-c="0" data-leave=""><span class="lab">01</span><span class="nm">Pilates studios</span><span class="lab ar">Reformer + mat →</span><span class="bar" aria-hidden="true"></span></button></li><li><button type="button" style="--hc:#8E3A24" aria-pressed="false" data-e="1" class="" data-c="1" data-leave=""><span class="lab">02</span><span class="nm">Gyms</span><span class="lab ar">Strength + conditioning →</span><span class="bar" aria-hidden="true"></span></button></li><li><button type="button" style="--hc:#2B5878" aria-pressed="false" data-e="2" class="" data-c="2" data-leave=""><span class="lab">03</span><span class="nm">Yoga studios</span><span class="lab ar">Flow + hot yoga →</span><span class="bar" aria-hidden="true"></span></button></li><li><button type="button" style="--hc:#8E3A24" aria-pressed="false" data-e="3" class="" data-c="3" data-leave=""><span class="lab">04</span><span class="nm">Barre studios</span><span class="lab ar">Sculpt + tone →</span><span class="bar" aria-hidden="true"></span></button></li><li><button type="button" style="--hc:#1F3D63" aria-pressed="false" data-e="4" class="" data-c="4" data-leave=""><span class="lab">05</span><span class="nm">Personal trainers</span><span class="lab ar">One on one →</span><span class="bar" aria-hidden="true"></span></button></li><li><button type="button" style="--hc:#1F3D63" aria-pressed="false" data-e="5" class="" data-c="5" data-leave=""><span class="lab">06</span><span class="nm">Recovery studios</span><span class="lab ar">Sauna + cold plunge →</span><span class="bar" aria-hidden="true"></span></button></li><li><button type="button" style="--hc:#2B5878" aria-pressed="false" data-e="6" class="" data-c="6" data-leave=""><span class="lab">07</span><span class="nm">Skin clinics</span><span class="lab ar">Facials + treatments →</span><span class="bar" aria-hidden="true"></span></button></li><li><button type="button" style="--hc:#7A3A22" aria-pressed="false" data-e="7" class="" data-c="7" data-leave=""><span class="lab">08</span><span class="nm">Massage + spa</span><span class="lab ar">Body treatments →</span><span class="bar" aria-hidden="true"></span></button></li></ul>
 <div class="c7 sp cu"><img class="on" data-c="0" src="782871af.webp" srcset="782871af-1200.webp 1200w, 782871af.webp 2097w" sizes="(max-width: 760px) 100vw, 60vw" alt="A woman lying on a pilates reformer with both feet in the loop straps against a blue backdrop" loading="lazy" decoding="async" style="object-position:50% 50%"><img class="" data-c="1" src="583dcec3.webp" srcset="583dcec3-1200.webp 1200w, 583dcec3.webp 2043w" sizes="(max-width: 760px) 100vw, 60vw" alt="A strong woman holding a loaded barbell against a rust red backdrop" loading="lazy" decoding="async" style="object-position:50% 66%"><img class="" data-c="2" src="821c2ae5.webp" srcset="821c2ae5-1200.webp 1200w, 821c2ae5.webp 2800w" sizes="(max-width: 760px) 100vw, 60vw" alt="A woman in a white yoga set standing in tree pose on a mat against a slate blue backdrop" loading="lazy" decoding="async" style="object-position:50% 50%"><img class="" data-c="3" src="034a9bf6.webp" srcset="034a9bf6-1200.webp 1200w, 034a9bf6.webp 2800w" sizes="(max-width: 760px) 100vw, 60vw" alt="A woman in a chocolate brown long-sleeve top, leggings and cream grip socks rising onto her toes at a ballet barre against a rust red wall" loading="lazy" decoding="async" style="object-position:60% 50%"><img class="" data-c="4" src="a236b23b.webp" srcset="a236b23b-1200.webp 1200w, a236b23b.webp 2800w" sizes="(max-width: 760px) 100vw, 60vw" alt="A personal trainer with his arms folded watching a woman do a dumbbell row against a deep blue backdrop" loading="lazy" decoding="async" style="object-position:50% 40%"><img class="" data-c="5" src="4a41bcd9.webp" srcset="4a41bcd9-1200.webp 1200w, 4a41bcd9.webp 2352w" sizes="(max-width: 760px) 100vw, 60vw" alt="A man resting with his eyes closed in a black ice bath full of crushed ice against a deep blue backdrop" loading="lazy" decoding="async" style="object-position:50% 30%"><img class="" data-c="6" src="2274091b.webp" alt="A woman with glowing skin and wet hair against a powder blue backdrop" loading="lazy" decoding="async" style="object-position:50% 50%"><img class="" data-c="7" src="ca041297.webp" srcset="ca041297-1200.webp 1200w, ca041297.webp 2800w" sizes="(max-width: 760px) 100vw, 60vw" alt="A therapist's hands gliding down a woman's oiled back as she lies face down on a massage table in a warm brown room" loading="lazy" decoding="async" style="object-position:50% 50%"><div class="sd" aria-hidden="true"></div><div class="gr" aria-hidden="true"></div><div class="cap"><span class="lab"><span id="capNum">01</span> / 08</span><span style="font-size:clamp(28px,3vw,44px);font-weight:500;letter-spacing:-.04em;line-height:1"><span id="capName">Pilates studios</span></span></div></div>
+</div>
+</section>
+<section id="work" class="px sec fw">
+<div class="sh"><span class="lab mut">Featured work / Concept project</span><h2 class="h2 hr oa8">Blue Hour Reformer</h2><p class="lead shf" style="max-width:60ch">A Pilates studio we made up to show a full project, from the first look online to a first class booked: website, timetable, first-visit offer, booking and Instagram.</p></div>
+<div class="bf rv"><span class="lab tagw">Concept</span><img src="bh-home.webp" srcset="bh-home-1200.webp 1200w, bh-home.webp 2000w" sizes="(max-width: 760px) 100vw, 90vw" alt="Homepage for Blue Hour Reformer, a concept Pilates studio, with an intro offer of 3 classes for $59 and today's next classes on the first screen" loading="lazy" decoding="async"></div>
+<div class="phs">
+<figure class="rv"><div class="ph"><img src="bh-tt.webp" alt="Mobile timetable with classes for first timers tagged and spots left shown" loading="lazy" decoding="async"></div><figcaption><b>01 Timetable</b><span>First-timer classes are tagged, and spots left are shown before anyone taps.</span></figcaption></figure>
+<figure class="rv"><div class="ph"><img src="bh-offer.webp" alt="Mobile first visit page with the intro offer and what to expect" loading="lazy" decoding="async"></div><figcaption><b>02 First visit</b><span>The offer and what to expect on one page, so nobody turns up unsure.</span></figcaption></figure>
+<figure class="rv"><div class="ph"><img src="bh-checkout.webp" alt="Mobile checkout step with class details and Apple Pay" loading="lazy" decoding="async"></div><figcaption><b>03 Your details</b><span>Three fields and Apple Pay, inside the studio's own brand.</span></figcaption></figure>
+<figure class="rv"><div class="ph"><img src="bh-booked.webp" alt="Mobile booking confirmation showing classes left on the intro offer" loading="lazy" decoding="async"></div><figcaption><b>04 Booked</b><span>Shows what's left on the offer and asks for the next class right away.</span></figcaption></figure>
+</div>
+<div class="lw">
+<div class="ig rv" aria-label="Instagram grid for Blue Hour Reformer"><img src="bh-g1.webp" alt="" loading="lazy" decoding="async"><img src="bh-g2.webp" alt="Post: 3 classes for $59" loading="lazy" decoding="async"><img src="bh-g3.webp" alt="" loading="lazy" decoding="async"><img src="bh-g4.webp" alt="Post: Bring water. That's it." loading="lazy" decoding="async"><img src="bh-g5.webp" alt="" loading="lazy" decoding="async"><img src="bh-g6.webp" alt="Post: 6am to 8pm, Monday to Friday" loading="lazy" decoding="async"><img src="bh-g7.webp" alt="" loading="lazy" decoding="async"><img src="bh-g8.webp" alt="" loading="lazy" decoding="async"><img src="bh-g9.webp" alt="Blue Hour Reformer logo post" loading="lazy" decoding="async"></div>
+<div class="why rv">
+<span class="lab mut">Why it works</span>
+<h3>Booking starts on the first screen.</h3>
+<p class="bd">Many studio sites send people to a separate timetable that looks nothing like the brand. Here, the intro offer and today's next classes sit on the homepage, so someone new can pick a class and pay in three steps on their phone. The Instagram grid repeats the same offer and first-visit info, so the feed and the site tell one story.</p>
+<p class="bd" style="font-size:14px">This is a concept we made ourselves, not client work. Photos were made with AI.</p>
+<a href="#check" data-check class="btn bk">Get my free studio check <span class="ar" aria-hidden="true">→</span></a>
+</div>
 </div>
 </section>
 <section id="services" class="pk sec">
@@ -668,7 +724,7 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 <div class="fdr" style="display:flex;justify-content:space-between;align-items:flex-start;gap:clamp(28px,5vw,80px)">
 <div style="display:flex;flex-direction:column;gap:clamp(18px,2vw,26px);min-width:0;flex:1">
 <h2 class="hr oa6" style="font-size:clamp(30px,3.6vw,54px);font-weight:500;letter-spacing:-.045em;line-height:1.04;max-width:24ch">Run by a creative director with 14 years of brand work, including <span style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em">Sephora</span>.</h2><p class="bd" style="font-size:16px;max-width:58ch">Hana Hong has led campaigns for global and Australian brands in beauty and fashion. Now she brings that same work to wellness studios in Melbourne and around the world.</p>
-<div id="work" style="display:flex;flex-direction:column;gap:8px;width:100%;max-width:560px"><div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1vw,12px)"><figure class="rv" style="margin:0;aspect-ratio:4/5;overflow:hidden;background:#EEECE8"><img src="306a6c45.webp" alt="Sephora campaign by Hana Hong, two women smiling on a lime green backdrop" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></figure><figure class="rv" style="margin:0;aspect-ratio:4/5;overflow:hidden;background:#EEECE8"><img src="dedfffe5.webp" alt="PAIRE campaign by Hana Hong, two women sitting on a country road" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></figure><figure class="rv" style="margin:0;aspect-ratio:4/5;overflow:hidden;background:#EEECE8"><img src="375ca578.webp" alt="Pilates campaign by Hana Hong, a woman on a tower with her feet in straps" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></figure><figure class="rv" style="margin:0;aspect-ratio:4/5;overflow:hidden;background:#EEECE8"><img src="7bd85b1a.webp" alt="Boxing campaign by Hana Hong, a man wrapping his hands beside the ring" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></figure></div><p class="bd" style="font-size:13px;margin:0">Creative direction and art direction by Hana Hong.</p></div>
+<div id="campaigns" style="display:flex;flex-direction:column;gap:8px;width:100%;max-width:560px"><div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1vw,12px)"><figure class="rv" style="margin:0;aspect-ratio:4/5;overflow:hidden;background:#EEECE8"><img src="306a6c45.webp" alt="Sephora campaign by Hana Hong, two women smiling on a lime green backdrop" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></figure><figure class="rv" style="margin:0;aspect-ratio:4/5;overflow:hidden;background:#EEECE8"><img src="dedfffe5.webp" alt="PAIRE campaign by Hana Hong, two women sitting on a country road" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></figure><figure class="rv" style="margin:0;aspect-ratio:4/5;overflow:hidden;background:#EEECE8"><img src="375ca578.webp" alt="Pilates campaign by Hana Hong, a woman on a tower with her feet in straps" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></figure><figure class="rv" style="margin:0;aspect-ratio:4/5;overflow:hidden;background:#EEECE8"><img src="7bd85b1a.webp" alt="Boxing campaign by Hana Hong, a man wrapping his hands beside the ring" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></figure></div><p class="bd" style="font-size:13px;margin:0">Creative direction and art direction by Hana Hong.</p></div>
 <div class="sgrid" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(16px,2.4vw,36px);row-gap:28px;margin-top:clamp(6px,1vw,14px)"><div class="rv" style="border-top:1.5px solid #0E0E0E;padding-top:14px;display:flex;flex-direction:column;gap:8px"><h3 style="font-size:20px;font-weight:500;letter-spacing:-.025em;line-height:1.2">A big-brand look without the big-agency price</h3><p class="bd" style="font-size:15px">The same campaign thinking used for brands like Sephora, applied to your business.</p></div><div class="rv" style="border-top:1.5px solid #0E0E0E;padding-top:14px;display:flex;flex-direction:column;gap:8px"><h3 style="font-size:20px;font-weight:500;letter-spacing:-.025em;line-height:1.2">Experience across cultures</h3><p class="bd" style="font-size:15px">From K-beauty campaigns to global beauty and fashion brands, Hana brings a fresh point of view, so your brand won't look like everyone else's.</p></div><div class="rv" style="border-top:1.5px solid #0E0E0E;padding-top:14px;display:flex;flex-direction:column;gap:8px"><h3 style="font-size:20px;font-weight:500;letter-spacing:-.025em;line-height:1.2">Research first, then design</h3><p class="bd" style="font-size:15px">Years with direct-to-consumer brands means we start by studying your customers and competitors, so your brand doesn't just look good, it makes sense.</p></div><div class="rv" style="border-top:1.5px solid #0E0E0E;padding-top:14px;display:flex;flex-direction:column;gap:8px"><h3 style="font-size:20px;font-weight:500;letter-spacing:-.025em;line-height:1.2">One creative lead, start to finish</h3><p class="bd" style="font-size:15px">Hana leads every part herself, so your brand, site, photos and socials feel like one brand, and you always deal with the same person.</p></div></div>
 </div>
 <figure class="fph rv" style="flex:none;width:clamp(220px,24vw,340px);margin:0"><img src="29151e4b.webp" srcset="29151e4b-1200.webp 1200w, 29151e4b.webp 1932w" sizes="(max-width: 760px) 100vw, 60vw" alt="Hana Hong, founder and creative director of Petite Coconut Club, sitting on a black chair in a black halter top and pinstripe trousers" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 50%"><figcaption class="lab mut" style="margin-top:10px;white-space:nowrap">Hana Hong, founder</figcaption></figure>
@@ -761,20 +817,20 @@ addEventListener('mousedown',function(){H.classList.add('mouse')});
 addEventListener('keydown',function(e){if(e.key==='Tab')H.classList.remove('mouse')});
 })();
 </script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
 <script>
 (function(){
 var fine=matchMedia('(hover:hover) and (pointer:fine)').matches, calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* smooth inertia scrolling */
-if(!calm&&fine&&window.Lenis){try{var lenis=new Lenis({duration:1.15,smoothWheel:true});window.__lenis=lenis;(function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now());
+function smooth(){try{var lenis=new Lenis({duration:1.15,smoothWheel:true});window.__lenis=lenis;(function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now());
 document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');var t=id.length>1&&document.querySelector(id);if(t){e.preventDefault();lenis.scrollTo(t,{offset:-10})}})});}catch(e){}}
+if(!calm&&fine){var ls=document.createElement("script");ls.src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js";ls.async=true;ls.onload=function(){if(window.Lenis)smooth()};document.head.appendChild(ls);}
 /* labels inside package photos */
 if(!fine||calm)return;
 /* 3D tilt on package cards and work tiles */
 function tilt(el,box,amt){el.addEventListener('mousemove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;box.style.transform='perspective(900px) rotateY('+(x*amt)+'deg) rotateX('+(-y*amt)+'deg) scale(1.02)'});
  el.addEventListener('mouseleave',function(){box.style.transform=''})}
 document.querySelectorAll('.card').forEach(function(c){var ci=c.querySelector('.ci');if(ci)tilt(c,ci,9)});
-document.querySelectorAll('#work figure').forEach(function(f){tilt(f,f,12)});
+document.querySelectorAll('#campaigns figure').forEach(function(f){tilt(f,f,12)});
 /* magnetic buttons */
 document.querySelectorAll('.btn').forEach(function(b){b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.28)+'px,'+((e.clientY-r.top-r.height/2)*.4)+'px)'});b.addEventListener('mouseleave',function(){b.style.transform=''})});
 
@@ -786,7 +842,6 @@ document.querySelectorAll('.card .ci').forEach(function(ci){ci.addEventListener(
 var sp=document.querySelector('.sp');if(sp){sp.addEventListener('click',function(){var b=[].slice.call(document.querySelectorAll('.sl button')),k=b.findIndex(function(x){return x.classList.contains('on')});var n=b[(k+1)%b.length];if(n)n.click()});
  sp.addEventListener('mouseleave',function(){var b=document.querySelector('.sl button');if(b)b.dispatchEvent(new Event('mouseleave'))})}
 var fin=document.querySelector('.fin');if(fin)fin.addEventListener('click',function(e){if(e.target.closest('a'))return;(window.pccCheck?window.pccCheck():location.hash='check')});
-var hero=document.querySelector('.hero'),to=document.getElementById('studios');if(hero&&to)hero.addEventListener('click',function(e){if(e.target.closest('a,button,nav,p,h1'))return;if(window.__lenis)window.__lenis.scrollTo(to,{offset:-10});else to.scrollIntoView({behavior:'smooth'})});
 })();
 </script>
 <script>(function(){var c=document.getElementById("pcards");if(!c)return;var b=document.querySelectorAll(".ptabs button");function go(p){c.setAttribute("data-path",p);b.forEach(function(x){x.setAttribute("aria-selected",x.getAttribute("data-path")===p?"true":"false")});}b.forEach(function(x,i){x.addEventListener("click",function(){go(x.getAttribute("data-path"))});x.addEventListener("keydown",function(e){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){var n=b[(i+1)%b.length];n.focus();go(n.getAttribute("data-path"));}})});go("new");})();</script>
@@ -861,6 +916,7 @@ if(sent[k])return;sent[k]=1;if(window.fbq)fbq("track","Lead");});
 </div></fieldset>
 <label><span class="ckq">Anything you'd like us to look at?</span> <span style="font-weight:400;color:#5A5A5A">(optional)</span><textarea name="notes" rows="2"></textarea></label>
 <input type="hidden" name="interest" value="Free studio check">
+<input type="hidden" name="source" value="">
 <input type="hidden" name="access_key" value="b2b31fe2-ffeb-4335-ad35-42fc530942d5">
 <input type="hidden" name="subject" value="Free studio check">
 <input type="hidden" name="from_name" value="Petite Coconut Club website">
@@ -880,6 +936,7 @@ if(sent[k])return;sent[k]=1;if(window.fbq)fbq("track","Lead");});
 </div>
 <script>(function(){
 var m=document.getElementById("check");if(!m)return;
+(function(){var q=new URLSearchParams(location.search),k=["utm_source","utm_medium","utm_campaign","utm_content"],v=[];k.forEach(function(x){if(q.get(x))v.push(x.replace("utm_","")+"="+q.get(x))});if(q.get("fbclid"))v.push("meta click");var src=v.join(", ");try{if(src)sessionStorage.setItem("pcc_src",src);else src=sessionStorage.getItem("pcc_src")||"";}catch(e){}var f=m.querySelector("input[name=source]");if(f)f.value=src||(document.referrer?"referrer="+document.referrer.split("/")[2]:"direct");})();
 var form=m.querySelector("form"),msg=m.querySelector(".ckm"),btn=m.querySelector("button[type=submit]"),last=null,sent=false;
 var MODES={check:{t:"Free studio check",i:"Send us your Instagram or website. Within three business days, Hana will email you with what's working, what could be better and three easy changes you can make right away. It's free, and you can book a free call too if you'd like to talk it through.",b:"Request my free check",q:"Anything you'd like us to look at?",v:"Free studio check",ot:"Thanks, we've got it.",oc:"Hana will email you from hello@petitecoconutclub.com within three business days. Keep an eye on your inbox, and your junk folder just in case."},
 photos:{t:"Brand photo set",i:"Tell us about your studio. Within two business days, we'll reply with a fixed price and the next steps for 12 photos made only for you.",b:"Ask about a photo set",q:"What will you use the photos for?",v:"Brand photo set",ot:"Thanks, we'll be in touch.",oc:"You'll hear from hello@petitecoconutclub.com within two business days. Keep an eye on your inbox, and your junk folder just in case."},
@@ -899,7 +956,7 @@ e.preventDefault();if(sent)return;
 var d={};new FormData(form).forEach(function(v,k){d[k]=String(v).trim();});
 if(form.querySelector("input[name=botcheck]").checked)return;
 if(!d.name||!d.email||!/^\S+@\S+\.\S+$/.test(d.email)||!d.studio||!d.stage){msg.textContent="Please fill in your name, email, studio and where you're at.";return;}
-var mode=d.interest==="Brand photo set"?"photos":"check";
+var mode=d.interest==="Brand photo set"?"photos":(d.interest==="Email set up"?"email":"check");
 form.querySelector("input[name=subject]").value=d.interest+": "+d.studio;
 form.querySelector("input[name=redirect]").value="https://petitecoconutclub.com/?sent="+mode;
 btn.disabled=true;msg.textContent="Sending...";
@@ -913,9 +970,9 @@ else{form.submit();}
 }).catch(function(){if(done)return;done=true;clearTimeout(timer);form.submit();});
 });
 var sp=new URLSearchParams(location.search),done=sp.get("sent");
-if(done==="check"||done==="photos"){
+if(done==="check"||done==="photos"||done==="email"){
 open(done);sent=true;m.querySelector(".ckf").hidden=true;m.querySelector(".ckok").hidden=false;
-if(window.fbq)fbq("track","Lead",{content_name:done==="photos"?"Brand photo set":"Free studio check"});
+if(window.fbq)fbq("track","Lead",{content_name:done==="photos"?"Brand photo set":(done==="email"?"Email set up":"Free studio check")});
 history.replaceState(null,"",location.pathname);
 }
 })();</script>
