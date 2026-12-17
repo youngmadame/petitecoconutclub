@@ -64,9 +64,22 @@ figcaption span{font-size:14px;line-height:1.45;color:#5A5A5A}
 .cta h2{font-size:clamp(34px,4.4vw,64px);font-weight:500;letter-spacing:-.05em;line-height:.95;max-width:14ch}
 .cta .btn{background:#FFFFFF;color:#0E0E0E}
 footer{padding-top:24px;padding-bottom:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.pk{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(6px,.7vw,12px)}
+.pk img{width:100%;height:100%;object-fit:cover}
+.pk img:first-child{aspect-ratio:4/3}
+@media (max-width:860px){
+.blk{margin-top:56px}.bl{margin-bottom:14px;padding-top:10px}.bl h2{font-size:22px}
+.intro{padding-top:36px;padding-bottom:22px;gap:14px}.intro h1{font-size:56px}
+.facts div{padding:12px 0}
+.g3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:0;padding:0;overflow:visible}
+.g3 img{width:100%;flex:none}.g3 img:first-child{grid-column:1 / -1;aspect-ratio:4/5}
+.pk{grid-template-columns:1fr;gap:6px}.pk img:last-child{aspect-ratio:4/5}
+.duo{gap:28px}.phs{gap:12px}.phs figure{gap:10px}figcaption b{font-size:15px}figcaption span{font-size:13px}
+.why h3{font-size:26px}.next{margin-top:64px;gap:16px}.next h2{font-size:44px}.cta{margin-top:64px}
+}
 @media (max-width:860px){.intro,.duo,.next{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.facts div+div{padding-left:0;border-left:0;border-top:1.5px solid #0E0E0E}.top nav .hide{display:none}
-.g3,.g2{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * clamp(20px,3.4vw,48px));padding:0 clamp(20px,3.4vw,48px);scroll-padding-inline:clamp(20px,3.4vw,48px);scrollbar-width:none}
-.g3::-webkit-scrollbar,.g2::-webkit-scrollbar{display:none}.g3 img,.g2 img{flex:0 0 72%;width:72%;scroll-snap-align:start}.bl .lab{display:none}}
+.g2{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * clamp(20px,3.4vw,48px));padding:0 clamp(20px,3.4vw,48px);scroll-padding-inline:clamp(20px,3.4vw,48px);scrollbar-width:none}
+.g2::-webkit-scrollbar{display:none}.g2 img{flex:0 0 72%;width:72%;scroll-snap-align:start}.bl .lab{display:none}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -100,7 +113,7 @@ fbq('track', 'PageView');
 <section class="px blk"><div class="bl"><h2>Brand system</h2><span class="lab mut">Logo, colour, type</span></div><img class="brd" src="/pn-board.webp" srcset="/pn-board-1200.webp 1200w, /pn-board.webp 2000w" sizes="(max-width: 760px) 100vw, 92vw" alt="Brand system for Peau Neuve: logo, colour palette and fonts"></section>
 <section class="px blk"><div class="bl"><h2>Website</h2><span class="lab mut">Homepage</span></div><div class="bf"><img src="/pn-home.webp" srcset="/pn-home-1200.webp 1200w, /pn-home.webp 2000w" sizes="(max-width: 760px) 100vw, 92vw" alt="Homepage for Peau Neuve" loading="lazy" decoding="async"></div></section>
 <section class="px blk"><div class="bl"><h2>Photography</h2><span class="lab mut">Flash, art directed</span></div><div class="g3"><img src="/pn-k3.webp" alt="" loading="lazy" decoding="async"><img src="/pn-k2.webp" alt="" loading="lazy" decoding="async"><img src="/pn-k5.webp" alt="" loading="lazy" decoding="async"></div></section>
-<section class="px blk"><div class="bl"><h2>Packaging</h2><span class="lab mut">Labels in the brand type</span></div><div class="g2"><img src="/pn-pk1.webp" alt="Peau Neuve cleanser, cream, mask and serum on a tomato red backdrop" loading="lazy" decoding="async"><img src="/pn-pk2.webp" alt="A gloved hand holding a Peau Neuve vitamin C serum against baby blue" loading="lazy" decoding="async"></div></section>
+<section class="px blk"><div class="bl"><h2>Packaging</h2><span class="lab mut">Cartons, bottles and tube</span></div><div class="pk"><img src="/pn-lineup.webp" alt="The Peau Neuve range: numbered cartons, a frosted bottle with a tomato cap, a dropper and a tomato tube" loading="lazy" decoding="async"><img src="/pn-pkflash.webp" alt="Peau Neuve 003 vitamin C serum carton and dropper on a tomato red backdrop" loading="lazy" decoding="async"></div></section>
 <section class="px blk"><div class="bl"><h2>Key screens</h2><span class="lab mut">Mobile</span></div><div class="duo"><div class="phs"><figure><div class="ph"><img src="/pn-treat.webp" alt="Mobile treatment menu with times and prices" loading="lazy" decoding="async"></div><figcaption><b>Treatments</b><span>Every treatment with its time and price, no hunting.</span></figcaption></figure><figure><div class="ph"><img src="/pn-consult.webp" alt="Mobile skin consult booking with time slots" loading="lazy" decoding="async"></div><figcaption><b>Skin consult</b><span>Pick a time in one tap.</span></figcaption></figure></div><div class="why"><span class="lab mut">Why it works</span><h3>A first step that feels low risk.</h3><p class="bd">Skin clinics can feel clinical or confusing. Here, every new client starts with a $45 consult that comes off their first treatment, and the treatment menu shows time and price straight away. The wide, light type and mono details feel precise without feeling cold.</p></div></div></section>
 <a class="px next" href="/work/cerise/"><div><span class="lab mut">Next case study</span><h2>Cerise</h2><span class="btn bo">View Cerise <span aria-hidden="true">→</span></span></div><img src="/cer-home-1200.webp" alt="" loading="lazy" decoding="async"></a>
 </main>
