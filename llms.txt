@@ -10,7 +10,7 @@
 
 ## Featured work
 
-- Two concept projects we made ourselves (not client work), with AI-made flash photography: Cerise, a reformer Pilates studio styled like a fashion magazine, and Peau Neuve, a skin clinic. Each shows a homepage, the photography, a brand system (colour, type, logo) and key mobile screens.
+- Two concept projects we made ourselves (not client work), each with its own brand system, website, AI-made flash photography and key mobile screens: Cerise, a reformer Pilates studio styled like a fashion magazine (https://petitecoconutclub.com/work/cerise/), and Peau Neuve, a skin clinic with its own packaging (https://petitecoconutclub.com/work/peau-neuve/).
 
 ## Packages (starting prices in AUD, plus GST for Australian businesses)
 

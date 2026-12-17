@@ -644,18 +644,28 @@ fbq('track', 'PageView');
 .fw .pj-h{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr);gap:20px;align-items:baseline;margin-bottom:clamp(18px,2vw,28px)}
 .fw .pj-h h3{font-size:clamp(26px,2.4vw,38px);font-weight:500;letter-spacing:-.045em;line-height:1;margin:0}
 .fw .pj-h .bd{margin:0;font-size:15px}
-.fw .pj-l{display:flex;justify-content:space-between;margin:clamp(36px,4vw,56px) 0 12px}
-.fw .pg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,.6vw,10px)}
+.fw .pj-l{display:flex;justify-content:space-between;margin:clamp(40px,4.4vw,64px) 0 12px}
+.fw .pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,.6vw,10px)}
 .fw .pg img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
-.fw .brd{display:block;width:100%;height:auto;aspect-ratio:16/10}
-.fw .duo{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(12px,2vw,32px);align-items:start}
+.fw .brd{display:block;width:100%;height:auto;aspect-ratio:20/9}
+.fw .duo{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,96px);align-items:center}
 .fw .pj-h{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:end!important}.fw .pj-h h3{margin-top:8px!important}.fw .pj-h .bd{max-width:46ch;justify-self:end}
-.fw .why{display:grid!important;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:20px;align-items:baseline;margin-top:clamp(36px,4vw,56px)}
+.fw .why{display:flex!important;flex-direction:column;gap:14px;border-top:1.5px solid #0E0E0E;padding-top:16px}
 .fw .duo .phs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,32px);margin:0;padding:0;overflow:visible}
 .fw .duo .phs figure{flex:none}
 .fw .why h4{font-size:clamp(22px,1.9vw,30px);font-weight:500;letter-spacing:-.04em;line-height:1.05;margin:0;max-width:18ch}
 .fw .pj-end{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:clamp(56px,6vw,96px);border-top:1.5px solid #0E0E0E;padding-top:18px}
-@media (max-width:860px){.fw .pj-h{grid-template-columns:1fr!important;gap:8px}.fw .pj-h .bd{justify-self:start}.fw .why{grid-template-columns:1fr}.fw .pg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:6px;margin:0 calc(-1 * clamp(20px,3.4vw,48px));padding:0 clamp(20px,3.4vw,48px);scroll-padding-inline:clamp(20px,3.4vw,48px);scrollbar-width:none}.fw .pg::-webkit-scrollbar{display:none}.fw .pg img{flex:0 0 62%;width:62%;scroll-snap-align:start}.fw .pj-l span+span{display:none}.fw .duo{grid-template-columns:1fr}.fw .duo .phs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0;padding:0;overflow:visible}.fw .duo .phs figure{flex:none}}
+@media (max-width:860px){.fw .pj-h{grid-template-columns:1fr!important;gap:8px}.fw .pj-h .bd{justify-self:start}.fw .pg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:6px;margin:0 calc(-1 * clamp(20px,3.4vw,48px));padding:0 clamp(20px,3.4vw,48px);scroll-padding-inline:clamp(20px,3.4vw,48px);scrollbar-width:none}.fw .pg::-webkit-scrollbar{display:none}.fw .pg img{flex:0 0 62%;width:62%;scroll-snap-align:start}.fw .pj-l span+span{display:none}.fw .duo{grid-template-columns:1fr}.fw .duo .phs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0;padding:0;overflow:visible}.fw .duo .phs figure{flex:none}}
+.fw .wk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,32px)}
+.fw .wc{display:flex;flex-direction:column;gap:14px;color:inherit}
+.fw .wi{background:#E6E3DD;padding:18px 0 0;overflow:hidden}
+.fw .wi img{display:block;width:100%;height:auto;aspect-ratio:16/10;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.fw .wc:hover .wi img{transform:scale(1.03)}
+.fw .wt{display:flex;flex-direction:column;gap:8px;border-top:1.5px solid #0E0E0E;padding-top:12px}
+.fw .wt h3{font-size:clamp(24px,2.2vw,34px);font-weight:500;letter-spacing:-.045em;line-height:1;margin:0}
+.fw .wt .bd{margin:0;font-size:15px;max-width:46ch}
+.fw .wl{font-size:15px;font-weight:500;margin-top:4px}
+@media (max-width:760px){.fw .wk{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -678,7 +688,6 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 <div class="stack" style="display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap"><p class="lead fi d3" style="max-width:46ch">Big-brand creative direction, from your first website to a full rebrand. We design the whole path, from finding your studio online to booking a first class.</p><div class="fi d4" style="display:flex;gap:10px;flex-wrap:wrap"><a href="#check" data-check class="btn bw">Get my free studio check <span class="ar" aria-hidden="true">→</span></a><a href="#work" class="btn bo">View studio work</a></div></div>
 </div>
 </header>
-<div class="px cred"><img src="hana-avatar.webp" alt="" width="48" height="48" decoding="async"><p>Led by Hana Hong, a Melbourne creative director with 14 years of brand experience, including campaigns for <span class="isf">Sephora</span> and <span class="isf">PAIRE</span>.</p><a class="ul lab" href="#founder">About Hana ↓</a></div>
 <section id="studios" class="px sec">
 <div class="sh"><h2 class="h2 hr oa8">Every wellness brand is beige and green. Yours doesn't have to be.</h2><p class="lead shf" style="max-width:none">We start by learning what you do and who it's for, so your brand stands out for the right reasons.</p></div>
 <div class="g12 split" style="row-gap:28px;align-items:stretch">
@@ -687,22 +696,12 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 </div>
 </section>
 <section id="work" class="px sec fw">
-<div class="sh"><span class="lab mut">Featured work / Concept projects</span><h2 class="h2 hr oa8">Studio work</h2><p class="lead shf" style="max-width:60ch">Two studios we made up to show how we work from start to finish: brand, website, booking and photography.</p></div>
-<article class="proj">
-<div class="pj-h rv"><div><span class="lab mut">01 / Pilates studio</span><h3>Cerise</h3></div><p class="bd">A reformer studio styled like a fashion magazine, with candy colours and flash photography.</p></div>
-<div class="bf rv"><span class="lab tagw">Concept</span><img src="cer-home.webp" srcset="cer-home-1200.webp 1200w, cer-home.webp 2000w" sizes="(max-width: 760px) 100vw, 90vw" alt="Homepage for Cerise, a concept pilates studio" loading="lazy" decoding="async"></div>
-<div class="pj-l"><span class="lab mut">Photography</span><span class="lab mut">Flash, art directed</span></div>
-<div class="pg rv"><img src="cer-c7.webp" alt="" loading="lazy" decoding="async"><img src="cer-c3.webp" alt="" loading="lazy" decoding="async"><img src="cer-c9.webp" alt="" loading="lazy" decoding="async"><img src="cer-c5.webp" alt="" loading="lazy" decoding="async"><img src="cer-c6.webp" alt="" loading="lazy" decoding="async"></div>
-<div class="pj-l"><span class="lab mut">Brand system and key screens</span><span class="lab mut">Colour, type, logo, mobile</span></div><div class="duo"><img class="brd" src="cer-board.webp" srcset="cer-board-1200.webp 1200w, cer-board.webp 2000w" sizes="(max-width: 760px) 100vw, 90vw" alt="Brand system for Cerise: logo, colour palette and fonts" loading="lazy" decoding="async"><div class="phs"><figure class="rv"><div class="ph"><img src="cer-tt.webp" alt="Mobile timetable with first-timer classes tagged" loading="lazy" decoding="async"></div><figcaption><b>Timetable</b><span>First timers tagged, spots left shown up front.</span></figcaption></figure><figure class="rv"><div class="ph"><img src="cer-offer.webp" alt="Mobile first visit page with the intro offer" loading="lazy" decoding="async"></div><figcaption><b>First visit</b><span>The offer and what to expect, on one page.</span></figcaption></figure></div></div><div class="why rv"><span class="lab mut">Why it works</span><h4>Booking starts on the first screen.</h4><p class="bd">Tonight's classes and the intro offer sit on the homepage, so someone new can pick a class and pay in three steps. The red pen circles the next class, a small detail that makes the site feel like a magazine you want to read.</p></div>
-</article>
-<article class="proj">
-<div class="pj-h rv"><div><span class="lab mut">02 / Skin clinic</span><h3>Peau Neuve</h3></div><p class="bd">A skin clinic that feels calm and personal, with soft colour and close flash portraits.</p></div>
-<div class="bf rv"><span class="lab tagw">Concept</span><img src="pn-home.webp" srcset="pn-home-1200.webp 1200w, pn-home.webp 2000w" sizes="(max-width: 760px) 100vw, 90vw" alt="Homepage for Peau Neuve, a concept skin clinic" loading="lazy" decoding="async"></div>
-<div class="pj-l"><span class="lab mut">Photography</span><span class="lab mut">Flash, art directed</span></div>
-<div class="pg rv"><img src="pn-k2.webp" alt="" loading="lazy" decoding="async"><img src="pn-k3.webp" alt="" loading="lazy" decoding="async"><img src="pn-k4.webp" alt="" loading="lazy" decoding="async"><img src="pn-k5.webp" alt="" loading="lazy" decoding="async"><img src="pn-k6.webp" alt="" loading="lazy" decoding="async"></div>
-<div class="pj-l"><span class="lab mut">Brand system and key screens</span><span class="lab mut">Colour, type, logo, mobile</span></div><div class="duo"><img class="brd" src="pn-board.webp" srcset="pn-board-1200.webp 1200w, pn-board.webp 2000w" sizes="(max-width: 760px) 100vw, 90vw" alt="Brand system for Peau Neuve: logo, colour palette and fonts" loading="lazy" decoding="async"><div class="phs"><figure class="rv"><div class="ph"><img src="pn-treat.webp" alt="Mobile treatment menu with times and prices" loading="lazy" decoding="async"></div><figcaption><b>Treatments</b><span>Every treatment with its time and price, no hunting.</span></figcaption></figure><figure class="rv"><div class="ph"><img src="pn-consult.webp" alt="Mobile skin consult booking with time slots" loading="lazy" decoding="async"></div><figcaption><b>Skin consult</b><span>Pick a time in one tap.</span></figcaption></figure></div></div><div class="why rv"><span class="lab mut">Why it works</span><h4>A first step that feels low risk.</h4><p class="bd">Skin clinics can feel clinical or confusing. Here, every new client starts with a $45 consult that comes off their first treatment, and the treatment menu shows time and price straight away. Soft colours and close portraits keep it calm and personal.</p></div>
-</article>
-<div class="pj-end rv"><p class="bd" style="font-size:14px;margin:0">Both are concepts we made ourselves, not client work. Photos were made with AI.</p><a href="#check" data-check class="btn bk">Get my free studio check <span class="ar" aria-hidden="true">→</span></a></div>
+<div class="sh"><span class="lab mut">Featured work / Concept projects</span><h2 class="h2 hr oa8">Studio work</h2><p class="lead shf" style="max-width:60ch">Two studios we made up to show how we change the brand, website and photography to fit each studio.</p></div>
+<div class="wk">
+<a class="wc rv" href="/work/cerise/"><div class="wi"><img src="cer-home-1200.webp" alt="Homepage for Cerise, a concept Pilates studio" loading="lazy" decoding="async"></div><div class="wt"><span class="lab mut">01 / Pilates studio</span><h3>Cerise</h3><p class="bd">A reformer studio styled like a fashion magazine, with candy colours and flash photography.</p><span class="wl">View case study <span aria-hidden="true">→</span></span></div></a>
+<a class="wc rv" href="/work/peau-neuve/"><div class="wi"><img src="pn-home-1200.webp" alt="Homepage for Peau Neuve, a concept skin clinic" loading="lazy" decoding="async"></div><div class="wt"><span class="lab mut">02 / Skin clinic</span><h3>Peau Neuve</h3><p class="bd">A calm, clinical skin clinic brand with its own packaging, type and flash portraits.</p><span class="wl">View case study <span aria-hidden="true">→</span></span></div></a>
+</div>
+<p class="bd" style="font-size:14px;margin-top:18px">Both are concepts we made ourselves, not client work. Photos were made with AI.</p>
 </section>
 <section id="services" class="pk sec">
 <div class="px">
@@ -745,16 +744,6 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 <figure class="fph rv" style="flex:none;width:clamp(220px,24vw,340px);margin:0"><img src="29151e4b.webp" srcset="29151e4b-1200.webp 1200w, 29151e4b.webp 1932w" sizes="(max-width: 760px) 100vw, 60vw" alt="Hana Hong, founder and creative director of Petite Coconut Club, sitting on a black chair in a black halter top and pinstripe trousers" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 50%"><figcaption class="lab mut" style="margin-top:10px;white-space:nowrap">Hana Hong, founder</figcaption></figure>
 </div>
 
-</section>
-<section class="sec">
-<div class="g12 split" style="column-gap:0;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1.5px solid #0E0E0E;border-bottom:1.5px solid #0E0E0E">
-<div class="vbox cu" style="position:relative;overflow:hidden;height:540px;background:#8FAFC6"><img loading="lazy" decoding="async" src="1edb3430.webp" srcset="1edb3430-1200.webp 1200w, 1edb3430.webp 2800w" sizes="(max-width: 760px) 100vw, 60vw" alt="A woman in a black pilates set kneeling on a reformer, pulling the hand straps, in a pale blue studio" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%"><div class="gr" aria-hidden="true"></div></div>
-<div class="px" style="display:flex;flex-direction:column;justify-content:center;gap:20px;padding-top:28px;padding-bottom:36px;border-left:1.5px solid #0E0E0E">
-<div style="display:flex;flex-direction:column;gap:22px"><h2 class="h2 hr" style="max-width:20ch">You've built something great. Your visuals should show it.</h2></div>
-<p class="lead rv">People check your website and Instagram before they book a class or buy a product. If what they see looks dated, they choose someone else, even when what you offer is better.</p>
-<div class="rv" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px"><a href="mailto:hello@petitecoconutclub.com?subject=Hello%20from%20your%20website" class="btn bk">Email us <span class="ar" aria-hidden="true">→</span></a></div>
-</div>
-</div>
 </section>
 <section id="contact" class="sec">
 <div class="band" style="position:relative;height:520px;overflow:hidden;background:#6E2A1E;color:#FFFFFF">
