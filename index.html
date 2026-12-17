@@ -639,6 +639,23 @@ fbq('track', 'PageView');
 .fw .lw{grid-template-columns:1fr}
 .fw .bf{padding-top:26px}.fw .bf::before{top:8px;left:10px;width:6px;height:6px;box-shadow:11px 0 0 #B9B5AE,22px 0 0 #B9B5AE}.fw .bf .tagw{top:2px;right:6px;padding:1px 6px;font-size:10px;line-height:16px}
 }
+.fw .proj{margin-top:clamp(40px,4vw,64px);padding-top:clamp(18px,1.6vw,24px);border-top:1.5px solid #0E0E0E}
+.fw .proj+.proj{margin-top:clamp(72px,8vw,128px)}
+.fw .pj-h{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr);gap:20px;align-items:baseline;margin-bottom:clamp(18px,2vw,28px)}
+.fw .pj-h h3{font-size:clamp(26px,2.4vw,38px);font-weight:500;letter-spacing:-.045em;line-height:1;margin:0}
+.fw .pj-h .bd{margin:0;font-size:15px}
+.fw .pj-l{display:flex;justify-content:space-between;margin:clamp(36px,4vw,56px) 0 12px}
+.fw .pg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,.6vw,10px)}
+.fw .pg img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.fw .brd{display:block;width:100%;height:auto;aspect-ratio:16/10}
+.fw .duo{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(12px,2vw,32px);align-items:start}
+.fw .pj-h{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:end!important}.fw .pj-h h3{margin-top:8px!important}.fw .pj-h .bd{max-width:46ch;justify-self:end}
+.fw .why{display:grid!important;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:20px;align-items:baseline;margin-top:clamp(36px,4vw,56px)}
+.fw .duo .phs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,32px);margin:0;padding:0;overflow:visible}
+.fw .duo .phs figure{flex:none}
+.fw .why h4{font-size:clamp(22px,1.9vw,30px);font-weight:500;letter-spacing:-.04em;line-height:1.05;margin:0;max-width:18ch}
+.fw .pj-end{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:clamp(56px,6vw,96px);border-top:1.5px solid #0E0E0E;padding-top:18px}
+@media (max-width:860px){.fw .pj-h{grid-template-columns:1fr!important;gap:8px}.fw .pj-h .bd{justify-self:start}.fw .why{grid-template-columns:1fr}.fw .pg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:6px;margin:0 calc(-1 * clamp(20px,3.4vw,48px));padding:0 clamp(20px,3.4vw,48px);scroll-padding-inline:clamp(20px,3.4vw,48px);scrollbar-width:none}.fw .pg::-webkit-scrollbar{display:none}.fw .pg img{flex:0 0 62%;width:62%;scroll-snap-align:start}.fw .pj-l span+span{display:none}.fw .duo{grid-template-columns:1fr}.fw .duo .phs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0;padding:0;overflow:visible}.fw .duo .phs figure{flex:none}}
 </style>
 </head>
 <body>
@@ -670,25 +687,22 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 </div>
 </section>
 <section id="work" class="px sec fw">
-<div class="sh"><span class="lab mut">Featured work / Concept project</span><h2 class="h2 hr oa8">Cerise</h2><p class="lead shf" style="max-width:60ch">A Pilates studio we made up, styled like a fashion magazine, to show a full project from the first look online to a first class booked: website, timetable, first-visit offer, booking, Instagram and a flash photo shoot.</p></div>
-<div class="bf rv"><span class="lab tagw">Concept</span><img src="cer-home.webp" srcset="cer-home-1200.webp 1200w, cer-home.webp 2000w" sizes="(max-width: 760px) 100vw, 90vw" alt="Homepage for Cerise, a concept Pilates studio styled like a fashion magazine, with tonight's classes and an intro offer of 3 classes for $59 on the first screen" loading="lazy" decoding="async"></div>
-<div class="phs">
-<figure class="rv"><div class="ph"><img src="cer-tt.webp" alt="Mobile timetable with first-timer classes tagged and spots left shown" loading="lazy" decoding="async"></div><figcaption><b>01 Timetable</b><span>First-timer classes are tagged, and spots left show before anyone taps.</span></figcaption></figure>
-<figure class="rv"><div class="ph"><img src="cer-offer.webp" alt="Mobile first visit page with a flash beauty portrait and the intro offer" loading="lazy" decoding="async"></div><figcaption><b>02 First visit</b><span>The offer and what to expect on one page, so nobody turns up unsure.</span></figcaption></figure>
-<figure class="rv"><div class="ph"><img src="cer-ck.webp" alt="Mobile checkout step on a pink page with class details and Apple Pay" loading="lazy" decoding="async"></div><figcaption><b>03 Your details</b><span>Three fields and Apple Pay, still in the studio's own look.</span></figcaption></figure>
-<figure class="rv"><div class="ph"><img src="cer-bk.webp" alt="Mobile booking confirmation with a flash photo of two friends laughing after class" loading="lazy" decoding="async"></div><figcaption><b>04 Booked</b><span>Shows what's left on the offer and points to the next class.</span></figcaption></figure>
-</div>
-<div class="lw">
-<div class="ig rv" aria-label="Instagram grid for Cerise"><img src="cer-g1.webp" alt="" loading="lazy" decoding="async"><img src="cer-g2.webp" alt="Post: The Reformer Issue" loading="lazy" decoding="async"><img src="cer-g3.webp" alt="" loading="lazy" decoding="async"><img src="cer-g4.webp" alt="" loading="lazy" decoding="async"><img src="cer-g5.webp" alt="Post: first visit tips" loading="lazy" decoding="async"><img src="cer-g6.webp" alt="" loading="lazy" decoding="async"><img src="cer-g7.webp" alt="" loading="lazy" decoding="async"><img src="cer-g8.webp" alt="Post: 3 for $59" loading="lazy" decoding="async"><img src="cer-g9.webp" alt="" loading="lazy" decoding="async"></div>
-<div class="why rv">
-<span class="lab mut">Why it works</span>
-<h3>Booking starts on the first screen.</h3>
-<p class="bd">Many studio sites send people to a separate timetable that looks nothing like the brand. Here, tonight's classes and the intro offer sit on the homepage, so someone new can pick a class and pay in three steps on their phone. The red pen circles the next class, and the same mark runs through Instagram, so the feed and the site read like one magazine.</p>
-<p class="bd">The flash photos are a different look from our usual film style, made to show the range we can art direct for a studio.</p>
-<p class="bd" style="font-size:14px">This is a concept we made ourselves, not client work. Photos were made with AI.</p>
-<a href="#check" data-check class="btn bk">Get my free studio check <span class="ar" aria-hidden="true">→</span></a>
-</div>
-</div>
+<div class="sh"><span class="lab mut">Featured work / Concept projects</span><h2 class="h2 hr oa8">Studio work</h2><p class="lead shf" style="max-width:60ch">Two studios we made up to show how we work from start to finish: brand, website, booking and photography.</p></div>
+<article class="proj">
+<div class="pj-h rv"><div><span class="lab mut">01 / Pilates studio</span><h3>Cerise</h3></div><p class="bd">A reformer studio styled like a fashion magazine, with candy colours and flash photography.</p></div>
+<div class="bf rv"><span class="lab tagw">Concept</span><img src="cer-home.webp" srcset="cer-home-1200.webp 1200w, cer-home.webp 2000w" sizes="(max-width: 760px) 100vw, 90vw" alt="Homepage for Cerise, a concept pilates studio" loading="lazy" decoding="async"></div>
+<div class="pj-l"><span class="lab mut">Photography</span><span class="lab mut">Flash, art directed</span></div>
+<div class="pg rv"><img src="cer-c7.webp" alt="" loading="lazy" decoding="async"><img src="cer-c3.webp" alt="" loading="lazy" decoding="async"><img src="cer-c9.webp" alt="" loading="lazy" decoding="async"><img src="cer-c5.webp" alt="" loading="lazy" decoding="async"><img src="cer-c6.webp" alt="" loading="lazy" decoding="async"></div>
+<div class="pj-l"><span class="lab mut">Brand system and key screens</span><span class="lab mut">Colour, type, logo, mobile</span></div><div class="duo"><img class="brd" src="cer-board.webp" srcset="cer-board-1200.webp 1200w, cer-board.webp 2000w" sizes="(max-width: 760px) 100vw, 90vw" alt="Brand system for Cerise: logo, colour palette and fonts" loading="lazy" decoding="async"><div class="phs"><figure class="rv"><div class="ph"><img src="cer-tt.webp" alt="Mobile timetable with first-timer classes tagged" loading="lazy" decoding="async"></div><figcaption><b>Timetable</b><span>First timers tagged, spots left shown up front.</span></figcaption></figure><figure class="rv"><div class="ph"><img src="cer-offer.webp" alt="Mobile first visit page with the intro offer" loading="lazy" decoding="async"></div><figcaption><b>First visit</b><span>The offer and what to expect, on one page.</span></figcaption></figure></div></div><div class="why rv"><span class="lab mut">Why it works</span><h4>Booking starts on the first screen.</h4><p class="bd">Tonight's classes and the intro offer sit on the homepage, so someone new can pick a class and pay in three steps. The red pen circles the next class, a small detail that makes the site feel like a magazine you want to read.</p></div>
+</article>
+<article class="proj">
+<div class="pj-h rv"><div><span class="lab mut">02 / Skin clinic</span><h3>Peau Neuve</h3></div><p class="bd">A skin clinic that feels calm and personal, with soft colour and close flash portraits.</p></div>
+<div class="bf rv"><span class="lab tagw">Concept</span><img src="pn-home.webp" srcset="pn-home-1200.webp 1200w, pn-home.webp 2000w" sizes="(max-width: 760px) 100vw, 90vw" alt="Homepage for Peau Neuve, a concept skin clinic" loading="lazy" decoding="async"></div>
+<div class="pj-l"><span class="lab mut">Photography</span><span class="lab mut">Flash, art directed</span></div>
+<div class="pg rv"><img src="pn-k2.webp" alt="" loading="lazy" decoding="async"><img src="pn-k3.webp" alt="" loading="lazy" decoding="async"><img src="pn-k4.webp" alt="" loading="lazy" decoding="async"><img src="pn-k5.webp" alt="" loading="lazy" decoding="async"><img src="pn-k6.webp" alt="" loading="lazy" decoding="async"></div>
+<div class="pj-l"><span class="lab mut">Brand system and key screens</span><span class="lab mut">Colour, type, logo, mobile</span></div><div class="duo"><img class="brd" src="pn-board.webp" srcset="pn-board-1200.webp 1200w, pn-board.webp 2000w" sizes="(max-width: 760px) 100vw, 90vw" alt="Brand system for Peau Neuve: logo, colour palette and fonts" loading="lazy" decoding="async"><div class="phs"><figure class="rv"><div class="ph"><img src="pn-treat.webp" alt="Mobile treatment menu with times and prices" loading="lazy" decoding="async"></div><figcaption><b>Treatments</b><span>Every treatment with its time and price, no hunting.</span></figcaption></figure><figure class="rv"><div class="ph"><img src="pn-consult.webp" alt="Mobile skin consult booking with time slots" loading="lazy" decoding="async"></div><figcaption><b>Skin consult</b><span>Pick a time in one tap.</span></figcaption></figure></div></div><div class="why rv"><span class="lab mut">Why it works</span><h4>A first step that feels low risk.</h4><p class="bd">Skin clinics can feel clinical or confusing. Here, every new client starts with a $45 consult that comes off their first treatment, and the treatment menu shows time and price straight away. Soft colours and close portraits keep it calm and personal.</p></div>
+</article>
+<div class="pj-end rv"><p class="bd" style="font-size:14px;margin:0">Both are concepts we made ourselves, not client work. Photos were made with AI.</p><a href="#check" data-check class="btn bk">Get my free studio check <span class="ar" aria-hidden="true">→</span></a></div>
 </section>
 <section id="services" class="pk sec">
 <div class="px">

@@ -10,7 +10,7 @@
 
 ## Featured work
 
-- Cerise, a concept Pilates studio we made ourselves (not client work), styled like a fashion magazine, to show a full project: a homepage with tonight's classes and the intro offer on the first screen, a mobile timetable, a first-visit page, a three-step booking flow, a matching Instagram grid and a flash photo shoot. Photos were made with AI.
+- Two concept projects we made ourselves (not client work), with AI-made flash photography: Cerise, a reformer Pilates studio styled like a fashion magazine, and Peau Neuve, a skin clinic. Each shows a homepage, the photography, a brand system (colour, type, logo) and key mobile screens.
 
 ## Packages (starting prices in AUD, plus GST for Australian businesses)
 
