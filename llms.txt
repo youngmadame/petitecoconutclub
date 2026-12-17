@@ -10,7 +10,7 @@
 
 ## Featured work
 
-- Blue Hour Reformer, a concept Pilates studio we made ourselves (not client work) to show a full project: a homepage with the intro offer and today's next classes on the first screen, a mobile timetable, a first-visit page, a three-step booking flow and a matching Instagram grid. Photos were made with AI.
+- Cerise, a concept Pilates studio we made ourselves (not client work), styled like a fashion magazine, to show a full project: a homepage with tonight's classes and the intro offer on the first screen, a mobile timetable, a first-visit page, a three-step booking flow, a matching Instagram grid and a flash photo shoot. Photos were made with AI.
 
 ## Packages (starting prices in AUD, plus GST for Australian businesses)
 
