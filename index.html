@@ -109,6 +109,21 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
+              "name": "Monthly brand photos",
+              "description": "For any studio: 10 new art-directed brand photos made with AI every month, in your studio's look, sized for Instagram and your website. 3-month minimum."
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 400,
+              "priceCurrency": "AUD",
+              "unitText": "MONTH",
+              "valueAddedTaxIncluded": false
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
               "name": "Audit",
               "description": "For a new studio: customer, market and competitor research to find the gap your business can own, with a short report and a walk-through call. About 1 week."
             },
@@ -719,6 +734,18 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 <a href="#check" data-check="photos" class="btn bk">Ask about a photo set <span class="ar" aria-hidden="true">→</span></a>
 </div>
 </div>
+<div class="pset eset rv" id="monthly-photos">
+<div class="pt">
+<span class="lab mut">After your photo set</span>
+<h3 class="nm" style="margin:0">Monthly brand photos</h3>
+<p>New photos for your studio every month, in the same look as your photo set, so you always have something fresh to post.</p>
+</div>
+<div class="pt">
+<p class="pr" style="margin-top:0"><span>$400 a month</span><span class="lab mut">3-month minimum</span></p>
+<details><summary><span class="lab">What's included</span><span class="pl" aria-hidden="true">+</span></summary><ul><li>10 new photos every month, made with AI and directed by Hana</li><li>The same look as your photo set, or we set up your look in the first month</li><li>Photos planned around what's coming up, like new classes, offers and seasons</li><li>Delivered on the same date each month</li><li>Sized for your feed, Stories and website</li><li>One round of changes each month</li><li>Made only for your studio and yours to use anywhere</li><li>3 months minimum, then month to month. Unused photos don't roll over.</li></ul></details>
+<a href="#check" data-check="monthly" class="btn bk">Ask about monthly photos <span class="ar" aria-hidden="true">→</span></a>
+</div>
+</div>
 <div class="pset eset rv" id="email-setup">
 <div class="pt">
 <span class="lab mut">Add to any package</span>
@@ -944,6 +971,7 @@ var m=document.getElementById("check");if(!m)return;
 var form=m.querySelector("form"),msg=m.querySelector(".ckm"),btn=m.querySelector("button[type=submit]"),last=null,sent=false;
 var MODES={check:{t:"Free studio check",i:"Send us your Instagram or website. Within three business days, Hana will email you with what's working, what could be better and three easy changes you can make right away. It's free, and you can book a free call too if you'd like to talk it through.",b:"Request my free check",q:"Anything you'd like us to look at?",v:"Free studio check",ot:"Thanks, we've got it.",oc:"Hana will email you from hello@petitecoconutclub.com within three business days. Keep an eye on your inbox, and your junk folder just in case."},
 photos:{t:"Brand photo set",i:"Tell us about your studio. Within two business days, we'll reply with a fixed price and the next steps for 12 photos made only for you.",b:"Ask about a photo set",q:"What will you use the photos for?",v:"Brand photo set",ot:"Thanks, we'll be in touch.",oc:"You'll hear from hello@petitecoconutclub.com within two business days. Keep an eye on your inbox, and your junk folder just in case."},
+monthly:{t:"Monthly brand photos",i:"Tell us about your studio. Within two business days, we'll reply with the next steps and a link to start your monthly photos.",b:"Ask about monthly photos",q:"How often do you post, and what do you post about?",v:"Monthly brand photos",ot:"Thanks, we'll be in touch.",oc:"You'll hear from hello@petitecoconutclub.com within two business days. Keep an eye on your inbox, and your junk folder just in case."},
 email:{t:"Email set up",i:"Tell us about your studio. Within two business days, we'll reply with a fixed price and the next steps for your email set up.",b:"Ask about email set up",q:"Do you already use Klaviyo or another email tool?",v:"Email set up",ot:"Thanks, we'll be in touch.",oc:"You'll hear from hello@petitecoconutclub.com within two business days. Keep an eye on your inbox, and your junk folder just in case."}};
 function setMode(k){var c=MODES[k]||MODES.check;if(sent)return;m.querySelector("#ck-t").textContent=c.t;m.querySelector(".ckin").textContent=c.i;m.querySelector(".ckbt").textContent=c.b;m.querySelector(".ckq").textContent=c.q;form.querySelector("input[name=interest]").value=c.v;m.querySelector(".ckot").textContent=c.ot;m.querySelector(".ckoc").textContent=c.oc;}
 function open(k){setMode(typeof k==="string"?k:"check");last=document.activeElement;m.classList.add("on");m.setAttribute("aria-hidden","false");document.documentElement.style.overflow="hidden";setTimeout(function(){var i=m.querySelector(sent?".ckd":"input[name=name]");if(i)i.focus();},30);}
@@ -960,7 +988,7 @@ e.preventDefault();if(sent)return;
 var d={};new FormData(form).forEach(function(v,k){d[k]=String(v).trim();});
 if(form.querySelector("input[name=botcheck]").checked)return;
 if(!d.name||!d.email||!/^\S+@\S+\.\S+$/.test(d.email)||!d.studio||!d.stage){msg.textContent="Please fill in your name, email, studio and where you're at.";return;}
-var mode=d.interest==="Brand photo set"?"photos":(d.interest==="Email set up"?"email":"check");
+var mode=d.interest==="Brand photo set"?"photos":(d.interest==="Email set up"?"email":(d.interest==="Monthly brand photos"?"monthly":"check"));
 form.querySelector("input[name=subject]").value=d.interest+": "+d.studio;
 form.querySelector("input[name=redirect]").value="https://petitecoconutclub.com/?sent="+mode;
 btn.disabled=true;msg.textContent="Sending...";
@@ -974,9 +1002,9 @@ else{form.submit();}
 }).catch(function(){if(done)return;done=true;clearTimeout(timer);form.submit();});
 });
 var sp=new URLSearchParams(location.search),done=sp.get("sent");
-if(done==="check"||done==="photos"||done==="email"){
+if(done==="check"||done==="photos"||done==="email"||done==="monthly"){
 open(done);sent=true;m.querySelector(".ckf").hidden=true;m.querySelector(".ckok").hidden=false;
-if(window.fbq)fbq("track","Lead",{content_name:done==="photos"?"Brand photo set":(done==="email"?"Email set up":"Free studio check")});
+if(window.fbq)fbq("track","Lead",{content_name:done==="photos"?"Brand photo set":(done==="email"?"Email set up":(done==="monthly"?"Monthly brand photos":"Free studio check"))});
 history.replaceState(null,"",location.pathname);
 }
 })();</script>
