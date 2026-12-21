@@ -709,13 +709,13 @@ fbq('track', 'PageView');
 
 /* ---------- club lineup ---------- */
 .club-sec{padding-bottom:0}
-.club{position:relative;height:clamp(600px,84vh,880px);margin-top:8px;overflow:hidden;background:#E9E9E6;--mx:50%;--my:40%;isolation:isolate}
+.club{position:relative;height:clamp(560px,min(84vh,62vw),880px);margin-top:8px;overflow:hidden;background:#E9E9E6;--mx:50%;--my:40%;isolation:isolate}
 .cl-wall{position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,#ECECE9 0%,#E6E6E3 58%,#DADAD6 74%,#D3D3CF 100%)}
 .cl-wall::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 420px at var(--mx) var(--my),rgba(255,255,255,.75),rgba(255,255,255,0) 70%);mix-blend-mode:soft-light;opacity:0;transition:opacity .5s}
 .club:hover .cl-wall::before{opacity:1}
 .cl-wall::after{content:"";position:absolute;inset:-20%;background:url("56c45863.png") repeat;opacity:.35;mix-blend-mode:overlay;pointer-events:none}
 .cl-row{position:absolute;inset:0;z-index:2}
-.cl-p{position:absolute;bottom:calc(9% + (1 - var(--d)) * 46%);left:var(--x);height:calc(78% * var(--d));padding:0!important;cursor:pointer;z-index:calc(var(--d) * 10);transform-origin:50% 100%;transition:transform .7s cubic-bezier(.2,.7,.1,1),filter .5s,opacity .5s;outline-offset:6px}
+.cl-p{position:absolute;bottom:calc(9% + (1 - var(--d)) * 46%);left:var(--x);height:min(calc(78% * var(--d)),calc(38vw * var(--d)));padding:0!important;cursor:pointer;z-index:calc(var(--d) * 10);transform-origin:50% 100%;transition:transform .7s cubic-bezier(.2,.7,.1,1),filter .5s,opacity .5s;outline-offset:6px}
 .cl-p img{height:100%;width:auto;display:block;pointer-events:none;user-select:none;filter:drop-shadow(0 18px 22px rgba(0,0,0,.10))}
 .cl-p::before{content:"";position:absolute;left:12%;right:12%;bottom:-2.2%;height:4.5%;background:radial-gradient(closest-side,rgba(0,0,0,.34),rgba(0,0,0,0));z-index:-1;transition:opacity .5s}
 .cl-t{position:absolute;left:50%;top:-34px;transform:translate(-50%,6px);white-space:nowrap;background:#0E0E0E;color:#FFFFFF;padding:7px 10px 6px;opacity:0;transition:opacity .3s,transform .4s cubic-bezier(.2,.7,.1,1);pointer-events:none;font-size:11px}
@@ -817,13 +817,13 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 <div class="cl-wall" aria-hidden="true"></div>
 <div class="cl-row" role="list">
 <button type="button" role="listitem" class="cl-p" data-k="0" style="--x:3%;--d:1" aria-label="01 Pilates studios"><img src="club-0.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>01</b> Pilates</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="1" style="--x:14.5%;--d:.86" aria-label="02 Gyms"><img src="club-1.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>02</b> Gyms</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="2" style="--x:25.5%;--d:1" aria-label="03 Yoga studios"><img src="club-2.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>03</b> Yoga</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="3" style="--x:38%;--d:.86" aria-label="04 Barre studios"><img src="club-3.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>04</b> Barre</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="4" style="--x:48.5%;--d:1" aria-label="05 Personal trainers"><img src="club-4.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>05</b> Personal trainers</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="5" style="--x:61%;--d:.86" aria-label="06 Recovery studios"><img src="club-5.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>06</b> Recovery</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="6" style="--x:71.5%;--d:1" aria-label="07 Skin clinics"><img src="club-6.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>07</b> Skin clinics</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="7" style="--x:84%;--d:.86" aria-label="08 Massage and spa"><img src="club-7.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>08</b> Massage + spa</span></button>
+<button type="button" role="listitem" class="cl-p" data-k="1" style="--x:14%;--d:.86" aria-label="02 Gyms"><img src="club-1.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>02</b> Gyms</span></button>
+<button type="button" role="listitem" class="cl-p" data-k="2" style="--x:25%;--d:1" aria-label="03 Yoga studios"><img src="club-2.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>03</b> Yoga</span></button>
+<button type="button" role="listitem" class="cl-p" data-k="3" style="--x:36%;--d:.86" aria-label="04 Barre studios"><img src="club-3.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>04</b> Barre</span></button>
+<button type="button" role="listitem" class="cl-p" data-k="4" style="--x:47%;--d:1" aria-label="05 Personal trainers"><img src="club-4.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>05</b> Personal trainers</span></button>
+<button type="button" role="listitem" class="cl-p" data-k="5" style="--x:58%;--d:.86" aria-label="06 Recovery studios"><img src="club-5.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>06</b> Recovery</span></button>
+<button type="button" role="listitem" class="cl-p" data-k="6" style="--x:69%;--d:1" aria-label="07 Skin clinics"><img src="club-6.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>07</b> Skin clinics</span></button>
+<button type="button" role="listitem" class="cl-p" data-k="7" style="--x:80%;--d:.86" aria-label="08 Massage and spa"><img src="club-7.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>08</b> Massage + spa</span></button>
 </div>
 <div class="cl-dots" aria-hidden="true"></div>
 <div class="cl-flash" aria-hidden="true"></div>
