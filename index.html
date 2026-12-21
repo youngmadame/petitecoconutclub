@@ -497,7 +497,7 @@ details[open] .pl{transform:rotate(45deg)}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,10,18,.45) 0%,rgba(5,10,18,0) 22%,rgba(5,10,18,.05) 45%,rgba(5,10,18,.72) 100%)}
 @media (max-width:860px){.sl button .ar{display:none}.sl button{grid-template-columns:40px 1fr}.fdr{flex-direction:column-reverse}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.sgrid{grid-template-columns:1fr!important}}@media (max-width:860px){.c8{grid-column:1 / -1}}
 /* running cursor, mouse and trackpad only */
-@media (hover:hover) and (pointer:fine){html,body,.hero,.sp,.card .ci,.fin,img,video{cursor:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224.2%22%3E%3Ccircle%20cx%3D%2213%22%20cy%3D%224%22%20r%3D%221.4%22%20fill%3D%22%23FFFFFF%22%2F%3E%3Cpath%20d%3D%22M4%2017l5%201l.75%20-1.5%22%2F%3E%3Cpath%20d%3D%22M15%2021v-4l-4%20-3l1%20-6%22%2F%3E%3Cpath%20d%3D%22M7%2012v-3l5%20-1l3%203l3%201%22%2F%3E%3C%2Fg%3E%3Cg%20stroke%3D%22%230E0E0E%22%20stroke-width%3D%222%22%3E%3Ccircle%20cx%3D%2213%22%20cy%3D%224%22%20r%3D%221.4%22%20fill%3D%22%230E0E0E%22%2F%3E%3Cpath%20d%3D%22M4%2017l5%201l.75%20-1.5%22%2F%3E%3Cpath%20d%3D%22M15%2021v-4l-4%20-3l1%20-6%22%2F%3E%3Cpath%20d%3D%22M7%2012v-3l5%20-1l3%203l3%201%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E') 14 14,auto}a,button,summary,.btn,[role=button]{cursor:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224.2%22%3E%3Ccircle%20cx%3D%2213%22%20cy%3D%224%22%20r%3D%221.4%22%20fill%3D%22%23FFFFFF%22%2F%3E%3Cpath%20d%3D%22M4%2017l5%201l.75%20-1.5%22%2F%3E%3Cpath%20d%3D%22M15%2021v-4l-4%20-3l1%20-6%22%2F%3E%3Cpath%20d%3D%22M7%2012v-3l5%20-1l3%203l3%201%22%2F%3E%3C%2Fg%3E%3Cg%20stroke%3D%22%238E3A24%22%20stroke-width%3D%222%22%3E%3Ccircle%20cx%3D%2213%22%20cy%3D%224%22%20r%3D%221.4%22%20fill%3D%22%238E3A24%22%2F%3E%3Cpath%20d%3D%22M4%2017l5%201l.75%20-1.5%22%2F%3E%3Cpath%20d%3D%22M15%2021v-4l-4%20-3l1%20-6%22%2F%3E%3Cpath%20d%3D%22M7%2012v-3l5%20-1l3%203l3%201%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E') 14 14,pointer}input,textarea,select{cursor:text}.clab{display:none!important}}
+@media (hover:hover) and (pointer:fine){html,body,.hero,.sp,.card .ci,.fin,img,video{}a,button,summary,.btn,[role=button]{}input,textarea,select{cursor:text}.clab{display:none!important}}
 /* services: new or already open */
 .ptabs{box-sizing:border-box;display:inline-flex;gap:4px;padding:4px;border:1.5px solid #0E0E0E;border-radius:999px;margin-bottom:clamp(28px,3vw,40px);max-width:100%}
 .ptabs button{font:inherit;font-size:15px;font-weight:500;letter-spacing:-.01em;min-height:46px;padding:0 22px;border:0;border-radius:999px;background:transparent;color:#0E0E0E;cursor:pointer;transition:background .35s,color .35s}
@@ -683,102 +683,106 @@ fbq('track', 'PageView');
 @media (max-width:760px){.fw .wk{grid-template-columns:1fr}}
 </style>
 <style>
-/* ---------- dive: frame inside frame scroll zoom ---------- */
-.v9{overflow:visible;overflow-x:clip}
-.dive{position:relative;height:560vh;background:#0E0E0E}
-.dv-st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0E0E0E;--cw:600px;--ch:800px}
-.dv-f{position:absolute;left:50%;top:50%;width:var(--cw);height:var(--ch);margin-left:calc(var(--cw) / -2);margin-top:calc(var(--ch) / -2);overflow:hidden;background:#0E0E0E;transform-origin:50% 50%;will-change:transform;backface-visibility:hidden;box-shadow:0 30px 90px rgba(0,0,0,.35)}
-.dv-f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.dv-ui img{object-fit:contain;inset:8% 6%;width:88%;height:84%}
+/* ---------- intro: frame inside frame zoom, plays once on landing, opens into the hero video ---------- */
+.intro{position:fixed;inset:0;z-index:200;background:#0E0E0E;overflow:hidden;transition:opacity .7s ease}
+.intro.out{opacity:0;pointer-events:none}
+.in-st{position:absolute;inset:0;--cw:600px;--ch:800px}
+.dv-f{position:absolute;left:0;top:0;width:100vw;height:100vh;height:100svh;overflow:hidden;background:#0E0E0E;transform-origin:50% 50%;will-change:transform;backface-visibility:hidden;box-shadow:0 24px 80px rgba(0,0,0,.45)}
+.dv-f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%;display:block}
 .dv-f::before{content:"";position:absolute;inset:0;background:#0E0E0E;opacity:var(--dim,0);z-index:2;pointer-events:none}
 .dv-f::after{content:"";position:absolute;inset:-20%;background:url("56c45863.png") repeat;opacity:.22;mix-blend-mode:overlay;pointer-events:none;z-index:1}
-.dv-l{position:absolute;left:calc(var(--cw) * .045);top:calc(var(--cw) * .045);z-index:3;font-family:'Geist Mono',monospace;font-size:calc(var(--cw) * .02);letter-spacing:.06em;text-transform:uppercase;color:#FFFFFF;line-height:1}
-.dv-end{background:#FFFFFF;color:#0E0E0E;box-shadow:none}
-.dv-end::after{display:none}
-.dv-ec{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:calc(var(--cw) * .04);padding:calc(var(--cw) * .08)}
-.dv-ec h2{font-size:calc(var(--cw) * .085);font-weight:500;letter-spacing:-.045em;line-height:1.02;margin:0}
-.dv-ec p{font-size:calc(var(--cw) * .03);line-height:1.45;letter-spacing:-.01em;color:#5A5A5A;max-width:34ch;margin:0}
-.dv-ec .lab{font-size:calc(var(--cw) * .02)}
-.dv-hud{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:flex-end;padding:0 max(clamp(20px,3.4vw,48px),calc((100% - 1600px) / 2)) clamp(20px,2.6vw,32px);color:#FFFFFF;z-index:9;pointer-events:none;transition:opacity .4s,color .4s}
-.dv-ct b{font-weight:500}
-.dv-hint{display:inline-flex;align-items:center;gap:10px}
-.dv-hint::after{content:"";width:1px;height:28px;background:currentColor;animation:dvh 1.6s ease-in-out infinite;transform-origin:top}
-@keyframes dvh{0%{transform:scaleY(0)}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-.dive.rm{height:auto}.dive.rm .dv-st{position:relative;height:auto;background:#FFFFFF}.dive.rm .dv-f:not(.dv-end),.dive.rm .dv-hud{display:none}.dive.rm .dv-end{position:relative;left:auto;top:auto;margin:0 auto;width:min(92vw,760px);height:auto;transform:none!important}.dive.rm .dv-ec{position:relative;padding:72px 0}
-@media (max-width:860px){.dive{height:480vh}}
+.dv-end{box-shadow:none}
+.in-hud{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr auto 1fr;align-items:end;padding:0 clamp(20px,3.4vw,48px) clamp(20px,2.6vw,32px);color:#FFFFFF;z-index:9;transition:opacity .3s}
+.in-wm{font-size:20px;grid-column:2}
+.in-ct{grid-column:1;grid-row:1}
+.in-ct b{font-weight:500}
+.v9 .in-sk{grid-column:3;grid-row:1;justify-self:end;color:#FFFFFF;opacity:.75;padding:10px 0!important;text-align:right!important}
+.v9 .in-sk:hover{opacity:1}
+html.in-lock,html.in-lock body{overflow:hidden}
+.flash{position:fixed;inset:0;background:#FFFFFF;opacity:0;pointer-events:none;z-index:250}
+.flash.go{animation:flf .5s ease-out}
+@keyframes flf{0%{opacity:0}12%{opacity:.9}100%{opacity:0}}
 
-/* ---------- club lineup ---------- */
-.club-sec{padding-bottom:0}
-.club{position:relative;height:clamp(560px,min(84vh,62vw),880px);margin-top:8px;overflow:hidden;background:#E9E9E6;--mx:50%;--my:40%;isolation:isolate}
-.cl-wall{position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,#ECECE9 0%,#E6E6E3 58%,#DADAD6 74%,#D3D3CF 100%)}
-.cl-wall::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 420px at var(--mx) var(--my),rgba(255,255,255,.75),rgba(255,255,255,0) 70%);mix-blend-mode:soft-light;opacity:0;transition:opacity .5s}
-.club:hover .cl-wall::before{opacity:1}
-.cl-wall::after{content:"";position:absolute;inset:-20%;background:url("56c45863.png") repeat;opacity:.35;mix-blend-mode:overlay;pointer-events:none}
-.cl-row{position:absolute;inset:0;z-index:2}
-.cl-p{position:absolute;bottom:calc(9% + (1 - var(--d)) * 46%);left:var(--x);height:min(calc(78% * var(--d)),calc(38vw * var(--d)));padding:0!important;cursor:pointer;z-index:calc(var(--d) * 10);transform-origin:50% 100%;transition:transform .7s cubic-bezier(.2,.7,.1,1),filter .5s,opacity .5s;outline-offset:6px}
-.cl-p img{height:100%;width:auto;display:block;pointer-events:none;user-select:none;filter:drop-shadow(0 18px 22px rgba(0,0,0,.10))}
-.cl-p::before{content:"";position:absolute;left:12%;right:12%;bottom:-2.2%;height:4.5%;background:radial-gradient(closest-side,rgba(0,0,0,.34),rgba(0,0,0,0));z-index:-1;transition:opacity .5s}
-.cl-t{position:absolute;left:50%;top:-34px;transform:translate(-50%,6px);white-space:nowrap;background:#0E0E0E;color:#FFFFFF;padding:7px 10px 6px;opacity:0;transition:opacity .3s,transform .4s cubic-bezier(.2,.7,.1,1);pointer-events:none;font-size:11px}
-.cl-t b{font-weight:500;opacity:.6;margin-right:6px}
-.club.hv .cl-p:not(.on){filter:blur(4px) saturate(.6);opacity:.5}
-.club.hv .cl-p.on{transform:translateY(-6px) scale(1.035);z-index:30}
-.club.hv .cl-p.on .cl-t{opacity:1;transform:translate(-50%,0)}
-.cl-p.in{animation:clin .9s cubic-bezier(.2,.7,.1,1) both;animation-delay:calc(var(--n) * 70ms)}
-@keyframes clin{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
-/* focus mode */
-.club.fx .cl-p{filter:blur(10px) saturate(.4);opacity:.28;pointer-events:auto}
-.club.fx .cl-p.sel{filter:none;opacity:1;z-index:40}
-.club.fx .cl-p.sel .cl-t{opacity:0}
-.cl-dots{position:absolute;inset:0;z-index:45;pointer-events:none}
-.v9 .cl-dot{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:#0E0E0E;color:#FFFFFF;font:500 12px/30px 'Geist Mono',monospace;text-align:center;pointer-events:auto;cursor:pointer;opacity:0;transform:scale(.4);transition:opacity .4s,transform .5s cubic-bezier(.3,1.6,.5,1),background .3s,color .3s;border:0;padding:0}
-.cl-dot::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #0E0E0E;opacity:.0;animation:clp 2.2s ease-out infinite}
-.cl-dot.sh{opacity:1;transform:none}
-.v9 .cl-dot.lit,.v9 .cl-dot:hover{background:#FFFFFF;color:#0E0E0E}
-@keyframes clp{0%{opacity:.5;transform:scale(.8)}100%{opacity:0;transform:scale(1.6)}}
-.cl-flash{position:absolute;inset:0;background:#FFFFFF;opacity:0;pointer-events:none;z-index:60}
-.cl-flash.go{animation:clf .45s ease-out}
-@keyframes clf{0%{opacity:0}12%{opacity:.92}100%{opacity:0}}
-.cl-card{position:absolute;top:24px;right:24px;bottom:24px;width:min(400px,36%);background:#FFFFFF;color:#0E0E0E;z-index:50;display:flex;flex-direction:column;padding:26px 26px 24px;box-sizing:border-box;transform:translateX(calc(100% + 30px));transition:transform .7s cubic-bezier(.2,.7,.1,1);overflow:auto}
-.club.fx .cl-card{transform:none}
-.cl-card[hidden]{display:flex!important;visibility:hidden}
-.club.fx .cl-card[hidden]{visibility:visible}
-.cl-ct{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:auto;padding-bottom:28px}
-.cl-x{font-size:11px!important;opacity:.7;transition:opacity .3s}.cl-x:hover{opacity:1}
-.cl-nm{font-size:clamp(30px,2.6vw,40px);font-weight:500;letter-spacing:-.045em;line-height:1;margin:0 0 8px}
-.cl-wh{margin-top:28px!important;padding-bottom:10px;border-bottom:1.5px solid #0E0E0E}
-.cl-ls{list-style:none;margin:0;padding:0}
-.cl-ls li{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:13px 0;border-bottom:1px solid rgba(14,14,14,.16);font-size:16px;line-height:1.35;letter-spacing:-.01em;transition:background .3s,padding .3s}
-.cl-ls li span{font-family:'Geist Mono',monospace;font-size:12px;padding-top:3px}
-.cl-ls li.lit{background:#F1F1EE;padding-left:8px}
-.cl-pr{font-size:14px;line-height:1.5;color:#5A5A5A;margin:18px 0 22px!important}
-.cl-pr b{color:#0E0E0E;font-weight:600}
-.cl-ft{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.cl-ft .btn{height:50px;padding:0 20px;font-size:14px}
-.cl-nv{display:flex;gap:6px}
-.cl-nv button{width:44px;height:44px;border-radius:50%;border:1.5px solid #0E0E0E!important;text-align:center!important;font-size:16px;transition:background .3s,color .3s}
-.cl-nv button:hover{background:#0E0E0E;color:#FFFFFF}
-.cl-cap{position:absolute;left:0;right:0;bottom:14px;z-index:3;font-size:10.5px!important;transition:opacity .4s}.club.fx .cl-cap{opacity:0}
-@media (max-width:860px){
-.club{height:auto;overflow:visible;background:transparent}
-.cl-wall{display:none}
-.cl-row{position:relative;inset:auto;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 20px 56px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.cl-row::-webkit-scrollbar{display:none}
-.v9 .cl-p{position:relative;left:auto;bottom:auto;height:auto;flex:0 0 62vw;max-width:300px;scroll-snap-align:center;background:linear-gradient(180deg,#ECECE9 0%,#E4E4E1 70%,#D6D6D2 100%);aspect-ratio:3/4.4;display:flex;align-items:flex-end;justify-content:center;padding:18px 10px 34px!important;box-sizing:border-box;overflow:visible}
-.cl-p img{height:100%;width:auto;max-width:100%;object-fit:contain}
-.cl-p::before{left:25%;right:25%;bottom:28px;height:14px}
-.cl-t{opacity:1;top:auto;bottom:-30px;transform:translate(-50%,0);background:transparent;color:#0E0E0E;padding:0}
-.club.hv .cl-p:not(.on),.club.fx .cl-p{filter:none;opacity:1}
-.cl-dots{display:none}
-.cl-card{position:fixed;top:auto;left:0;right:0;bottom:0;width:auto;max-height:82vh;transform:translateY(105%);padding:22px 20px calc(20px + env(safe-area-inset-bottom));box-shadow:0 -20px 60px rgba(0,0,0,.25)}
-.club.fx .cl-card{transform:none}
-.cl-ct{margin-bottom:0;padding-bottom:18px}
-.cl-cap{position:relative;bottom:auto;margin-top:-30px!important;padding-bottom:8px}
-.cl-flash{position:fixed}
-.club{isolation:auto}.club.fx{z-index:80}.cl-card{z-index:90}.cl-flash{z-index:85}
-.cl-cap{margin-top:-18px!important}
+
+/* ---------- who we help: wipe + drift ---------- */
+.sp img{opacity:1;clip-path:inset(100% 0 0 0);transform:translate(var(--dx,0px),var(--dy,0px)) scale(1.16);transition:clip-path .8s cubic-bezier(.77,0,.18,1),transform 1.5s cubic-bezier(.16,1,.3,1)}
+.sp img.on{clip-path:inset(0 0 0 0);transform:translate(var(--dx,0px),var(--dy,0px)) scale(1.04)}
+.sp img.was{clip-path:inset(0 0 0 0);transform:translate(var(--dx,0px),var(--dy,0px)) scale(1.04);transition:transform 1.5s cubic-bezier(.16,1,.3,1)}
+.sp .cap,.sp .sd{z-index:200}
+.sl button .nm{transition:transform .7s cubic-bezier(.16,1,.3,1),color .35s}
+.sl button.on .nm{transform:translateX(16px)}
+.sl button{transition:color .35s,opacity .45s}
+.sl.hv button:not(.on){opacity:.32}
+.sl button.on .bar{animation:prog 1.6s linear both}
+@media (prefers-reduced-motion:reduce){.sp img{transition:none}}
+
+
+/* ---------- email journey phone ---------- */
+.v9 .pg.emj{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#FFFFFF;padding:24px 0!important;min-height:640px}
+.ph{width:min(300px,78vw);aspect-ratio:9/19.3;background:#0E0E0E;border-radius:46px;padding:11px;box-shadow:0 40px 80px rgba(0,0,0,.18)}
+.ph-sc{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:#1a1a1a;font-family:-apple-system,'Geist',Helvetica,sans-serif;color:#0E0E0E}
+.ph-lock{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 0%,#3a3a3a,#0E0E0E);color:#FFFFFF;display:flex;flex-direction:column;align-items:center;padding-top:22%;transition:opacity .5s}
+.ph-t{font-size:58px;font-weight:600;letter-spacing:-.02em;line-height:1}.ph-d{font-size:13px;opacity:.8;margin-top:6px}
+.ph-n{position:absolute;left:8px;right:8px;top:42%;background:rgba(245,245,245,.92);border-radius:18px;padding:10px 12px;display:grid;grid-template-columns:1fr auto;gap:2px 8px;font-size:11.5px;opacity:0;transform:translateY(-30px) scale(.96);transition:opacity .45s,transform .6s cubic-bezier(.16,1,.3,1)}
+.ph-n b{font-size:11px;letter-spacing:.02em}.ph-n span{font-size:10px;color:#777}.ph-n p{grid-column:1/-1;margin:0;line-height:1.3}.ph-n strong{display:block;font-weight:600}
+.ph-n.on{opacity:1;transform:none}
+.ph-m{position:absolute;inset:0;background:#FFFFFF;transform:translateY(100%);transition:transform .65s cubic-bezier(.16,1,.3,1);display:flex;flex-direction:column}
+.ph-m.on{transform:none}
+.ph-bar{padding:38px 14px 6px;color:#1a73e8;font-size:13px}
+.ph-mh{padding:4px 14px 10px;border-bottom:1px solid #eee}.ph-mh b{display:block;font-size:14px}.ph-mh span{font-size:11px;color:#777}
+.ph-scroll{flex:1;overflow:hidden;position:relative}
+.ph-body{padding:12px 14px 30px;transition:transform 3.2s cubic-bezier(.45,0,.2,1)}
+.ph-logo{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:22px;text-align:center;margin:0 0 8px;padding-bottom:8px;border-bottom:1px solid #0E0E0E}
+.ph-k{font-family:'Geist Mono',monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;margin:6px 0}
+.ph-body h4{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:26px;line-height:1.02;margin:0 0 10px}
+.ph-body img{width:100%;display:block;margin:0 0 10px}
+.ph-body p{font-size:12px;line-height:1.45;margin:0 0 12px}
+.ph-im{position:relative}.ph-badge{position:absolute;right:8px;top:8px;width:58px;height:58px;border-radius:50%;background:#F5EB9B;font-size:7.5px;text-transform:uppercase;text-align:center;display:flex;flex-direction:column;justify-content:center;line-height:1.1}.ph-badge b{font-family:'Instrument Serif',serif;font-style:italic;text-transform:none;font-size:15px;font-weight:400}
+.ph-btn{display:block;text-align:center;background:#0E0E0E;color:#FFFFFF;border-radius:30px;padding:11px;font-size:12px;margin:4px 0 14px}
+.ph-cls{border-top:1px solid #0E0E0E;padding-top:8px;margin-bottom:12px}.ph-cls p{font-size:11.5px}
+.ph-f{font-size:10px!important;color:#888;text-align:center}
+.ph-tap{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(14,14,14,.25);left:50%;top:48%;opacity:0;transform:scale(.4);pointer-events:none;z-index:9}
+.ph-tap.go{animation:phtap .5s ease-out}
+@keyframes phtap{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(1.6)}}
+.emj-c{min-height:1.4em;text-align:center;transition:opacity .3s}
+
+/* ---------- brand photo set: a floating canvas of the shoot; drag around, hover grows a print, click opens it ---------- */
+.v9 .pg.fc{display:block;position:relative;height:min(84vh,800px);overflow:hidden;background:#FFFFFF;cursor:grab;touch-action:pan-y;user-select:none;margin:0;padding:0}
+.v9 .pg.fc.drag{cursor:grabbing}
+.v9 .fc-c{position:absolute;left:0;top:0;padding:0!important;will-change:transform;z-index:1;opacity:0;transition:opacity .6s}
+.v9 .fc-c.vis{opacity:1}
+.v9 .fc-c .in{display:block;transform:scale(var(--s0,1));transition:transform .7s cubic-bezier(.16,1,.3,1),box-shadow .6s;transform-origin:50% 50%}
+.v9 .fc-c img{display:block;width:100%;height:auto;aspect-ratio:auto;pointer-events:none}
+.v9 .fc-c:hover{z-index:60}
+.v9 .fc-c:hover .in{transform:scale(2.7);box-shadow:0 30px 70px rgba(0,0,0,.28)}
+.v9 .fc.drag .fc-c:hover .in{transform:scale(var(--s0,1));box-shadow:none}
+.fc-h{position:absolute;left:0;bottom:0;color:#0E0E0E;opacity:.55;font-size:10.5px!important;z-index:70;pointer-events:none}
+.lbx{position:fixed;inset:0;z-index:160;background:rgba(14,14,14,.96);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .4s}
+.lbx.on{opacity:1;pointer-events:auto}
+.lbx img{max-width:min(92vw,1200px);max-height:84vh;width:auto;height:auto;display:block;transform:scale(.94);transition:transform .7s cubic-bezier(.16,1,.3,1)}
+.lbx.on img{transform:none}
+.v9 .lbx button{color:#FFFFFF}
+.v9 .lb-x{position:absolute;top:clamp(16px,2vw,26px);right:clamp(20px,3.4vw,48px);font-size:11px!important}
+@media (max-width:760px){.v9 .pg.fc{height:72vh}.v9 .fc-c:hover .in{transform:scale(var(--s0,1));box-shadow:none}}
+/* ---------- text: words roll into the petite italic on hover ---------- */
+@media (hover:hover) and (pointer:fine){
+.tw{position:relative;display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+.tw-a{display:inline-block;transition:transform .55s cubic-bezier(.16,1,.3,1)}
+.tw-b{position:absolute;left:-.1em;right:-.1em;top:0;text-align:center;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;transform:translateY(110%);transition:transform .55s cubic-bezier(.16,1,.3,1);white-space:nowrap}
+.tw:hover .tw-a{transform:translateY(-110%)}
+.tw:hover .tw-b{transform:none}
+.mk{background:linear-gradient(#0E0E0E,#0E0E0E) no-repeat 0 100%/0% 100%;transition:background-size .55s cubic-bezier(.77,0,.18,1),color .3s .05s;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .12em;margin:0 -.12em;cursor:default}
+.mk:hover{background-size:100% 100%;color:#FFFFFF}
+.iglink{display:inline-flex;align-items:center;gap:8px}
+.iglink .ig{transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.iglink:hover .ig{transform:rotate(-12deg) scale(1.15)}
 }
-@media (prefers-reduced-motion:reduce){.cl-p.in{animation:none}.cl-flash.go{animation:none}}
+.iglink{display:inline-flex;align-items:center;gap:8px}
+@media (max-width:760px){.in-wm{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.intro{display:none}.flash.go{animation:none}}
 </style>
+
+
 </head>
 <body>
 <!-- Meta Pixel Code (no JavaScript) -->
@@ -788,8 +792,20 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 <!-- End Meta Pixel Code -->
 <div id="top" class="v9">
 <div class="prog" aria-hidden="true"></div>
+<div class="intro" id="intro" aria-hidden="true">
+<div class="in-st">
+<div class="dv-f"><img src="intro-1.webp" alt="" decoding="async"></div>
+<div class="dv-f"><img src="intro-2.webp" alt="" decoding="async"></div>
+<div class="dv-f"><img src="intro-3.webp" alt="" decoding="async"></div>
+<div class="dv-f"><img src="intro-4.webp" alt="" decoding="async"></div>
+<div class="dv-f"><img src="intro-6.webp" alt="" decoding="async"></div>
+<div class="dv-f"><img src="intro-10.webp" alt="" decoding="async"></div>
+<div class="dv-f dv-end"><img alt="" decoding="async"></div>
+<div class="in-hud"><span class="lab in-ct"><b>01</b> / 06</span><span class="wm in-wm"><span class="p">petite</span><span class="cc">Coconut Club</span></span><button type="button" class="lab in-sk">Skip</button></div>
+</div>
+</div>
 <header class="hero hv">
-<video id="herovid" poster="hero-poster.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-hidden="true"></video><script>(function(){var v=document.getElementById("herovid"),m=window.matchMedia&&matchMedia("(max-width: 760px)").matches,c=navigator.connection,save=c&&(c.saveData||/2g/.test(c.effectiveType||""));v.poster=m?"hero-poster-mobile.jpg":"hero-poster.jpg";v.muted=true;if(save)return;function go(){v.src=m?"hero-mobile.mp4?v=2":"hero-4k.mp4";var p=v.play();if(p&&p.catch)p.catch(function(){});}if(m){go();return;}function later(){(window.requestIdleCallback||function(f){setTimeout(f,200)})(go,{timeout:1200});}if(document.readyState==="complete")later();else window.addEventListener("load",later);})();</script>
+<video id="herovid" poster="hero-poster.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-hidden="true"></video><script>(function(){var v=document.getElementById("herovid"),m=window.matchMedia&&matchMedia("(max-width: 760px)").matches,c=navigator.connection,save=c&&(c.saveData||/2g/.test(c.effectiveType||""));v.poster=m?"hero-poster-mobile.jpg":"hero-poster.jpg";v.muted=true;if(save)return;function go(){v.src=m?"hero-mobile.mp4?v=6":"hero-2k.mp4?v=6";var p=v.play();if(p&&p.catch)p.catch(function(){});}if(m){go();return;}function later(){(window.requestIdleCallback||function(f){setTimeout(f,200)})(go,{timeout:1200});}if(document.readyState==="complete")later();else window.addEventListener("load",later);})();</script>
 <div class="shade" aria-hidden="true"></div><div class="gr" aria-hidden="true"></div>
 <nav aria-label="Main" class="px nav" style="position:absolute;top:0;left:0;right:0;grid-template-columns:1fr auto">
 <a href="#top" style="display:flex;flex-direction:column;gap:5px"><span class="wm" style="font-size:22px"><span class="p">petite</span><span class="cc">Coconut Club</span></span><span class="hm" style="font-size:13px;line-height:1.3;opacity:.8">Based in Melbourne, working worldwide</span></a>
@@ -800,42 +816,14 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 <div class="stack" style="display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap"><p class="lead fi d3" style="max-width:46ch">We bring big-brand creative direction to wellness studios, from your very first website to a full rebrand. We look after everything in between, from someone finding you online to booking their first class.</p><div class="fi d4" style="display:flex;gap:10px;flex-wrap:wrap"><a href="#check" data-check class="btn bw">Get my free studio check <span class="ar" aria-hidden="true">→</span></a><a href="#work" class="btn bo">View studio work</a></div></div>
 </div>
 </header>
-<section id="dive" class="dive" aria-label="What we make for wellness studios">
-<div class="dv-st">
-<div class="dv-f dv-ph" data-i="0"><img src="ps3.webp" alt="A woman in black kneeling to tie her running shoe against a black backdrop" decoding="async"><span class="dv-l">01 / Brand photos</span></div>
-<div class="dv-f dv-ui" data-i="1" style="background:#F2EEE6"><img src="cer-home-1200.webp" alt="The homepage we designed for Cerise, a concept Pilates studio" loading="lazy" decoding="async"><span class="dv-l" style="color:#0E0E0E">02 / Websites</span></div>
-<div class="dv-f dv-ph" data-i="2"><img src="pn-pkflash.webp" alt="Peau Neuve serum packaging shot with flash on a red backdrop" loading="lazy" decoding="async"><span class="dv-l">03 / Branding</span></div>
-<div class="dv-f dv-ui" data-i="3" style="background:#EEEBE4"><img src="em-phones.webp" alt="Two welcome emails we wrote for Cerise, shown on phones" loading="lazy" decoding="async"><span class="dv-l" style="color:#0E0E0E">04 / Email</span></div>
-<div class="dv-f dv-ph" data-i="4"><img src="ps1.webp" alt="A woman in a white tee doing a dumbbell curl against a black backdrop" loading="lazy" decoding="async"><span class="dv-l">05 / Social content</span></div>
-<div class="dv-f dv-end" data-i="5"><div class="dv-ec"><span class="lab mut">What we do</span><h2>Every wellness brand is beige and green. Yours doesn't have to be.</h2><p>We start by learning what you do and who it's for, so your brand stands out for the right reasons.</p></div></div>
-<div class="dv-hud" aria-hidden="true"><span class="lab dv-hint">Scroll</span><span class="lab dv-ct"><b>01</b> / 05</span></div>
+<section id="studios" class="px sec">
+<div class="sh"><h2 class="h2 hr oa8">Every wellness brand is beige and green. Yours doesn't have to be.</h2><p class="lead shf" style="max-width:none">We start by learning what you do and who it's for, so your brand stands out for the right reasons.</p></div>
+<div class="scr" id="scr" style="--n:8">
+<div class="scr-in">
+<ul class="scr-l" aria-label="Studios we work with"><li data-k="0"><span class="sc-n">01</span><span class="sc-t">Pilates studios</span></li><li data-k="1"><span class="sc-n">02</span><span class="sc-t">Gyms</span></li><li data-k="2"><span class="sc-n">03</span><span class="sc-t">Yoga studios</span></li><li data-k="3"><span class="sc-n">04</span><span class="sc-t">Barre studios</span></li><li data-k="4"><span class="sc-n">05</span><span class="sc-t">Personal trainers</span></li><li data-k="5"><span class="sc-n">06</span><span class="sc-t">Recovery studios</span></li><li data-k="6"><span class="sc-n">07</span><span class="sc-t">Skin clinics</span></li><li data-k="7"><span class="sc-n">08</span><span class="sc-t">Massage + spa</span></li></ul>
+<div class="scr-p" aria-hidden="false"><img data-k="0" src="782871af-1200.webp" alt="A woman lying on a pilates reformer with both feet in the loop straps against a blue backdrop" style="object-position:50% 50%" decoding="async"><img data-k="1" src="583dcec3-1200.webp" alt="A strong woman holding a loaded barbell against a rust red backdrop" style="object-position:50% 66%" decoding="async"><img data-k="2" src="821c2ae5-1200.webp" alt="A woman in a white yoga set standing in tree pose on a mat against a slate blue backdrop" style="object-position:50% 50%" decoding="async"><img data-k="3" src="034a9bf6-1200.webp" alt="A woman in a chocolate brown long-sleeve top, leggings and cream grip socks rising onto her toes at a ballet barre against a rust red wall" style="object-position:60% 50%" decoding="async"><img data-k="4" src="a236b23b-1200.webp" alt="A personal trainer with his arms folded watching a woman do a dumbbell row against a deep blue backdrop" style="object-position:50% 40%" decoding="async"><img data-k="5" src="4a41bcd9-1200.webp" alt="A man resting with his eyes closed in a black ice bath full of crushed ice against a deep blue backdrop" style="object-position:50% 30%" decoding="async"><img data-k="6" src="2274091b-1200.webp" alt="A woman with glowing skin and wet hair against a powder blue backdrop" style="object-position:50% 50%" decoding="async"><img data-k="7" src="ca041297-1200.webp" alt="A therapist's hands gliding down a woman's oiled back as she lies face down on a massage table in a warm brown room" style="object-position:50% 50%" decoding="async"></div>
+<div class="scr-g a" aria-hidden="true"><img alt=""></div><div class="scr-g b" aria-hidden="true"><img alt=""></div><div class="scr-r"><span class="lab mut scr-c"><b>01</b> / 08</span><span class="lab scr-d"><span data-k="0">Reformer + mat</span><span data-k="1">Strength + conditioning</span><span data-k="2">Flow + hot yoga</span><span data-k="3">Sculpt + tone</span><span data-k="4">One on one</span><span data-k="5">Sauna + cold plunge</span><span data-k="6">Facials + treatments</span><span data-k="7">Body treatments</span></span></div>
 </div>
-</section>
-<section id="studios" class="sec club-sec" aria-labelledby="club-h">
-<div class="px"><div class="sh"><div class="tp"><span class="lab">Who we help</span><span class="lab mut hm">Pick a studio</span></div><h2 class="h2 hr oa8" id="club-h">Meet the club.</h2><p class="lead shf" style="max-width:none">These are the studios we work with. Pick one to see what we'd make for it.</p></div></div>
-<div class="club" id="club">
-<div class="cl-wall" aria-hidden="true"></div>
-<div class="cl-row" role="list">
-<button type="button" role="listitem" class="cl-p" data-k="0" style="--x:3%;--d:1" aria-label="01 Pilates studios"><img src="club-0.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>01</b> Pilates</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="1" style="--x:14%;--d:.86" aria-label="02 Gyms"><img src="club-1.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>02</b> Gyms</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="2" style="--x:25%;--d:1" aria-label="03 Yoga studios"><img src="club-2.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>03</b> Yoga</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="3" style="--x:36%;--d:.86" aria-label="04 Barre studios"><img src="club-3.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>04</b> Barre</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="4" style="--x:47%;--d:1" aria-label="05 Personal trainers"><img src="club-4.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>05</b> Personal trainers</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="5" style="--x:58%;--d:.86" aria-label="06 Recovery studios"><img src="club-5.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>06</b> Recovery</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="6" style="--x:69%;--d:1" aria-label="07 Skin clinics"><img src="club-6.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>07</b> Skin clinics</span></button>
-<button type="button" role="listitem" class="cl-p" data-k="7" style="--x:80%;--d:.86" aria-label="08 Massage and spa"><img src="club-7.webp" alt="" decoding="async" loading="lazy"><span class="cl-t lab"><b>08</b> Massage + spa</span></button>
-</div>
-<div class="cl-dots" aria-hidden="true"></div>
-<div class="cl-flash" aria-hidden="true"></div>
-<div class="cl-card" role="dialog" aria-modal="false" aria-labelledby="cl-nm" hidden>
-<div class="cl-ct"><span class="lab mut" id="cl-no">Member 01 / 08</span><button type="button" class="cl-x lab" aria-label="Back to the lineup">Back to the line ✕</button></div>
-<h3 class="cl-nm" id="cl-nm">Pilates studios</h3><p class="lab mut" id="cl-sub">Reformer + mat</p>
-<p class="cl-wh lab">What we'd make for you</p>
-<ol class="cl-ls" id="cl-ls"></ol>
-<p class="cl-pr" id="cl-pr"></p>
-<div class="cl-ft"><a href="#check" data-check class="btn bk">Get my free studio check <span class="ar" aria-hidden="true">→</span></a><div class="cl-nv"><button type="button" class="cl-pv" aria-label="Previous studio">←</button><button type="button" class="cl-nx" aria-label="Next studio">→</button></div></div>
-</div>
-<p class="cl-cap lab mut px" aria-hidden="true">Photos made with AI, as a sample of what we shoot for studios.</p>
 </div>
 </section>
 
@@ -852,7 +840,7 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 <div class="ptabs shf" role="tablist" aria-label="Where are you starting from?"><button type="button" role="tab" id="tab-new" aria-selected="true" aria-controls="pcards" data-path="new">For a new studio</button><button type="button" role="tab" id="tab-old" aria-selected="false" aria-controls="pcards" data-path="old">For an established studio</button></div><div class="cards pcards" id="pcards" role="tabpanel"><article class="card rv" data-for="new"><h3 class="nm ">Audit</h3><div class="ci cu" style="position:relative"><img src="audit-man.webp" srcset="audit-man-1200.webp 1200w, audit-man.webp 1744w" sizes="(max-width: 760px) 100vw, 40vw" alt="A man in a black t-shirt curling a dumbbell against a rust red backdrop" loading="lazy" decoding="async"></div><p style="font-size:16px;line-height:1.45"><span>We study your market and competitors to find the gap you can own.</span><span class="pr"><span>From $800</span><span class="lab mut">About 1 week</span></span></p><details><summary><span class="lab">What's included</span><span class="pl" aria-hidden="true">+</span></summary><ul style="padding-bottom:16px"><li>Competitor research</li><li>A look at your local market and clients</li><li>The gap or niche you can own</li><li>What to fix first on your brand, site and socials</li><li>A short report and a walk-through call</li></ul></details></article><article class="card rv" data-for="new"><h3 class="nm oa3">Launch with your brand</h3><div class="ci cu" style="position:relative"><span class="lab tagw" style="position:absolute;top:12px;left:12px;z-index:2">Most clients start here</span><img src="8200fe3e.webp" srcset="8200fe3e-1200.webp 1200w, 8200fe3e.webp 2800w" sizes="(max-width: 760px) 100vw, 40vw" alt="A therapist sweeping a rose quartz gua sha stone along a woman's jawline during a facial" loading="lazy" decoding="async"></div><p style="font-size:16px;line-height:1.45"><span>Already have a logo? We build your website around it.</span><span class="pr"><span>From $3,000</span><span class="lab mut">About 2 weeks</span></span></p><details><summary><span class="lab">What's included</span><span class="pl" aria-hidden="true">+</span></summary><ul style="padding-bottom:16px"><li>Made with your existing logo and brand</li><li>10 custom art-directed brand visuals</li><li>Website, up to three pages including your landing page</li><li>Your booking system connected, such as Mindbody, Momence, Fresha or Cliniko</li><li>Full handover, so your team can run the site</li><li>A real shoot of your team, space or products is priced on request</li><li>Two rounds of changes at each stage</li></ul></details></article><article class="card rv" data-for="new"><h3 class="nm ">Full launch</h3><div class="ci cu" style="position:relative"><img src="50ffe05d.webp" srcset="50ffe05d-1200.webp 1200w, 50ffe05d.webp 2800w" sizes="(max-width: 760px) 100vw, 40vw" alt="A therapist's hands moving across a woman's oiled shoulders mid massage as she rests on a massage table" loading="lazy" decoding="async"></div><p style="font-size:16px;line-height:1.45"><span>We get your logo, brand, website and socials ready for opening day.</span><span class="pr"><span>From $9,500</span><span class="lab mut">About 5 weeks</span></span></p><details><summary><span class="lab">What's included</span><span class="pl" aria-hidden="true">+</span></summary><ul style="padding-bottom:16px"><li>A look at your competitors before we design</li><li>Logo, colours, type and photo style</li><li>15 custom art-directed brand visuals</li><li>Website, up to five pages including your landing page</li><li>Your booking system connected, such as Mindbody, Momence, Fresha or Cliniko</li><li>Full handover, so your team can run the site</li><li>Instagram and Facebook set up, with your first 9 posts</li><li>Social media strategy</li><li>Support on launch day, plus a month of small changes after</li><li>A real shoot of your team, space or products is priced on request</li><li>Two rounds of changes at each stage</li></ul></details></article><article class="card rv" data-for="old"><h3 class="nm ">One-page website refresh</h3><div class="ci cu" style="position:relative"><img src="683e84f5.webp" srcset="683e84f5-1200.webp 1200w, 683e84f5.webp 2400w" sizes="(max-width: 760px) 100vw, 40vw" alt="A man gripping a barbell against a deep blue backdrop" loading="lazy" decoding="async"></div><p style="font-size:16px;line-height:1.45"><span>We make you a new one-page website using your own brand and photos.</span><span class="pr"><span>From $2,000</span><span class="lab mut">About 1 week</span></span></p><details><summary><span class="lab">What's included</span><span class="pl" aria-hidden="true">+</span></summary><ul style="padding-bottom:16px"><li>A custom one-page website with up to 6 to 8 sections</li><li>Made with your existing brand and your own photos</li><li>Made for phones first</li><li>Your booking system connected, such as Mindbody, Momence, Fresha or Cliniko</li><li>Basic SEO</li><li>One round of changes</li><li>Domain and hosting costs are separate</li></ul></details></article><article class="card rv" data-for="old"><h3 class="nm oa3">Website refresh with new visuals</h3><div class="ci cu" style="position:relative"><img src="f27229c6.webp" srcset="f27229c6-1200.webp 1200w, f27229c6.webp 2352w" sizes="(max-width: 760px) 100vw, 40vw" alt="A sweaty man running hard on a treadmill against a deep blue backdrop" loading="lazy" decoding="async"></div><p style="font-size:16px;line-height:1.45"><span>We build you a new website of up to five pages, plus 10 new brand visuals for your site and socials.</span><span class="pr"><span>From $5,000</span><span class="lab mut">About 2 weeks</span></span></p><details><summary><span class="lab">What's included</span><span class="pl" aria-hidden="true">+</span></summary><ul style="padding-bottom:16px"><li>Website, up to five pages including your landing page</li><li>10 custom art-directed brand visuals</li><li>Your booking system connected, such as Mindbody, Momence, Fresha or Cliniko</li><li>Full handover, so your team can run the site</li><li>Basic SEO</li><li>A real shoot of your team, space or products is priced on request</li><li>Two rounds of changes at each stage</li></ul></details></article><article class="card rv" data-for="old"><h3 class="nm ">Full refresh</h3><div class="ci cu" style="position:relative"><img src="6ecd6437.webp" srcset="6ecd6437-1200.webp 1200w, 6ecd6437.webp 2800w" sizes="(max-width: 760px) 100vw, 40vw" alt="A woman doing a side-lying pilates leg lift on a mat with a small ball under her hip, against a deep blue backdrop" loading="lazy" decoding="async"></div><p style="font-size:16px;line-height:1.45"><span>We update your logo, website and socials together, while keeping what people already love about you.</span><span class="pr"><span>From $12,000</span><span class="lab mut">About 4 weeks</span></span></p><details><summary><span class="lab">What's included</span><span class="pl" aria-hidden="true">+</span></summary><ul style="padding-bottom:16px"><li>A look at your competitors before we design</li><li>Brand refresh: logo, colours, type and photo style</li><li>15 custom art-directed brand visuals</li><li>A new website, up to five pages including your landing page</li><li>Your booking system connected, such as Mindbody, Momence, Fresha or Cliniko</li><li>Full handover, so your team can run the site</li><li>Instagram and Facebook refreshed, with 9 new posts</li><li>Social media strategy</li><li>A month of small changes after launch</li><li>A real shoot of your team, space or products is priced on request</li><li>Two rounds of changes at each stage</li></ul></details></article></div>
 <div class="addh rv" id="add-ons"><h3 class="addt">Add-ons</h3><p class="bd">Add these to any package. The brand photo set also works on its own.</p></div>
 <div class="pset rv" id="photo-set">
-<div class="pg"><img class="tall" src="ps1.webp?v=11" alt="A woman with long sleek hair in a white tee doing a dumbbell curl against a black backdrop" loading="lazy" decoding="async"><img class="tall" src="ps2.webp?v=12" alt="A woman with long braids doing a wall ball, reaching up to catch a medicine ball against a white wall" loading="lazy" decoding="async"><img class="tall" src="ps3.webp?v=12" alt="A woman in a black top and peach running shorts kneeling to tie her running shoe against a black backdrop" loading="lazy" decoding="async"><img class="tall" src="ps4.webp?v=14" alt="A woman with a sleek low ponytail holding a deep Pilates teaser on a mat against a white wall" loading="lazy" decoding="async"><img class="tall" src="ps5.webp?v=12" alt="A woman with wet wavy hair at the top of a pull-up on a bar against a grey wall" loading="lazy" decoding="async"><img class="tall" src="ps6.webp?v=12" alt="A man in a black tank top holding a kettlebell by the handle at his chest for a goblet squat against a white wall" loading="lazy" decoding="async"></div>
+<div class="pg fc" id="fc"><button type="button" class="fc-c l" data-big="intro-1.webp" aria-label="Open photo: Close-up of sweat on a woman's collarbone"><span class="in"><img src="camp-1.webp" alt="Close-up of sweat on a woman's collarbone" loading="lazy" decoding="async" draggable="false"></span></button><button type="button" class="fc-c p" data-big="ps1.webp?v=20" aria-label="Open photo: A woman with long sleek hair in a white tee doing a dumbbell curl against a black backdrop"><span class="in"><img src="ps1.webp?v=20" alt="A woman with long sleek hair in a white tee doing a dumbbell curl against a black backdrop" loading="lazy" decoding="async" draggable="false"></span></button><button type="button" class="fc-c l" data-big="intro-2.webp" aria-label="Open photo: A woman whipping her long hair mid-turn"><span class="in"><img src="camp-2.webp" alt="A woman whipping her long hair mid-turn" loading="lazy" decoding="async" draggable="false"></span></button><button type="button" class="fc-c l" data-big="intro-4.webp" aria-label="Open photo: A man mid-air skipping a jump rope"><span class="in"><img src="camp-4.webp" alt="A man mid-air skipping a jump rope" loading="lazy" decoding="async" draggable="false"></span></button><button type="button" class="fc-c p" data-big="ps2.webp?v=20" aria-label="Open photo: A woman with long braids doing a wall ball, reaching up to catch a medicine ball against a white wall"><span class="in"><img src="ps2.webp?v=20" alt="A woman with long braids doing a wall ball, reaching up to catch a medicine ball against a white wall" loading="lazy" decoding="async" draggable="false"></span></button><button type="button" class="fc-c l" data-big="intro-3.webp" aria-label="Open photo: Two hands gripping a kettlebell handle"><span class="in"><img src="camp-3.webp" alt="Two hands gripping a kettlebell handle" loading="lazy" decoding="async" draggable="false"></span></button><button type="button" class="fc-c p" data-big="ps4.webp?v=20" aria-label="Open photo: A woman with a sleek low ponytail holding a deep Pilates teaser on a mat against a white wall"><span class="in"><img src="ps4.webp?v=20" alt="A woman with a sleek low ponytail holding a deep Pilates teaser on a mat against a white wall" loading="lazy" decoding="async" draggable="false"></span></button><button type="button" class="fc-c l" data-big="intro-6.webp" aria-label="Open photo: Profile of a woman's eye and cheekbone with sweat"><span class="in"><img src="camp-6.webp" alt="Profile of a woman's eye and cheekbone with sweat" loading="lazy" decoding="async" draggable="false"></span></button><button type="button" class="fc-c p" data-big="ps3.webp?v=20" aria-label="Open photo: A woman in a black top and peach running shorts kneeling to tie her running shoe against a black backdrop"><span class="in"><img src="ps3.webp?v=20" alt="A woman in a black top and peach running shorts kneeling to tie her running shoe against a black backdrop" loading="lazy" decoding="async" draggable="false"></span></button><button type="button" class="fc-c p" data-big="ps5.webp?v=20" aria-label="Open photo: A woman with wet wavy hair at the top of a pull-up on a bar against a grey wall"><span class="in"><img src="ps5.webp?v=20" alt="A woman with wet wavy hair at the top of a pull-up on a bar against a grey wall" loading="lazy" decoding="async" draggable="false"></span></button><button type="button" class="fc-c p" data-big="ps6.webp?v=20" aria-label="Open photo: A man in a black tank top holding a kettlebell by the handle at his chest for a goblet squat against a white wall"><span class="in"><img src="ps6.webp?v=20" alt="A man in a black tank top holding a kettlebell by the handle at his chest for a goblet squat against a white wall" loading="lazy" decoding="async" draggable="false"></span></button><button type="button" class="fc-c l" data-big="intro-10.webp" aria-label="Open photo: A woman sprinting in place"><span class="in"><img src="camp-10.webp" alt="A woman sprinting in place" loading="lazy" decoding="async" draggable="false"></span></button><span class="lab fc-h" aria-hidden="true">Drag to look around, click any photo to open it</span></div>
 <div class="pt">
 <span class="lab mut">On its own or with any package</span>
 <h3 class="nm oa3" style="margin:0">Brand photos</h3>
@@ -874,7 +862,19 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 </div>
 </div>
 <div class="pset eset rv" id="email-setup">
-<div class="pg pg1"><img src="em-phones.webp?v=1" alt="Two example emails for Cerise, a Pilates studio, shown on phones: a welcome email for a first class on Thursday at 6:45, and a come-back email offering a free class" loading="lazy" decoding="async"></div>
+<div class="pg pg1 emj" id="emj" aria-label="An animation of a client getting two Cerise emails on her phone, opening them and scrolling through">
+<div class="ph"><div class="ph-sc">
+<div class="ph-lock"><span class="ph-t">9:41</span><span class="ph-d">Thursday 4 December</span></div>
+<div class="ph-n" data-n="1"><b>Cerise</b><span>now</span><p><strong>Your first class is Thursday</strong>You're in for Thursday at 6:45. Here's what to bring.</p></div>
+<div class="ph-n" data-n="2"><b>Cerise</b><span>now</span><p><strong>Your spot at 6:45 misses you</strong>It's been a while. Your next class is on us.</p></div>
+<div class="ph-m" data-m="1"><div class="ph-bar">‹ Inbox</div><div class="ph-mh"><b>Your first class is Thursday</b><span>Cerise · 8:02 am</span></div><div class="ph-scroll"><div class="ph-body">
+<p class="ph-logo">Cerise</p><p class="ph-k">Welcome to Cerise</p><h4>You're in for<br><i>Thursday at 6:45.</i></h4><img src="em-p1.webp" alt=""><p>Bring water and grip socks, and get there ten minutes early so we can set up your reformer. Your instructor is Mia.</p><span class="ph-btn">Add to my calendar</span><div class="ph-cls"><p class="ph-k">Your class</p><p><b>Reformer Foundations</b><br>Thursday 6:45 am · 50 min<br>Studio 2 · Mia</p></div><img src="camp-3.webp" alt=""><p class="ph-f">Cerise Pilates · Fitzroy</p></div></div></div>
+<div class="ph-m" data-m="2"><div class="ph-bar">‹ Inbox</div><div class="ph-mh"><b>Your spot at 6:45 misses you</b><span>Cerise · 6:30 pm</span></div><div class="ph-scroll"><div class="ph-body">
+<p class="ph-logo">Cerise</p><p class="ph-k">It's been a while</p><h4>Come back<br><i>to the reformer.</i></h4><div class="ph-im"><img src="em-p2.webp" alt=""></div><p>Your first class back is on us this month. Same time, same reformer, same playlist.</p><span class="ph-btn">Book my class</span><div class="ph-cls"><p class="ph-k">Classes this week</p><p><b>Reformer Flow</b> Mon 6:45 am<br><b>Mat Pilates</b> Wed 7:30 pm<br><b>Barre Burn</b> Sat 9:00 am</p></div><img src="camp-6.webp" alt=""><p class="ph-f">Cerise Pilates · Fitzroy</p></div></div></div>
+<span class="ph-tap"></span>
+</div></div>
+<p class="lab mut emj-c" aria-live="off">Day 1 · She books her first class</p>
+</div>
 <div class="pt">
 <span class="lab mut">Add to any package</span>
 <h3 class="nm" style="margin:0">Email set up</h3>
@@ -886,17 +886,18 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 </div>
 </div>
 </section>
-<section id="founder" class="px sec">
-<div class="sh" style="margin-bottom:clamp(28px,3vw,40px)"></div>
-<div class="fdr" style="display:flex;justify-content:space-between;align-items:flex-start;gap:clamp(28px,5vw,80px)">
-<div style="display:flex;flex-direction:column;gap:clamp(18px,2vw,26px);min-width:0;flex:1">
-<h2 class="hr oa6" style="font-size:clamp(30px,3.6vw,54px);font-weight:500;letter-spacing:-.045em;line-height:1.04;max-width:24ch">Run by a creative director with 14 years of brand work, including <span style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em">Sephora</span>.</h2><p class="bd" style="font-size:16px;max-width:58ch">Hana Hong has led campaigns for global and Australian brands in beauty and fashion. Now she brings that same work to wellness studios in Melbourne and around the world.</p>
-<div id="campaigns" style="display:flex;flex-direction:column;gap:8px;width:100%;max-width:560px"><div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1vw,12px)"><figure class="rv" style="margin:0;aspect-ratio:4/5;overflow:hidden;background:#EEECE8"><img src="306a6c45.webp" alt="Sephora campaign by Hana Hong, two women smiling on a lime green backdrop" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></figure><figure class="rv" style="margin:0;aspect-ratio:4/5;overflow:hidden;background:#EEECE8"><img src="dedfffe5.webp" alt="PAIRE campaign by Hana Hong, two women sitting on a country road" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></figure><figure class="rv" style="margin:0;aspect-ratio:4/5;overflow:hidden;background:#EEECE8"><img src="375ca578.webp" alt="Pilates campaign by Hana Hong, a woman on a tower with her feet in straps" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></figure><figure class="rv" style="margin:0;aspect-ratio:4/5;overflow:hidden;background:#EEECE8"><img src="7bd85b1a.webp" alt="Boxing campaign by Hana Hong, a man wrapping his hands beside the ring" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></figure></div><p class="bd" style="font-size:13px;margin:0">Creative direction and art direction by Hana Hong.</p></div>
-<div class="sgrid" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(16px,2.4vw,36px);row-gap:28px;margin-top:clamp(6px,1vw,14px)"><div class="rv" style="border-top:1.5px solid #0E0E0E;padding-top:14px;display:flex;flex-direction:column;gap:8px"><h3 style="font-size:20px;font-weight:500;letter-spacing:-.025em;line-height:1.2">A big-brand look without the big-agency price</h3><p class="bd" style="font-size:15px">We bring the same campaign thinking we used for brands like Sephora to your studio.</p></div><div class="rv" style="border-top:1.5px solid #0E0E0E;padding-top:14px;display:flex;flex-direction:column;gap:8px"><h3 style="font-size:20px;font-weight:500;letter-spacing:-.025em;line-height:1.2">Experience across cultures</h3><p class="bd" style="font-size:15px">Hana has worked on everything from K-beauty campaigns to global beauty and fashion brands, so she knows how to make yours look different from everyone else's.</p></div><div class="rv" style="border-top:1.5px solid #0E0E0E;padding-top:14px;display:flex;flex-direction:column;gap:8px"><h3 style="font-size:20px;font-weight:500;letter-spacing:-.025em;line-height:1.2">Research first, then design</h3><p class="bd" style="font-size:15px">Years with direct-to-consumer brands means we start by studying your customers and competitors, so your brand looks good and actually makes sense to the people you want to reach.</p></div><div class="rv" style="border-top:1.5px solid #0E0E0E;padding-top:14px;display:flex;flex-direction:column;gap:8px"><h3 style="font-size:20px;font-weight:500;letter-spacing:-.025em;line-height:1.2">One creative lead, start to finish</h3><p class="bd" style="font-size:15px">Hana leads every part herself, so your brand, site, photos and socials feel like one brand, and you always deal with the same person.</p></div></div>
+<section id="founder" class="sec fd">
+<div class="fd-sc" id="fdsc"><div class="fd-st">
+<p class="fd-h fd-h1" aria-hidden="true">Run by a creative director</p>
+<p class="fd-h fd-h2" aria-hidden="true">with 14 years of <i>brand work.</i></p>
+<div class="fd-cs"><button type="button" class="fd-c" data-i="0"><img src="306a6c45.webp" alt="Sephora campaign by Hana Hong, two women smiling on a lime green backdrop" decoding="async"><span class="lab">Sephora</span></button><button type="button" class="fd-c" data-i="1"><img src="dedfffe5.webp" alt="PAIRE campaign by Hana Hong, two women sitting on a country road" decoding="async"><span class="lab">PAIRE</span></button><button type="button" class="fd-c" data-i="2"><img src="375ca578.webp" alt="Pilates campaign by Hana Hong, a woman on a tower with her feet in straps" decoding="async"><span class="lab">Pilates</span></button><button type="button" class="fd-c" data-i="3"><img src="7bd85b1a.webp" alt="Boxing campaign by Hana Hong, a man wrapping his hands beside the ring" decoding="async"><span class="lab">Boxing</span></button></div>
+<figure class="fd-me"><img src="29151e4b-1200.webp" alt="Hana Hong, founder and creative director of Petite Coconut Club, sitting on a black chair in a black halter top and pinstripe trousers" decoding="async"><figcaption class="lab">Hana Hong, founder</figcaption></figure>
+</div></div>
+<div class="px fd-bt">
+<h2 class="h2 fd-sr">Run by a creative director with 14 years of brand work, including <i>Sephora</i>.</h2>
+<p class="bd fd-in">Hana Hong has led campaigns for global and Australian brands in beauty and fashion. Now she brings that same work to wellness studios in Melbourne and around the world. The photos above are her creative and art direction.</p>
+<div class="fd-pts"><div class="fd-pt"><span class="lab">01</span><h3>A big-brand look without the big-agency price</h3><p class="bd">We bring the same campaign thinking we used for brands like Sephora to your studio.</p></div><div class="fd-pt"><span class="lab">02</span><h3>Experience across cultures</h3><p class="bd">Hana has worked on everything from K-beauty campaigns to global beauty and fashion brands, so she knows how to make yours look different from everyone else's.</p></div><div class="fd-pt"><span class="lab">03</span><h3>Research first, then design</h3><p class="bd">Years with direct-to-consumer brands means we start by studying your customers and competitors, so your brand looks good and actually makes sense to the people you want to reach.</p></div><div class="fd-pt"><span class="lab">04</span><h3>One creative lead, start to finish</h3><p class="bd">Hana leads every part herself, so your brand, site, photos and socials feel like one brand, and you always deal with the same person.</p></div></div>
 </div>
-<figure class="fph rv" style="flex:none;width:clamp(220px,24vw,340px);margin:0"><img src="29151e4b.webp" srcset="29151e4b-1200.webp 1200w, 29151e4b.webp 1932w" sizes="(max-width: 760px) 100vw, 60vw" alt="Hana Hong, founder and creative director of Petite Coconut Club, sitting on a black chair in a black halter top and pinstripe trousers" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 50%"><figcaption class="lab mut" style="margin-top:10px;white-space:nowrap">Hana Hong, founder</figcaption></figure>
-</div>
-
 </section>
 <section id="contact" class="sec">
 <div class="band" style="position:relative;height:520px;overflow:hidden;background:#6E2A1E;color:#FFFFFF">
@@ -928,7 +929,7 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 <div class="px" style="padding-top:clamp(32px,3vw,44px);padding-bottom:clamp(24px,2.4vw,32px)">
 <div class="g12 ft" style="row-gap:28px">
 <div style="display:flex;flex-direction:column;gap:8px;grid-column:span 8"><p class="wm" style="font-size:30px"><span class="p">petite</span><span class="cc">Coconut Club</span></p><p class="bd" style="font-size:15px;max-width:60ch;margin-top:6px">We're a creative house for wellness studios, looking after your brand, website, email marketing and social media. We're based in Melbourne and work with studios all over the world.</p></div>
-<div style="grid-column:span 4;display:flex;flex-direction:column;gap:8px"><p style="font-size:15px;line-height:1.7"><a class="ul" href="mailto:hello@petitecoconutclub.com">hello@petitecoconutclub.com</a><br><a class="ul" href="https://www.instagram.com/petite.coconut.club" target="_blank" rel="noopener">@petite.coconut.club</a></p></div>
+<div style="grid-column:span 4;display:flex;flex-direction:column;gap:8px"><p style="font-size:15px;line-height:1.7"><a class="ul" href="mailto:hello@petitecoconutclub.com">hello@petitecoconutclub.com</a><br><a class="ul iglink" href="https://www.instagram.com/petite.coconut.club" target="_blank" rel="noopener" aria-label="Petite Coconut Club on Instagram"><svg class="ig" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>@petite.coconut.club</span></a></p></div>
 </div>
 <div class="lab mut" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:clamp(28px,3vw,40px)"><span>© 2026 Petite Coconut Club</span><a class="ul" href="#top">Back to top ↑</a></div>
 </div>
@@ -967,7 +968,7 @@ var fine=matchMedia('(hover:hover) and (pointer:fine)').matches, calm=matchMedia
 /* smooth inertia scrolling */
 function smooth(){try{var lenis=new Lenis({duration:1.15,smoothWheel:true});window.__lenis=lenis;(function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now());
 document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');var t=id.length>1&&document.querySelector(id);if(t){e.preventDefault();lenis.scrollTo(t,{offset:-10})}})});}catch(e){}}
-if(!calm&&fine){var ls=document.createElement("script");ls.src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js";ls.async=true;ls.onload=function(){if(window.Lenis)smooth()};document.head.appendChild(ls);}
+
 /* labels inside package photos */
 if(!fine||calm)return;
 /* 3D tilt on package cards and work tiles */
@@ -1045,6 +1046,55 @@ if(sent[k])return;sent[k]=1;if(window.fbq)fbq("track","Lead");});
 @media (max-width:860px){.pset{grid-template-columns:1fr}.pset .pg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.ck{align-items:flex-end;padding:0}.ckp{max-width:none;max-height:92dvh}}
 @media (max-width:860px){.pset .pg.pg1{grid-template-columns:1fr}}
+
+/* ---------- who we help: scroll index, names pass a small photo in the middle ---------- */
+.scr{position:relative;height:calc(var(--n) * 60vh + 100vh)}
+.scr-in{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:clamp(20px,3vw,48px)}
+.scr-in::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#0E0E0E;opacity:.12}
+.scr-l{list-style:none;margin:0;padding:0;align-self:start;will-change:transform;position:relative;z-index:1}
+.scr-l li{height:clamp(60px,8.4vh,92px);display:flex;align-items:center;gap:18px;cursor:pointer;color:#0E0E0E;opacity:.2;transition:opacity .6s ease}
+.scr-l li.on{opacity:1}
+.scr-n{font:500 11px/1 'Geist Mono',monospace;letter-spacing:.12em;width:24px}
+.scr-t{font-size:clamp(30px,3.4vw,56px);font-weight:500;letter-spacing:-.04em;line-height:1;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.scr-l li.on .scr-t{transform:translateX(10px)}.scr-t{transition:transform .9s cubic-bezier(.16,1,.3,1)!important}
+.scr-p{position:relative;height:min(74vh,680px);aspect-ratio:4/5;overflow:hidden;background:#F2F2F2;z-index:2;transition:width .7s cubic-bezier(.16,1,.3,1)}
+.scr-p img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 0 100% 0);transform:scale(1.15);transition:clip-path .95s cubic-bezier(.65,0,.15,1),transform 1.6s cubic-bezier(.16,1,.3,1)}
+.scr-p img.on{clip-path:inset(0 0 0 0);transform:scale(1)}
+.scr-p img.was{clip-path:inset(0 0 0 0);transform:scale(1)}
+.scr-g{position:absolute;width:clamp(110px,9vw,150px);aspect-ratio:4/5;overflow:hidden;z-index:1;opacity:.95;will-change:transform}.scr-g img{width:100%;height:100%;object-fit:cover;display:block}.scr-g.a{left:calc(50% - min(37vh,340px)*.8 - clamp(80px,7vw,120px));top:12%}.scr-g.b{left:calc(50% + min(37vh,340px)*.8 - 20px);bottom:10%}
+.scr-r{justify-self:end;display:flex;flex-direction:column;align-items:flex-end;gap:10px;text-align:right}
+.scr-c{font-size:12px}.scr-c b{display:block;color:#0E0E0E;font-weight:400;font-family:'Geist',sans-serif;font-size:clamp(80px,9vw,150px);letter-spacing:-.06em;line-height:.85;margin-bottom:8px}
+.scr-d{position:relative;height:1.3em;overflow:hidden;min-width:26ch}
+.scr-d span{position:absolute;right:0;top:0;white-space:nowrap;transform:translateY(110%);transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.scr-d span.on{transform:none}
+.scr-d span.up{transform:translateY(-110%)}
+@media (max-width:760px){.scr-g{display:none}.scr-p{height:auto;width:34vw}.scr-in{grid-template-columns:minmax(0,1fr) auto}.scr-l{min-width:0}.scr-r{display:none}.scr-t{font-size:22px}.scr-p{width:30vw;justify-self:end}.scr-in{gap:12px}.scr-l li{height:52px;gap:10px}}
+.v9{overflow:visible!important;overflow-x:clip!important}
+
+/* ---------- founder: pinned scene, her portrait grows while her campaigns fly out around it ---------- */
+.fd{padding-top:0!important}
+.fd-sc{position:relative;height:240vh}
+.fd-st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.v9 .fd-h{position:absolute;left:0;margin:0;white-space:nowrap!important;width:max-content;max-width:none!important;font-size:clamp(64px,10.5vw,190px);font-weight:500;letter-spacing:-.06em;line-height:.9;color:#0E0E0E;will-change:transform;z-index:1}
+.fd-h i{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-.02em}
+.fd-h1{top:9vh}.fd-h2{bottom:8vh}
+.fd-me{position:absolute;left:50%;top:50%;margin:0;width:min(30vw,52vh);aspect-ratio:3/4;z-index:3;will-change:transform}
+.fd-me img{width:100%;height:100%;object-fit:cover;display:block}
+.fd-me figcaption{position:absolute;left:0;bottom:-26px;white-space:nowrap}
+.fd-cs{position:absolute;inset:0;z-index:2}
+.v9 .fd-c{position:absolute;left:50%;top:50%;width:min(15vw,26vh);aspect-ratio:4/5;padding:0;overflow:visible;cursor:pointer;will-change:transform}
+.fd-c img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.16,1,.3,1),box-shadow .7s}
+.fd-c .lab{position:absolute;left:0;top:calc(100% + 8px);opacity:0;transform:translateY(6px);transition:opacity .4s,transform .5s cubic-bezier(.16,1,.3,1)}
+.fd-c:hover{z-index:5}.fd-c:hover img{transform:scale(1.5);box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.fd-c:hover .lab{opacity:1;transform:translateY(calc(25% + 20px))}
+.fd-bt{padding-top:clamp(40px,6vw,90px)}
+.fd-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.fd-in{font-size:clamp(17px,1.4vw,21px);max-width:60ch;margin:0 0 clamp(36px,4vw,60px)}
+.fd-pts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.4vw,40px)}
+.fd-pt{display:flex;flex-direction:column;gap:12px;border-top:1px solid #0E0E0E;padding-top:16px}
+.fd-pt h3{font-size:clamp(20px,1.6vw,26px);font-weight:500;letter-spacing:-.035em;line-height:1.1;margin:0}
+.fd-pt p{font-size:15px;margin:0}
+@media (max-width:860px){.fd-me figcaption{position:static;margin-top:8px}.v9 .fd-h{white-space:normal!important;width:auto}.fd-sc{height:auto}.fd-st{position:relative;height:auto;padding:24px 0 60px;display:flex;flex-direction:column;align-items:center}.fd-h{position:relative;font-size:12vw;white-space:normal;padding:0 20px;top:auto;bottom:auto}.fd-me{position:relative;left:auto;top:auto;width:72vw;margin:18px 0 40px}.fd-cs{position:relative;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:0 20px;width:100%;box-sizing:border-box;order:5}.v9 .fd-c{position:relative;left:auto;top:auto;width:auto}.fd-c .lab{opacity:1;transform:none;position:static;display:block;margin-top:6px}.fd-pts{grid-template-columns:1fr}}
 </style>
 <div class="ck" id="check" role="dialog" aria-modal="true" aria-labelledby="ck-t" aria-hidden="true">
 <div class="ckp">
@@ -1123,86 +1173,194 @@ if(window.fbq)fbq("track","Lead",{content_name:done==="photos"?"Brand photo set"
 history.replaceState(null,"",location.pathname);
 }
 })();</script>
-<script>document.querySelectorAll('video').forEach(function(v){try{v.muted=true;v.playsInline=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}catch(e){}});</script>
 <script>
-/* frame inside frame scroll zoom */
+/* who we help: fast, smooth wipe between studio types; hover takes over, mouse gives a slight drift */
+
+</script>
+<script src="lenis.min.js?v=1"></script>
+<script>
+/* camera flash used across the page */
+(function(){var f=document.createElement('div');f.className='flash';f.setAttribute('aria-hidden','true');document.body.appendChild(f);
+window.pccFlash=function(){f.classList.remove('go');void f.offsetWidth;f.classList.add('go');};})();
+
+/* intro: frame inside frame zoom through one campaign shoot, layers off-centre, speeding up, then it opens into the hero video */
 (function(){
-var sec=document.getElementById('dive');if(!sec)return;
-var st=sec.querySelector('.dv-st'),fr=[].slice.call(sec.querySelectorAll('.dv-f')),N=fr.length,R=0.4;
-var ct=sec.querySelector('.dv-ct b'),hint=sec.querySelector('.dv-hint'),hud=sec.querySelector('.dv-hud');
+var el=document.getElementById('intro');if(!el)return;
+var seen=false;try{seen=sessionStorage.getItem('pcc-intro')==='1'}catch(e){}
 var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(rm){sec.classList.add('rm');return;}
-var cur=0,tgt=0,raf=0,vh=innerHeight;
-function size(){vh=innerHeight;var cw=Math.min(innerWidth*0.86,vh*0.82*0.75);st.style.setProperty('--cw',cw+'px');st.style.setProperty('--ch',(cw/0.75)+'px');}
-function target(){var r=sec.getBoundingClientRect(),span=sec.offsetHeight-vh;var p=Math.min(1,Math.max(0,-r.top/span));tgt=Math.min(N-1,p*(N-1)*1.12);}
-function draw(){
-for(var i=0;i<N;i++){var s=Math.pow(R,i-cur),f=fr[i];
-if(s>4.2||s<0.02){f.style.visibility='hidden';continue;}
-f.style.visibility='visible';f.style.transform='scale('+s.toFixed(5)+')';
-var d=cur-i;f.style.setProperty('--dim',(d>0&&d<1)?(d*0.55).toFixed(3):0);}
-var k=Math.min(5,Math.max(1,Math.round(cur)+1));if(ct)ct.textContent='0'+Math.min(k,5);
-var e=Math.max(0,Math.min(1,cur-(N-2)));
-st.style.background='rgb('+Math.round(14+241*e)+','+Math.round(14+241*e)+','+Math.round(14+241*e)+')';
-if(hud){hud.style.opacity=(1-e*1.6).toFixed(3);}var pf=fr[N-2];if(pf&&pf.style.visibility!=='hidden'){var o=Math.max(0,Math.min(1,(e-0.45)/0.5));pf.style.opacity=(1-o).toFixed(3);}fr[N-1].style.boxShadow=e>0.5?'none':'';
-if(hint)hint.style.opacity=cur<0.25?1:0;}
-function loop(){cur+=(tgt-cur)*0.11;if(Math.abs(tgt-cur)<0.0004)cur=tgt;draw();raf=Math.abs(tgt-cur)>0.0004?requestAnimationFrame(loop):0;}
-function kick(){target();if(!raf)raf=requestAnimationFrame(loop);}
-size();target();cur=tgt;draw();
-addEventListener('scroll',kick,{passive:true});
-addEventListener('resize',function(){size();kick();});
+if(rm||location.hash.length>1){el.remove();return;}
+try{sessionStorage.setItem('pcc-intro','1')}catch(e){}
+document.documentElement.classList.add('in-lock');
+var fr=[].slice.call(el.querySelectorAll('.dv-f')),N=fr.length-1,R=0.42,last=fr[N];
+var ct=el.querySelector('.in-ct b'),hud=el.querySelector('.in-hud');
+last.querySelector('img').src=innerWidth<=760?'hero-poster-mobile.jpg':'hero-poster.jpg';
+/* where each frame sits inside the one before it, as a share of the parent frame */
+var OFF=[[0,0],[.13,-.09],[-.15,.07],[.11,.11],[-.12,-.1],[.15,.06],[0,0]];
+var C=[[0,0]];for(var i=1;i<=N;i++){var p=Math.pow(R,i-1),o=OFF[i]||[0,0];C.push([C[i-1][0]+o[0]*p,C[i-1][1]+o[1]*p]);}
+function ease(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
+function draw(t){var k=Math.min(N-1,Math.floor(t)),f=Math.min(1,t-k),Z=Math.pow(R,-t),W=innerWidth,H=innerHeight;
+var cx=C[k][0]+(C[k+1][0]-C[k][0])*f,cy=C[k][1]+(C[k+1][1]-C[k][1])*f;
+for(var i=0;i<=N;i++){var s=Math.pow(R,i)*Z,fl=fr[i];
+if(s>4.5||s<0.012){fl.style.visibility='hidden';continue;}
+fl.style.visibility='visible';fl.style.transform='translate('+((C[i][0]-cx)*Z*W).toFixed(1)+'px,'+((C[i][1]-cy)*Z*H).toFixed(1)+'px) scale('+s.toFixed(5)+')';
+var d=t-i;fl.style.setProperty('--dim',(d>0&&d<1)?(d*0.5).toFixed(3):0);}
+var n=Math.min(N,Math.floor(t+0.5)+1);if(ct)ct.textContent=(n<10?'0':'')+n;}
+/* step lengths shrink so the dive speeds up */
+var D=[],tot=0;for(var i=0;i<N;i++){var d=Math.max(240,760*Math.pow(0.84,i));D.push(d);tot+=d;}
+function tAt(ms){if(ms<=0)return 0;var acc=0;for(var i=0;i<N;i++){if(ms<acc+D[i]){var r=(ms-acc)/D[i];return i+(r<0.28?0:ease((r-0.28)/0.72));}acc+=D[i];}return N;}
+function cover(e){var hero=document.querySelector('.hero'),hh=hero?hero.getBoundingClientRect().height:innerHeight;
+last.style.transform='none';last.style.height=(innerHeight+(hh-innerHeight)*e)+'px';
+fr[N-1].style.opacity=(1-e).toFixed(3);hud.style.opacity=(1-e*2).toFixed(3);el.style.background='rgba(255,255,255,'+e.toFixed(3)+')';}
+var COV=520,t0=0,raf=0,end=false;
+function tick(now){if(!t0)t0=now;var a=now-t0-200;
+if(a<tot){draw(tAt(a));}else{draw(N);var e=Math.min(1,(a-tot-100)/COV);if(e>0)cover(ease(e));if(e>=1){finish();return;}}
+raf=requestAnimationFrame(tick);}
+function finish(){if(end)return;end=true;cancelAnimationFrame(raf);pccFlash();el.classList.add('out');document.documentElement.classList.remove('in-lock');
+var v=document.getElementById('herovid');if(v){try{var p=v.play();if(p&&p.catch)p.catch(function(){})}catch(e){}}
+setTimeout(function(){el.remove()},800);}
+el.querySelector('.in-sk').addEventListener('click',finish);
+addEventListener('keydown',function(e){if(!end&&(e.key==='Escape'||e.key===' '||e.key==='Enter'))finish();});
+addEventListener('wheel',function(){if(!end)finish()},{passive:true});
+var imgs=el.querySelectorAll('img'),left=imgs.length,go=function(){if(!raf&&!end)raf=requestAnimationFrame(tick)};
+[].forEach.call(imgs,function(im){if(im.complete&&im.naturalWidth)left--;else{im.addEventListener('load',function(){if(--left<=0)go()});im.addEventListener('error',function(){if(--left<=0)go()});}});
+draw(0);if(left<=0)go();setTimeout(go,2200);
+addEventListener('resize',function(){if(!end)draw(0)});
 })();
 
-/* club lineup */
+/* email journey: lock screen, notification, open, scroll, three weeks later, the win-back email */
 (function(){
-var club=document.getElementById('club');if(!club)return;
-var D=[
-{n:'Pilates studios',s:'Reformer + mat',i:['A brand that looks nothing like the beige studio down the road','A website where people can see your classes and book in two taps','Photos of real reformer and mat moves, shot in your colours'],h:[[52,24],[44,46],[78,68]]},
-{n:'Gyms',s:'Strength + conditioning',i:['A brand with real energy, not stock photo muscles','A website that sells your memberships and your coaches','Training photos and posts your members will want to share'],h:[[48,22],[50,46],[14,65]]},
-{n:'Yoga studios',s:'Flow + hot yoga',i:['A warm look without the usual sage and sand','A timetable people can actually read on their phone','Welcome emails that bring first timers back for class two'],h:[[45,24],[38,55],[66,34]]},
-{n:'Barre studios',s:'Sculpt + tone',i:['A playful brand with a dancer\'s edge','A website built around your intro offer and class packs','Photos of correct barre positions, not random poses'],h:[[50,24],[50,55],[50,88]]},
-{n:'Personal trainers',s:'One on one',i:['A personal brand that looks as good as your results','A simple site with your story, prices and a booking link','A plan for what to post each week, so you never start from zero'],h:[[26,22],[60,40],[50,62]]},
-{n:'Recovery studios',s:'Sauna + cold plunge',i:['A brand that explains what you do at a glance','A website that sells single sessions and memberships clearly','Emails that turn one visit into a weekly habit'],h:[[50,16],[50,45],[30,50]]},
-{n:'Skin clinics',s:'Facials + treatments',i:['A clinic brand that feels trusted and high end','Treatment pages that answer questions before people book','Photos that show real skin, not filters'],h:[[55,6],[30,30],[52,58]]},
-{n:'Massage + spa',s:'Body treatments',i:['A brand that feels like a treat before people walk in','A treatment menu that is easy to choose from','Emails that remind regulars it is time to come back'],h:[[48,8],[30,32],[84,36]]}];
-var ps=[].slice.call(club.querySelectorAll('.cl-p')),card=club.querySelector('.cl-card'),dots=club.querySelector('.cl-dots'),fl=club.querySelector('.cl-flash');
-var ls=document.getElementById('cl-ls'),nm=document.getElementById('cl-nm'),sub=document.getElementById('cl-sub'),no=document.getElementById('cl-no'),pr=document.getElementById('cl-pr');
-var mob=function(){return innerWidth<=860};var fine=window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches;
-var sel=-1,last=null;
-ps.forEach(function(p,k){p.style.setProperty('--n',k);p.addEventListener('animationend',function(){p.classList.remove('in')});
-p.addEventListener('mouseenter',function(){if(!fine||sel>-1||mob())return;club.classList.add('hv');ps.forEach(function(q){q.classList.toggle('on',q===p)});});
-p.addEventListener('click',function(){open(k,p)});});
-club.querySelector('.cl-row').addEventListener('mouseleave',function(){club.classList.remove('hv');ps.forEach(function(q){q.classList.remove('on')});});
-club.addEventListener('mousemove',function(e){var r=club.getBoundingClientRect();club.style.setProperty('--mx',(e.clientX-r.left)+'px');club.style.setProperty('--my',(e.clientY-r.top)+'px');});
-function place(){ps.forEach(function(p){p.style.transform=''});dots.innerHTML='';if(sel<0||mob())return;
-var p=ps[sel],cr=club.getBoundingClientRect(),pr0=p.getBoundingClientRect();
-var cardW=card.offsetWidth+24,free=cr.width-cardW,th=cr.height*0.9,s=th/pr0.height;
-var cx=free*0.5,cyB=cr.height*0.97;var w=pr0.width*s;
-var dx=(cx-w/2)-(pr0.left-cr.left),dy=cyB-(pr0.bottom-cr.top);
-p.style.transform='translate('+dx+'px,'+dy+'px) scale('+s+')';
-var bx=cx-w/2,by=cyB-th;
-D[sel].h.forEach(function(h,j){var b=document.createElement('button');b.type='button';b.className='cl-dot';b.textContent='0'+(j+1);b.setAttribute('aria-label',D[sel].i[j]);b.style.left=(bx+w*h[0]/100)+'px';b.style.top=(by+th*h[1]/100)+'px';
-b.addEventListener('mouseenter',function(){lit(j)});b.addEventListener('mouseleave',function(){lit(-1)});b.addEventListener('click',function(){lit(j)});dots.appendChild(b);setTimeout(function(){b.classList.add('sh')},520+j*110);});}
-function lit(j){[].forEach.call(ls.children,function(li,x){li.classList.toggle('lit',x===j)});[].forEach.call(dots.children,function(b,x){b.classList.toggle('lit',x===j)});}
-function fill(k){var d=D[k];nm.textContent=d.n;sub.textContent=d.s;no.textContent='Member 0'+(k+1)+' / 08';
-ls.innerHTML='';d.i.forEach(function(t,j){var li=document.createElement('li');li.innerHTML='<span>0'+(j+1)+'</span>';li.appendChild(document.createTextNode(t));li.addEventListener('mouseenter',function(){lit(j)});li.addEventListener('mouseleave',function(){lit(-1)});ls.appendChild(li);});
-pr.innerHTML='Websites from <b>$3,000</b>. A full launch with logo, brand, website and socials from <b>$9,500</b>.';}
-function flash(){fl.classList.remove('go');void fl.offsetWidth;fl.classList.add('go');}
-function open(k,from){if(sel===k)return;last=from||last;sel=k;club.classList.remove('hv');ps.forEach(function(q,x){q.classList.toggle('sel',x===k);q.classList.remove('on')});
-fill(k);card.hidden=false;club.classList.add('fx');flash();requestAnimationFrame(function(){place();});
-if(mob()){document.documentElement.style.overflow='';}
-setTimeout(function(){try{card.querySelector('.cl-x').focus({preventScroll:true})}catch(e){}},60);}
-function close(){if(sel<0)return;sel=-1;club.classList.remove('fx');ps.forEach(function(q){q.classList.remove('sel');q.style.transform=''});dots.innerHTML='';setTimeout(function(){if(sel<0)card.hidden=true},700);if(last)try{last.focus({preventScroll:true})}catch(e){}}
-function step(n){if(sel<0)return;var k=(sel+n+8)%8;sel=-2;open(k,ps[k]);}
-card.querySelector('.cl-x').addEventListener('click',close);
-card.querySelector('.cl-pv').addEventListener('click',function(){step(-1)});
-card.querySelector('.cl-nx').addEventListener('click',function(){step(1)});
-card.querySelector('[data-check]').addEventListener('click',function(){if(mob())close();});
-document.addEventListener('keydown',function(e){if(sel<0)return;if(e.key==='Escape')close();else if(e.key==='ArrowRight')step(1);else if(e.key==='ArrowLeft')step(-1);});
-document.addEventListener('click',function(e){if(sel<0||!mob())return;if(!card.contains(e.target)&&!e.target.closest('.cl-p'))close();});
-club.querySelector('.cl-wall').addEventListener('click',close);
-addEventListener('resize',function(){if(sel>-1)place();});
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){ps.forEach(function(p){p.classList.add('in')});io.disconnect();}})},{threshold:.25});io.observe(club);}
+var w=document.getElementById('emj');if(!w)return;
+var n1=w.querySelector('[data-n="1"]'),n2=w.querySelector('[data-n="2"]'),m1=w.querySelector('[data-m="1"]'),m2=w.querySelector('[data-m="2"]'),tap=w.querySelector('.ph-tap'),cap=w.querySelector('.emj-c'),tm=w.querySelector('.ph-t'),dt=w.querySelector('.ph-d');
+var T=[],run=false;
+function at(ms,f){T.push(setTimeout(f,ms))}
+function say(t){cap.style.opacity=0;setTimeout(function(){cap.textContent=t;cap.style.opacity=1},250)}
+function scroll(m){var b=m.querySelector('.ph-body'),s=m.querySelector('.ph-scroll');b.style.transform='translateY(-'+Math.max(0,b.scrollHeight-s.clientHeight)+'px)'}
+function reset(m){var b=m.querySelector('.ph-body');b.style.transition='none';b.style.transform='none';void b.offsetWidth;b.style.transition=''}
+function doTap(){tap.classList.remove('go');void tap.offsetWidth;tap.classList.add('go')}
+function play(){T.forEach(clearTimeout);T=[];[n1,n2,m1,m2].forEach(function(e){e.classList.remove('on')});reset(m1);reset(m2);tm.textContent='9:41';dt.textContent='Thursday 4 December';
+say('Day 1 · She books her first class');
+at(900,function(){n1.classList.add('on');say('The welcome email lands')});
+at(2600,doTap);at(2800,function(){m1.classList.add('on');n1.classList.remove('on');say('She opens it and reads every detail')});
+at(3800,function(){scroll(m1)});
+at(7600,function(){m1.classList.remove('on');tm.textContent='6:30';dt.textContent='Thursday 25 December';say('Three weeks later, she hasn\'t been back')});
+at(9200,function(){n2.classList.add('on');say('The win-back email reminds her')});
+at(10900,doTap);at(11100,function(){m2.classList.add('on');n2.classList.remove('on');say('A free class gets her back on the reformer')});
+at(12100,function(){scroll(m2)});
+at(16200,function(){if(run)play()});}
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!run){run=true;play()}else if(!e.isIntersecting&&run){run=false;T.forEach(clearTimeout)}})},{threshold:.35}).observe(w);}else{run=true;play();}
+})();
+
+
+
+/* who we help: as you scroll, the list slides up past the middle line and the small photo swaps to the studio on the line */
+(function(){
+var w=document.getElementById('scr');if(!w)return;
+var lis=[].slice.call(w.querySelectorAll('.scr-l li')),ims=[].slice.call(w.querySelectorAll('.scr-p img')),ds=[].slice.call(w.querySelectorAll('.scr-d span')),ct=w.querySelector('.scr-c b'),ul=w.querySelector('.scr-l'),n=lis.length,cur=-1,z=1,ga=w.querySelector('.scr-g.a img'),gb=w.querySelector('.scr-g.b img'),F=0,lh=0,mid=0,top0=0,hh=0,inn=w.querySelector('.scr-in');function meas(){lh=lis[0].offsetHeight;mid=inn.offsetHeight/2;top0=w.getBoundingClientRect().top+scrollY;hh=w.offsetHeight-innerHeight}addEventListener('resize',meas);
+function set(k){if(k===cur)return;var dir=k>cur;var p=ims[cur];
+ims.forEach(function(im,j){if(j!==k&&im!==p){im.classList.remove('on','was');im.style.zIndex=''}});
+if(p){p.classList.remove('on');p.classList.add('was');p.style.zIndex=z}
+var m=ims[k];m.classList.remove('was');m.style.zIndex=++z;m.style.clipPath=dir?'inset(100% 0 0 0)':'inset(0 0 100% 0)';void m.offsetWidth;m.style.clipPath='';m.classList.add('on');
+lis.forEach(function(l,j){l.classList.toggle('on',j===k)});
+ds.forEach(function(d,j){d.classList.remove('on','up');if(j===k)d.classList.add('on');else if(j<k)d.classList.add('up')});
+ct.textContent='0'+(k+1);cur=k;ga.src=ims[(k+n-1)%n].src;gb.src=ims[(k+1)%n].src;}
+var hv=-1,L=-1,Lt=0,hT=0,gA=w.querySelector('.scr-g.a'),gB=w.querySelector('.scr-g.b'),last='';
+function go(y){if(window.pccLenis)pccLenis.scrollTo(y,{duration:1.4});else scrollTo({top:y,behavior:'smooth'})}
+function tick(){var pr=Math.max(0,Math.min(1,(scrollY-top0)/hh));var f=pr*(n-1);
+if(hv<0){F+=(f-F)*.085;if(Math.abs(f-F)<.0005)F=f;var t='translate3d(0,'+(mid-lh/2-F*lh).toFixed(2)+'px,0)';if(t!==last){ul.style.transform=t;last=t}}
+if(hv>=0)set(hv);else if(L>=0){set(L);if(Math.abs(f-L)<.03||Date.now()-Lt>2000)L=-1;}else set(Math.round(f));
+var d=(F-Math.round(F));gA.style.transform='translate3d(0,'+(d*-60).toFixed(2)+'px,0)';gB.style.transform='translate3d(0,'+(d*-90).toFixed(2)+'px,0)';}
+if(matchMedia('(pointer:fine)').matches){
+ul.addEventListener('mousemove',function(e){if(!(e.movementX||e.movementY))return;var li=e.target.closest('li');if(!li)return;var j=lis.indexOf(li);if(j===hv)return;clearTimeout(hT);hT=setTimeout(function(){hv=j;set(j)},hv<0?60:170)});
+ul.addEventListener('mouseleave',function(){clearTimeout(hT);if(hv<0)return;var k=hv;hv=-1;L=k;Lt=Date.now();go(top0+hh*k/(n-1))});
+w.addEventListener('wheel',function(){clearTimeout(hT);if(hv>=0){var k=hv;hv=-1;F=k;L=-1;if(window.pccLenis)pccLenis.scrollTo(top0+hh*k/(n-1),{immediate:true});else scrollTo({top:top0+hh*k/(n-1)})}},{passive:true});
+}
+var on=false;function loop(){if(!on)return;tick();requestAnimationFrame(loop)}
+new IntersectionObserver(function(es){on=es[0].isIntersecting;if(on){meas();loop()}}).observe(w);
+meas();lis.forEach(function(l,j){l.addEventListener('click',function(){clearTimeout(hT);hv=-1;L=j;Lt=Date.now();go(top0+hh*j/(n-1))})});
+tick();
+})();
+
+/* founder: scrubbed by scroll. portrait grows, the two headline lines slide apart, campaign prints fly out from behind her */
+(function(){
+var sc=document.getElementById('fdsc');if(!sc)return;
+if(!matchMedia('(min-width:861px)').matches)return;
+var me=sc.querySelector('.fd-me'),h1=sc.querySelector('.fd-h1'),h2=sc.querySelector('.fd-h2'),cs=[].slice.call(sc.querySelectorAll('.fd-c'));
+var T=[[-31,-22,-8],[29,-27,6],[-27,24,5],[32,20,-7]];
+var P=0,mx=0,my=0,MX=0,MY=0,on=false;
+addEventListener('mousemove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function e3(t){return 1-Math.pow(1-t,3)}
+function frame(){if(!on)return;
+var r=sc.getBoundingClientRect(),h=sc.offsetHeight-innerHeight,p=Math.max(0,Math.min(1,-r.top/h));P+=(p-P)*.12;MX+=(mx-MX)*.08;MY+=(my-MY)*.08;
+var g=e3(Math.min(1,P/.55));
+me.style.transform='translate(-50%,-50%) scale('+(.62+.38*g).toFixed(3)+')';
+h1.style.transform='translateX('+(4-P*38).toFixed(2)+'vw)';h2.style.transform='translateX('+(-30+P*34).toFixed(2)+'vw)';
+var f=e3(Math.max(0,Math.min(1,(P-.12)/.6)));
+cs.forEach(function(c,i){var t=T[i],d=1+i*.25;c.style.transform='translate(-50%,-50%) translate('+(t[0]*f+MX*-3*d).toFixed(2)+'vw,'+(t[1]*f+MY*-3*d).toFixed(2)+'vh) rotate('+(t[2]*f).toFixed(2)+'deg) scale('+(.6+.4*f).toFixed(3)+')'});
+requestAnimationFrame(frame);}
+new IntersectionObserver(function(es){on=es[0].isIntersecting;if(on)requestAnimationFrame(frame)}).observe(sc);
+})();
+
+/* smooth scroll for the whole page. Stops while the intro, the photo viewer or the form locks the page */
+(function(){
+if(!window.Lenis)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;if(!matchMedia('(pointer:fine)').matches)return;
+var L=new Lenis({lerp:.085,wheelMultiplier:.9,smoothWheel:true,anchors:{offset:0}});window.pccLenis=L;window.__lenis=L;
+function raf(t){L.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf);
+var de=document.documentElement;function chk(){var lock=de.classList.contains('in-lock')||de.style.overflow==='hidden';if(lock)L.stop();else L.start()}
+new MutationObserver(chk).observe(de,{attributes:true,attributeFilter:['class','style']});chk();
+})();
+(function(){var v=document.getElementById('herovid');if(!v||!('IntersectionObserver' in window))return;new IntersectionObserver(function(es){if(es[0].isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()},{threshold:0}).observe(v);})();
+
+/* brand photo set: floating canvas. cards drift on their own, the canvas follows the mouse a little and can be dragged with a soft spring back; prints fly in from the middle when it comes into view */
+(function(){
+var fc=document.getElementById('fc');if(!fc)return;
+var cs=[].slice.call(fc.querySelectorAll('.fc-c')),n=cs.length,W=0,H=0,P=[];
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function rnd(i){var x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
+function layout(){W=fc.clientWidth;H=fc.clientHeight;var mob=W<600,base=mob?W/5.2:W/9.5,cols=mob?3:4,rows=Math.ceil(n/cols);P=[];
+cs.forEach(function(c,i){var land=c.classList.contains('l'),w=base*(land?1.25:0.82)*(0.8+rnd(i)*0.45);c.style.width=w+'px';
+var col=i%cols,row=Math.floor(i/cols),cw=W/cols,rh=H/rows;
+var x=col*cw+cw*(0.12+rnd(i+9)*0.6)-w*0.3,y=row*rh+rh*(0.12+rnd(i+21)*0.5)-w*0.25;
+P.push({x:x,y:y,w:w,ax:8+rnd(i+3)*14,ay:8+rnd(i+5)*14,px:4000+rnd(i+7)*5000,py:4500+rnd(i+11)*5000,ph:rnd(i+13)*6.28,d:0.5+rnd(i+17)*0.9});});}
+var ox=0,oy=0,vx=0,vy=0,mx=0,my=0,tmx=0,tmy=0,drag=false,sx=0,sy=0,lx=0,ly=0,moved=0,seen=false,t0=0,raf=0;
+function frame(now){raf=requestAnimationFrame(frame);if(!seen)return;if(!t0)t0=now;var t=now-t0;
+mx+=(tmx-mx)*0.06;my+=(tmy-my)*0.06;
+if(!drag){ox+=vx;oy+=vy;vx*=0.92;vy*=0.92;ox+=(0-ox)*0.035;oy+=(0-oy)*0.035;}
+cs.forEach(function(c,i){var p=P[i];if(!p)return;var intro=Math.min(1,Math.max(0,(t-i*55)/900)),e=1-Math.pow(1-intro,3);
+var cx=W/2-p.w/2,cy=H/2-p.w/2;
+var x=p.x+Math.sin(t/p.px*6.28+p.ph)*p.ax+(ox+mx*-36)*p.d,y=p.y+Math.cos(t/p.py*6.28+p.ph)*p.ay+(oy+my*-28)*p.d;
+x=cx+(x-cx)*e;y=cy+(y-cy)*e;c.style.transform='translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px)';c.style.setProperty('--s0',(0.3+0.7*e).toFixed(3));});}
+layout();addEventListener('resize',layout);
+if(rm){seen=true;t0=-99999;cs.forEach(function(c){c.classList.add('vis')});}
+else if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!seen){seen=true;cs.forEach(function(c){c.classList.add('vis')});}})},{threshold:.25}).observe(fc);}else{seen=true;cs.forEach(function(c){c.classList.add('vis')});}
+raf=requestAnimationFrame(frame);
+fc.addEventListener('mousemove',function(e){var r=fc.getBoundingClientRect();tmx=(e.clientX-r.left)/r.width-.5;tmy=(e.clientY-r.top)/r.height-.5;
+if(drag){var dx=e.clientX-lx,dy=e.clientY-ly;ox+=dx;oy+=dy;vx=dx;vy=dy;lx=e.clientX;ly=e.clientY;moved+=Math.abs(dx)+Math.abs(dy);}});
+fc.addEventListener('mouseleave',function(){tmx=0;tmy=0;drag=false;fc.classList.remove('drag')});
+fc.addEventListener('mousedown',function(e){drag=true;moved=0;lx=e.clientX;ly=e.clientY;fc.classList.add('drag');e.preventDefault();});
+addEventListener('mouseup',function(){if(drag){drag=false;fc.classList.remove('drag');}});
+fc.addEventListener('touchstart',function(e){drag=true;moved=0;lx=e.touches[0].clientX;ly=e.touches[0].clientY;},{passive:true});
+fc.addEventListener('touchmove',function(e){if(!drag)return;var dx=e.touches[0].clientX-lx,dy=e.touches[0].clientY-ly;if(Math.abs(dx)>Math.abs(dy)){ox+=dx;vx=dx;}lx=e.touches[0].clientX;ly=e.touches[0].clientY;moved+=Math.abs(dx);},{passive:true});
+fc.addEventListener('touchend',function(){drag=false});
+var lb=document.createElement('div');lb.className='lbx';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Brand photo');
+lb.innerHTML='<button type="button" class="lab lb-x">Close ✕</button><img alt="">';document.querySelector('.v9').appendChild(lb);
+var big=lb.querySelector('img'),lastF=null;
+function close(){lb.classList.remove('on');document.documentElement.classList.remove('in-lock');if(lastF)try{lastF.focus({preventScroll:true})}catch(e){}}
+cs.forEach(function(c){c.addEventListener('click',function(e){if(moved>8){e.preventDefault();return;}lastF=c;var im=c.querySelector('img');big.src=c.dataset.big;big.alt=im.alt;if(window.pccFlash)pccFlash();lb.classList.add('on');document.documentElement.classList.add('in-lock');lb.querySelector('.lb-x').focus({preventScroll:true});});});
+lb.querySelector('.lb-x').addEventListener('click',close);lb.addEventListener('click',function(e){if(e.target===lb)close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('on'))close();});
+})();
+
+/* text hover: split big headline words so each one can roll into the petite italic; marker wipe on the about points */
+(function(){
+if(!(window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches))return;
+function wrap(el){var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null),nodes=[],n;while(n=w.nextNode())nodes.push(n);
+nodes.forEach(function(tn){if(!tn.nodeValue.trim())return;var f=document.createDocumentFragment();tn.nodeValue.split(/(\s+)/).forEach(function(p){if(!p)return;if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(p));return;}
+var o=document.createElement('span');o.className='tw';var a=document.createElement('span');a.className='tw-a';a.textContent=p;var b=document.createElement('span');b.className='tw-b';b.setAttribute('aria-hidden','true');b.textContent=p;o.appendChild(a);o.appendChild(b);f.appendChild(o);});tn.parentNode.replaceChild(f,tn);});}
+document.querySelectorAll('.hero h1, h2.h2').forEach(wrap);
+
 })();
 </script>
+
+
 </body>
 </html>
