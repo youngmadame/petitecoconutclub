@@ -863,19 +863,7 @@ src="https://www.facebook.com/tr?id=1484038199741349&amp;ev=PageView&amp;noscrip
 </div>
 </div>
 <div class="pset eset rv" id="email-setup">
-<div class="pg pg1 emj" id="emj" aria-label="An animation of a client getting two Cerise emails on her phone, opening them and scrolling through">
-<div class="ph"><div class="ph-sc">
-<div class="ph-lock"><span class="ph-t">9:41</span><span class="ph-d">Thursday 4 December</span></div>
-<div class="ph-n" data-n="1"><b>Cerise</b><span>now</span><p><strong>Your first class is Thursday</strong>You're in for Thursday at 6:45. Here's what to bring.</p></div>
-<div class="ph-n" data-n="2"><b>Cerise</b><span>now</span><p><strong>Your spot at 6:45 misses you</strong>It's been a while. Your next class is on us.</p></div>
-<div class="ph-m" data-m="1"><div class="ph-bar">‹ Inbox</div><div class="ph-mh"><b>Your first class is Thursday</b><span>Cerise · 8:02 am</span></div><div class="ph-scroll"><div class="ph-body">
-<p class="ph-logo">Cerise</p><p class="ph-k">Welcome to Cerise</p><h4>You're in for<br><i>Thursday at 6:45.</i></h4><img src="em-p1.webp" alt=""><p>Bring water and grip socks, and get there ten minutes early so we can set up your reformer. Your instructor is Mia.</p><span class="ph-btn">Add to my calendar</span><div class="ph-cls"><p class="ph-k">Your class</p><p><b>Reformer Foundations</b><br>Thursday 6:45 am · 50 min<br>Studio 2 · Mia</p></div><img src="camp-3.webp" alt=""><p class="ph-f">Cerise Pilates · Fitzroy</p></div></div></div>
-<div class="ph-m" data-m="2"><div class="ph-bar">‹ Inbox</div><div class="ph-mh"><b>Your spot at 6:45 misses you</b><span>Cerise · 6:30 pm</span></div><div class="ph-scroll"><div class="ph-body">
-<p class="ph-logo">Cerise</p><p class="ph-k">It's been a while</p><h4>Come back<br><i>to the reformer.</i></h4><div class="ph-im"><img src="em-p2.webp" alt=""></div><p>Your first class back is on us this month. Same time, same reformer, same playlist.</p><span class="ph-btn">Book my class</span><div class="ph-cls"><p class="ph-k">Classes this week</p><p><b>Reformer Flow</b> Mon 6:45 am<br><b>Mat Pilates</b> Wed 7:30 pm<br><b>Barre Burn</b> Sat 9:00 am</p></div><img src="camp-6.webp" alt=""><p class="ph-f">Cerise Pilates · Fitzroy</p></div></div></div>
-<span class="ph-tap"></span>
-</div></div>
-<p class="lab mut emj-c" aria-live="off">Day 1 · She books her first class</p>
-</div>
+<div class="pg pg1 emk"><img src="em-mock.webp" alt="Two example emails for Cerise, a Pilates studio, open in the Mail app on two iPhones: a welcome email for a first class on Thursday at 6:45, and a come-back email offering a free class" loading="lazy" decoding="async" width="1600" height="1693"></div>
 <div class="pt">
 <span class="lab mut">Add to any package</span>
 <h3 class="nm" style="margin:0">Email set up</h3>
@@ -1087,7 +1075,7 @@ if(sent[k])return;sent[k]=1;if(window.fbq)fbq("track","Lead");});
 .fo-me{margin:0;justify-self:end;width:100%;max-width:400px}
 .fo-mi{overflow:hidden;aspect-ratio:3/4;clip-path:inset(100% 0 0 0);transition:clip-path 1.4s cubic-bezier(.77,0,.18,1)}
 .fo-me.in .fo-mi{clip-path:inset(0 0 0 0)}
-.fo-mi img{width:100%;height:118%;object-fit:cover;display:block;will-change:transform}
+.fo-mi img{width:100%;height:108%;object-fit:cover;object-position:50% 0%;display:block;will-change:transform}
 .fo-me figcaption{margin-top:12px}
 .fo-pts{position:relative;list-style:none;margin:clamp(72px,8vw,128px) 0 0;padding:0;border-top:1px solid #0E0E0E;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.6vw,44px)}
 .fo-pts li{padding-top:22px;display:flex;flex-direction:column;gap:10px}
@@ -1130,6 +1118,9 @@ if(sent[k])return;sent[k]=1;if(window.fbq)fbq("track","Lead");});
 .fo-ball{left:-8px;top:0}
 .fo-ball::after{display:none}
 }
+
+.v9 .pg.emk{background:#FFFFFF;display:flex;align-items:center;justify-content:center;padding:8px 0!important}
+.v9 .pg.emk img{width:100%;max-width:560px;height:auto;display:block}
 </style>
 <div class="ck" id="check" role="dialog" aria-modal="true" aria-labelledby="ck-t" aria-hidden="true">
 <div class="ckp">
@@ -1338,7 +1329,7 @@ if(!('IntersectionObserver' in window)){me.classList.add('in');return;}
 new IntersectionObserver(function(es,o){if(es[0].isIntersecting){me.classList.add('in');o.disconnect()}},{threshold:.25}).observe(me);
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var vis=false;new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)requestAnimationFrame(f)}).observe(me);
-function f(){if(!vis)return;var r=me.getBoundingClientRect(),p=(r.top+r.height/2)/innerHeight-.5;im.style.transform='translate3d(0,'+(-8+p*-10).toFixed(2)+'%,0)';requestAnimationFrame(f)}
+function f(){if(!vis)return;var r=me.getBoundingClientRect(),p=(r.top+r.height/2)/innerHeight-.5;im.style.transform='translate3d(0,'+(-6*Math.max(0,Math.min(1,.5-p))).toFixed(2)+'%,0)';requestAnimationFrame(f)}
 })();
 
 /* founder points: a small ball rolls along the line. It follows the mouse across the four points, or the scroll on phones */
